@@ -145,3 +145,18 @@ Shorts published 11-25 and 11-26 (vidIQ lifetime views only; analytics rows miss
 Totals and notes: 35 analytics Shorts sum to 16,265 views in the 28-day window; 9 subs gained from Shorts in the same window. Median average view duration across the 35 is 18 s (range 8 to 54 s; the 54 s outlier is the voice-recordings Short at 110.7 % viewed, probably a loop, not verified). The channel-level 9 s average view in the 2026-11-18 block is from an older window and is not comparable to these per-video numbers. Stayed % and retention curves: not read (Studio step not run).
 
 Audience geography (vidIQ channel_analytics audience_geography, 28 d, Shorts views by country, average view seconds in brackets): VN 7,163 (17 s) · PH 1,378 (19) · US 1,221 (22) · ID 656 (18) · IN 604 (18) · GB 360 (19) · MY 255 (25) · AU 167 (19) · BD 141 (20) · PL 122 (17) · DE 106 (18) · CA 99 (19) · ZA 89 (16). Top 3 countries hold about 76 % of the country-tagged views (VN, PH, US combined 9,762 of 12,779 across the 25 country rows returned; the country total is below the 16,265 video total, so some views carry no country tag).
+
+## 2026-11-28 block (vidIQ analytics 11-24 to 11-28; avg view in s / avg % viewed / views / subs)
+
+| ep | video id | avg view | avg % | views | subs |
+|---|---|---|---|---|---|
+| 52 floating finger | naMxN3RhNsI | 21 | 72.6 | 1,600 | 0 |
+| 51 nose hum | vIcsvxcAPjo | 25 | 85.5 | 1,513 | 2 |
+| 47 ice thread | X-WCbBQgG-o | 16 | 62.0 | 1,264 | 1 |
+| 46 spaghetti | 87bY1d5qLyg | 24 | 81.4 | 1,221 | 1 |
+| 54 plane windows | ly6j5FGA5nI | 21 | 66.1 | 1,191 | 1 |
+| 45 blue banana | LyOw8UnK4hw | 22 | 80.5 | 1,070 | 1 |
+| 48 light flicker | bkFole10bRs | 14 | 53.1 | 996 | 0 |
+| 53 apple | txhUyxA7h50 | 16 | 54.6 | 909 | 0 |
+
+Lifetime views (vidIQ videos list, 11-28): ep 61 4,972 (14 h, 104 vph) · eps 62/63/64 1,332 / 1,252 / 1,441 (2-3 h) · eps 55-60 1,005-1,238 (~1.5 days). Analytics rows for eps 55-64 not out yet. Stayed % not read (needs Studio).
