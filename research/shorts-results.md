@@ -149,3 +149,16 @@ Audience geography (vidIQ channel_analytics audience_geography, 28 d, Shorts vie
 ## 2026-11-27 (daily learning, vidIQ channel_videos, 1 call)
 
 Lifetime views (analytics rows for 11-25..27 empty: avg view, avg %, subs stay missing): ep62 Mobius 974 (2 h) · ep63 raw egg 945 (1 h) · ep64 ruler 1,125 (1 h; vph 125) · ep61 two noses 1,674 (15 h) · 11-26 batch 640-1,106 (earlier: dRTEC3p brain freeze 974, clock 1,014) · 11-25 batch 1,107-1,781. Audience geography 28 d (vidIQ): VN 7,777 (17 s) · US 2,780 (21) · PH 2,289 (22) · ID 1,065 (19) · IN 802 (19) · GB 486 (20) · MY 422 (25) · AU 317 (21) · BD 227 · CA 176 · DE 158 · PL 147 · ZA 139 · CZ 100 · RO 100.
+
+## 2026-12-01 (run v20, Windsor `get_data` youtube, 11-25..11-30; vidIQ not used: 5 credits left, resets 2026-12-26)
+
+All of eps 61–64 are Public now (published 11-26 17:00 UTC, 11-27 05:50, 06:50, 07:50 UTC; scheduled on Trường's side). Windsor lifetime views / window views, average view s, average % viewed, subs, shares:
+
+| Ep | Video | Views (window) | Avg view s | Avg % | Subs | Shares | Label |
+|---|---|---|---|---|---|---|---|
+| 61 | av2Gxw-DZGA two noses | 5,303 | 26.9 | 112 | 1 | 1 | DO |
+| 62 | Yz9tCV5EEt0 Möbius | 1,511 | 19.5 | 69 | 2 | 1 | hook=try len=short look=flat |
+| 63 | F2kk3UrnBNc raw egg | 1,556 | 20.0 | 80 | 0 | 0 | hook=why len=short look=flat |
+| 64 | u9uj7b_JPd4 ruler | 2,008 | 19.3 | 71 | 1 | 1 | hook=try len=short look=boil |
+
+Other 11-25/26 Shorts: 1.0–1.4 K views, average view 17–27 s, 50–83 % viewed (finger floating 74 %, pinch-hum 83 %, spaghetti 77 %). Old 11-16 claim-hook batch stays at 1–8 views in the window. Windsor does not give stayed-to-watch or impressions. Average % over 100 on ep 61 means loops/replays. 4 days is enough to read E1/E4 only as hints: `try` hooks (61, 62, 64) beat `why` (63) on views by about 0–30 %, with one video each, so no conclusion. Ep 61 is the channel's best Short by far (5.3 K, about 2.5× any other).

@@ -4,7 +4,7 @@ Open work carried between runs. The coordinator reads this first and updates it 
 
 ## In progress
 
-(none)
+(none) 2026-12-01 run v20: no new Shorts built. Reason: no browser reachable (claude-in-chrome lists 0 browsers, no built-in browser tools) and vidIQ has 5 credits; new videos could not be finished (subs, translations, dubs, music), and 61–64 are already Public and still unfinished. Resume building when a browser is reachable.
 
 ## Waiting for browser finishing (step 10 of docs/runbook.md)
 
@@ -15,3 +15,5 @@ Open work carried between runs. The coordinator reads this first and updates it 
 
 - [ ] 2026-11-27 run (v20): eps 62 (Yz9tCV5EEt0), 63 (F2kk3UrnBNc), 64 (u9uj7b_JPd4) uploaded Unlisted via the built-in browser (Windsor rate-limited 5x); done in Studio: details, Related, EN subtitles, 10-language translations (hi/ms/pl trial), music, ja + zh-Hant dubs submitted ("Dang xu ly" at ~10:00 +07; re-check they show published). Ep62 (review 7.5) SCHEDULED for 2026-11-27 12:50 (+07). Ep63 and ep64 NOT scheduled: last fix round after review 7.0 / 7.5 was never re-reviewed (needs >= 7.5): re-review, then schedule (+1 h apart). Still no end screen / thumbnail on eps 61-64. hi dub not built (needs listening test).
 - [ ] ep61 leftovers also: music, end screen, thumbnail, verify dubs published.
+
+- [ ] 2026-12-01: eps 61–64 are PUBLIC (scheduled by Trường): the 'schedule 63/64' item is moot. Browser finishing still open for 61–64: music (61), end screen, thumbnail, verify ja/zh dubs published. Needs any device with the Claude app/Chrome open.
