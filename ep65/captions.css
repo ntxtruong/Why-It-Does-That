@@ -1,0 +1,4 @@
+      /* ep65 (v5, Everyday Physics, teal wall, look=flat; no mascot): kara captions span x 60-1020 in the BOTTOM band (eps 62-64 used the top). */
+      .kara { position: absolute; left: 60px; top: 1372px; width: 960px; text-align: center; font-size: 64px; font-weight: 900; line-height: 1.08; letter-spacing: -0.01em; color: #FFFFFF; padding: 12px 20px 16px; background: rgba(6, 34, 40, 0.9); border-radius: 22px; transform-origin: center center; }
+      .kara b { color: #FFD45E; font-weight: 900; }
+      html, body { background: #0B2F38 !important; }

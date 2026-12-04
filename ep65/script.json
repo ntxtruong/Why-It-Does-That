@@ -1,0 +1,46 @@
+{
+ "title": "Push a pin through a balloon: tape stops the pop",
+ "format": "short",
+ "voice": "auto",
+ "pause_note": "v5, Everyday Physics, hook=try len=short look=flat, DO + WEIRD at 0 s. Frame 0: a big red balloon (>= 60 % of frame) with a strip of clear tape across its face, a long steel pin ALREADY pressing into the tape, dimple in the rubber; text 'Tape. Pin. Pop?'. Pin slides in during the 1.0 s hold: no bang, a thin hiss puff at the pin = clean try-it moment. Wrong guess 'the tape blocked the pin' killed on 'right through the wall' (cutaway of the wall: pin tip just inside the balloon). Strongest event ~7.8 s on 'bare rubber': a second pin touches the untaped rubber and a tear shoots out from it in slow motion (white flash, time slows). Explain inside the same balloon, frozen mid-burst: the stretched skin pulls the hole open (outward arrows on the rubber), the tear tip races round; on the taped hole the tape holds the edges, the hole stays a dot. 'Faster than a blink': slow motion releases, real-speed bang, shreds. End: a fresh taped balloon pops back in with the pin at the tape, 'Pop?' -> loops to frame 0. No mascot. Related ep 54 (plane windows: cracks start at sharp corners).",
+ "related_episode": 54,
+ "scenes": [
+  {
+   "id": "hook",
+   "beats": [
+    "Tape on a balloon. Now push a pin right through it."
+   ],
+   "hold": 1.0
+  },
+  {
+   "id": "guess",
+   "beats": [
+    "No pop. And the pin went right through the wall."
+   ]
+  },
+  {
+   "id": "reveal",
+   "beats": [
+    "Now try bare rubber."
+   ]
+  },
+  {
+   "id": "why",
+   "beats": [
+    "Stretched rubber pulls the tiny hole into a tear, and the tear races round the balloon. Tape holds the edges, so the tear can't run."
+   ]
+  },
+  {
+   "id": "speed",
+   "beats": [
+    "All faster than a blink."
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Pop?"
+   ]
+  }
+ ]
+}

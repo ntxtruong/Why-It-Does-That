@@ -1,0 +1,43 @@
+1
+00:00:00,150 --> 00:00:01,151
+Thumb up, arm out.
+
+2
+00:00:01,151 --> 00:00:01,929
+Close one eye.
+
+3
+00:00:01,929 --> 00:00:02,707
+Now the other.
+
+4
+00:00:04,007 --> 00:00:04,537
+It jumps!
+
+5
+00:00:04,537 --> 00:00:05,831
+Your hand didn't move.
+
+6
+00:00:06,331 --> 00:00:08,257
+Each eye sees it from a different spot.
+
+7
+00:00:08,757 --> 00:00:11,138
+Your brain leans on one of them: the boss eye.
+
+8
+00:00:11,638 --> 00:00:13,831
+Close the boss eye, and the thumb jumps.
+
+9
+00:00:13,831 --> 00:00:15,476
+Close the other, and it stays.
+
+10
+00:00:15,976 --> 00:00:18,988
+For about 2 in 3 people, the boss is the right eye.
+
+11
+00:00:19,488 --> 00:00:20,015
+Left?

@@ -1,0 +1,52 @@
+{
+ "title": "Close one eye, then the other: your thumb jumps",
+ "format": "short",
+ "voice": "auto",
+ "pause_note": "v5, Your Brain Is Tricking You, hook=try len=short look=flat. DO at 0 s: first-person view, a big drawn thumb at arm's length covering a wall clock, eyelid shade sweeping left/right and the thumb already hopping between two spots; text 'Your thumb will jump'. Wrong guess 'wobble?' struck at ~5 s (hand did not move). Reveal at ~7.8 s on 'different spot': both eye views appear at once as two coloured ghost thumbs (L, R) with a burst, clock still behind (strongest event). Why: one ghost turns solid with a crown (boss eye), the other fades. Test: shade the boss eye -> thumb jumps; shade the other -> it stays. Fact: '2 / 3' on the R ghost. One-word question 'Left?'; thumbs merge back to frame one. No mascot. Voice bella_heart by rotation (66 % 6 = 0).",
+ "related_episode": 52,
+ "scenes": [
+  {
+   "id": "hook",
+   "beats": [
+    "Thumb up, arm out. Close one eye. Now the other."
+   ],
+   "hold": 0.8
+  },
+  {
+   "id": "guess",
+   "beats": [
+    "It jumps! Your hand didn't move."
+   ]
+  },
+  {
+   "id": "reveal",
+   "beats": [
+    "Each eye sees it from a different spot."
+   ]
+  },
+  {
+   "id": "why",
+   "beats": [
+    "Your brain leans on one of them: the boss eye."
+   ]
+  },
+  {
+   "id": "test",
+   "beats": [
+    "Close the boss eye, and the thumb jumps. Close the other, and it stays."
+   ]
+  },
+  {
+   "id": "fact",
+   "beats": [
+    "For about two in three people, the boss is the right eye."
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Left?"
+   ]
+  }
+ ]
+}

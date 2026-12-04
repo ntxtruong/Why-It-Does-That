@@ -1,0 +1,52 @@
+{
+ "title": "Why your ears pop when a plane comes down",
+ "format": "short",
+ "voice": "auto",
+ "pause_note": "v5, Your Body, Explained, hook=why len=short look=boil (hand-drawn line wobble, Animation rules item 8; boil only on this Short). WHY + WEIRD at 0 s: one big drawn ear with a round cutaway into the canal, the eardrum already bowed inward under pressure arrows, a plane window behind it with clouds sliding up (descent), sound rings going dull; title 'Why the pop?'. Pop at ~2.6 s (drum twitches, small burst) then dull again. Wrong guess 'blocked?' (wax / canal) struck on 'Not your ear canal'. Reveal ~8 s on 'nose': the cutaway tears open downward along the hidden tube to the back of the nose, the tube flashes, an air bubble rushes up into the middle ear (strongest event). Why: tube opens on 'swallow' (throat squeezes), drum snaps flat = POP. Consequence: climbing = air leaks out by itself (bubbles out); landing = the tube stays squashed shut until you swallow; gentle tip: pinch your nose and swallow. One-word question 'Gum?'; drum bows inward again = frame one. No mascot.",
+ "related_episode": 51,
+ "scenes": [
+  {
+   "id": "hook",
+   "beats": [
+    "Landing. Your ear goes dull... then, pop."
+   ],
+   "hold": 0.8
+  },
+  {
+   "id": "guess",
+   "beats": [
+    "It's not your ear canal. Your eardrum seals it off."
+   ]
+  },
+  {
+   "id": "reveal",
+   "beats": [
+    "The air comes from the back of your nose."
+   ]
+  },
+  {
+   "id": "why",
+   "beats": [
+    "A tiny tube opens when you swallow, and the pressure evens out."
+   ]
+  },
+  {
+   "id": "landing",
+   "beats": [
+    "Climbing, air slips out by itself. Landing, the tube stays shut until you swallow."
+   ]
+  },
+  {
+   "id": "tip",
+   "beats": [
+    "Stuck? Gently pinch your nose and swallow."
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Gum?"
+   ]
+  }
+ ]
+}

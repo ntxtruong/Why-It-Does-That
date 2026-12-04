@@ -1,0 +1,43 @@
+1
+00:00:00,150 --> 00:00:01,151
+Kciuk w górę, ręka wyprostowana.
+
+2
+00:00:01,151 --> 00:00:01,929
+Zamknij jedno oko.
+
+3
+00:00:01,929 --> 00:00:02,707
+Teraz drugie.
+
+4
+00:00:04,007 --> 00:00:04,537
+Skacze!
+
+5
+00:00:04,537 --> 00:00:05,831
+Twoja ręka się nie ruszyła.
+
+6
+00:00:06,331 --> 00:00:08,257
+Każde oko widzi go z innego miejsca.
+
+7
+00:00:08,757 --> 00:00:11,138
+Mózg opiera się na jednym z nich: oku dominującym.
+
+8
+00:00:11,638 --> 00:00:13,831
+Zamknij oko dominujące, a kciuk skacze.
+
+9
+00:00:13,831 --> 00:00:15,476
+Zamknij drugie, a zostaje w miejscu.
+
+10
+00:00:15,976 --> 00:00:18,988
+U mniej więcej 2 na 3 osób dominuje prawe oko.
+
+11
+00:00:19,488 --> 00:00:20,015
+Lewe?

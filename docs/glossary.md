@@ -281,3 +281,30 @@ Terms from episodes 19–21 (2026-11-07), with the two new languages (machine-dr
 | Möbius strip | dải Möbius | แถบเมอบิอุส | メビウスの帯 | 뫼비우스의 띠 | 莫比烏斯帶 | pita Möbius | Möbius strip | मोबियस पट्टी | jalur Möbius | wstęga Möbiusa | Möbiusband |
 | half twist | xoắn nửa vòng | บิดครึ่งรอบ | 半回転ねじり | 반 바퀴 꼬기 | 扭轉半圈 | pilinan setengah putaran | kalahating ikot | आधा मोड़ | pintalan separuh pusingan | skręt o pół obrotu | halbe Drehung |
 | linked rings | hai vòng móc vào nhau | ห่วงที่คล้องกัน | つながった輪 | 서로 걸린 고리 | 套在一起的圈 | lingkaran saling mengait | magkakabit na singsing | आपस में फँसे छल्ले | gelung bersangkut | sczepione pętle | verkettete Ringe |
+
+## Glossary additions (ep 66, 2026-12-04; machine-drafted, native check pending; with hi / ms / pl / de)
+
+| English | vi | th | ja | ko | zh-Hant | id | fil | hi | ms | pl | de |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| dominant eye | mắt chủ đạo | ตาข้างถนัด | 利き目 | 주시안 | 主視眼 | mata dominan | dominant eye | प्रमुख आँख | mata dominan | oko dominujące | dominantes Auge |
+| parallax | thị sai | พารัลแลกซ์ | 視差 | 시차 | 視差 | paralaks | parallax | पैरेलैक्स (लंबन) | paralaks | paralaksa | Parallaxe |
+
+## Glossary additions (ep 65, 2026-12-04; machine-drafted, native check pending; with hi / ms / pl / de)
+
+| English | vi | th | ja | ko | zh-Hant | id | fil | hi | ms | pl | de |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| balloon | bóng bay | ลูกโป่ง | 風船 | 풍선 | 氣球 | balon | lobo | गुब्बारा | belon | balon | Luftballon |
+| clear tape | băng dính trong | เทปใส | 透明テープ | 투명 테이프 | 透明膠帶 | selotip bening | clear tape | पारदर्शी टेप | pita pelekat lut sinar | taśma przezroczysta | durchsichtiges Klebeband |
+| tear (crack in rubber) | vết rách | รอยฉีก | 裂け目 | 찢어짐 | 裂口 | robekan | punit | दरार | koyakan | rozdarcie | Riss |
+| pin | kim | เข็ม | 針 | 바늘 | 針 | jarum | aspili | सुई | pin | szpilka | Stecknadel |
+
+## Glossary additions (ep 67, 2026-12-04; machine-drafted, native check pending; with hi / ms / pl / de)
+
+| English | vi | th | ja | ko | zh-Hant | id | fil | hi | ms | pl | de |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Eustachian tube | vòi nhĩ (vòi Eustachian) | ท่อยูสเตเชียน | 耳管 | 이관 (유스타키오관) | 耳咽管（歐氏管） | tuba Eustachius | Eustachian tube | यूस्टेशियन ट्यूब | tiub Eustachio | trąbka Eustachiusza | Eustachische Röhre (Ohrtrompete) |
+| middle ear | tai giữa | หูชั้นกลาง | 中耳 | 중이 | 中耳 | telinga tengah | middle ear | मध्य कान | telinga tengah | ucho środkowe | Mittelohr |
+| ear canal | ống tai | ช่องหู | 外耳道 | 외이도 | 外耳道 | saluran telinga | ear canal | कान की नली | saluran telinga | przewód słuchowy | Gehörgang |
+| cabin pressure | áp suất cabin | ความดันในห้องโดยสาร | 客室の気圧 | 기내 기압 | 機艙氣壓 | tekanan kabin | pressure sa cabin | केबिन का दबाव | tekanan kabin | ciśnienie w kabinie | Kabinendruck |
+
+- eardrum (trial languages, others in the main table): id gendang telinga / fil eardrum / hi कान का पर्दा / ms gegendang telinga / pl błona bębenkowa / de Trommelfell
