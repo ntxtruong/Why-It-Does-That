@@ -1,0 +1,14 @@
+# ep67 retro (ears pop on landing, bella_sarah, 23.9 s, WHY hook, hook=why len=short look=boil, no mascot)
+- Applied from ep61-64: one stage (one big ear in a frontal cutaway) for all 23.9 s, every step a change on it; labels one at a time ("blocked?" struck, "Eustachian", "up"/"down"), none repeating the caption; events on the word by char share (pop 2.38, strike 4.2, tube flash on "nose" 8.72, gulp on "swallow" 10.95, drum flat on "evens" 12.45, pinch 19.48, gum 21.42); `hyperframes check` passed before the first snapshot.
+- Fact-check applied before TTS: "throat" -> "back of your nose"; "air slips out by itself"; "Gently pinch your nose and swallow" (no blowing shown or said); safety notes in the description.
+- Pressure is shown, not told: air dots crowded in the canal vs sparse in the middle ear, the drum bows in/out, sound arcs go grey when it is strained; the window's clouds run up on descent and down on the climb.
+- Own critic pass (contact sheets): first layout was a thin horizontal band with the bottom 45 % empty skin -> ear band drawn 1.4x taller, camera starts at 1.08x, title moved into the empty band above the captions; face-inset fingers read as lips -> a hand from the right with index above and thumb below the nose; the airway box floated while the cutaway closed -> fades with it; the tear spark showed again on closing -> only while opening.
+- Checks: ASR 0/60; QC exit 0 (lit 8-13 %, no still time); 2 s pixel windows 0-22 s: 13-53 % (lowest 0-2 s = boil, clouds, arcs, trembling drum); loop diff ~12 % at low res (boil noise level); dubs ja speed 1.0, zh-Hant 1.02; master 16 MB, delivery 7.9 MB at -14 LUFS.
+- Still weak: below ~1180 px the frame is plain skin (subject ~65 % of the area above the captions); the reveal tube is drawn on flesh with no recognisable nose/throat, only an air box at the right edge; face inset is small (330 px); "Landing." is a 0.5 s caption.
+- Prediction: stayed 52-60 %, avg view 11-13 s. Reason: universal experience (everyone has felt it), visible pop in 2.4 s, big reveal at 7.5-8.7 s; risk: WHY opener without a try-it action, anatomy cutaway looks more like a diagram than ep 62-64's objects.
+
+## Round 2 (review4-65-67: 7.0/10)
+- P1 fixed: 9.3-18.6 s camera pushes to 1.3-1.4x on middle ear + tube + airway (fills y 0-1330 above the captions); the plane window moves into the empty lower-left band (270x360) instead of a corner icon, so there is no flat skin block.
+- P1 fixed: "Eustachian", "up", "down" chips dropped (one text layer); climb/descent shown by big gold arrows (22 px lines) beside the window, matching "Climbing" / "Landing".
+- P2 fixed: face inset in the same lower-left slot, r 165 -> 220 (fingers, gulp, gum larger); "Gum?" 130 px top right.
+- Narration, timing, subtitles, translations and dubs unchanged. Check pass; QC exit 0; 2 s windows 0-22 s: 13-50 %.

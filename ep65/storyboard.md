@@ -1,0 +1,16 @@
+# Ep 65 storyboard (taped balloon + pin, bf_emma by rotation (en-gb), look=flat, target ~21-23 s, no mascot)
+(Phase B: built as planned with a cut-away lens instead of the far-side X-ray (fact-check); pin 1 enters the upper-right edge; final timings in youtube-metadata.md; total 21.6 s.)
+Look: one stage. Big red latex balloon (#FF4A5A, highlight #FFB3B8, knot + curly string at the bottom), ~760 px wide / ~980 px tall, centred at y ~760, filling >= 60 % of the frame. A strip of clear tape (pale blue tint rgba(210,235,255,.45), glossy edge line 8 px, torn ends) across its front, slightly diagonal. Steel pin (#CFD8E3 shaft 10 px, gold head #FFD45E 46 px) enters from the right. Palette (Everyday Physics, not navy, not ep62's green): warm teal wall #17505A with a soft vignette and faint dot pattern, gold glow additive. Layout differs from eps 62-64 (top captions): kara captions at the BOTTOM band (y ~1380-1500, x 60-1020), label slot top-left (y 180-300), nothing important below 1536.
+
+| t (s, est.) | Scene | What happens on screen | Hands over by |
+| --- | --- | --- | --- |
+| 0.0-3.0 | hook | Frame 0: pin already pressing a dimple into the tape, balloon wobbling slightly, title "Tape. Pin. Pop?" (3 words, 110 px, top). Camera 1.1x on the tape. Pin pushes in on "push" (~1.6 s). | pin tip vanishing into the rubber |
+| 3.0-4.0 | hook (hold) | Clean try-it second: pin slides fully in, balloon flinches, NO bang; tiny air puff and a hiss line at the pin (SFX hiss). Only pin + balloon move. | the puff |
+| 4.0-7.0 | guess | Struck label "blocked?" top-left (struck on "all the way through", ~6.4 s). Balloon goes semi-transparent X-ray for 0.8 s: the pin shaft is seen inside the balloon past the rubber wall, then skin returns. | camera slides left to bare rubber |
+| 7.2-9.0 | reveal | Second pin comes in on the bare side. On "bare rubber" (~7.8 s) it touches: white flash, a tear shoots out from the hole both ways, time slows (ramp to ~0.02x), rising tone. Strongest event. Balloon stays full frame, frozen mid-tear. | the frozen tear tips |
+| 9.0-15.5 | why | Inside the same frozen balloon: rubber grid lines appear on the skin, stretched; outward arrows (8+ px) pull on the hole -> "tight" label; on "races round" the tear tips crawl round the balloon (slow motion still moving) -> "rip". Camera swings to the taped hole: the tape grid holds, the hole stays a dot, arrows stop at the tape edge -> "held" (one label at a time, out before in). | camera back on the crawling tear |
+| 15.5-17.5 | speed | "faster than a blink": slow motion releases, real-speed BANG, balloon shreds into rubber scraps flying out, flash; a blink-eye icon not needed (keep one layer). | scraps flying off frame |
+| 17.5-19.5 | end | Fresh taped balloon pops back into place (whoosh), pin swings to the tape, "Pop?" replaces the title slot. | last frame = frame 0 pose (pin dimpling the tape), loop |
+
+SFX (planned, re-time to TTS): creak 1.6 (pin pressing), hiss 3.2-4.0, strike 6.4, flash/whoomp + rising tone 7.8, tick-tick crawl 10-15, bang 15.8, whoosh 17.6.
+Risks: claim 2 (pin "all the way through") must match the demo; the 7-9 s event depends on TTS timing (guess beat may need trimming if "bare rubber" lands after 9 s). Something moves every 2 s: hook pin, hold puff, X-ray, tear, crawling tips, bang, re-entry.

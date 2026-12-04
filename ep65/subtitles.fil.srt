@@ -1,0 +1,35 @@
+1
+00:00:00,150 --> 00:00:01,098
+Tape sa lobo.
+
+2
+00:00:01,098 --> 00:00:02,783
+Ngayon, itusok ang aspili hanggang tumagos.
+
+3
+00:00:04,283 --> 00:00:04,636
+Walang putok.
+
+4
+00:00:04,636 --> 00:00:06,651
+At tumagos ang aspili sa goma.
+
+5
+00:00:07,151 --> 00:00:08,603
+Ngayon, subukan sa walang tape.
+
+6
+00:00:09,103 --> 00:00:14,025
+Hinihila ng nakabanat na goma ang maliit na butas para maging punit, at tumatakbo ang punit paikot sa lobo.
+
+7
+00:00:14,025 --> 00:00:16,513
+Hawak ng tape ang mga gilid, kaya hindi makatakbo ang punit.
+
+8
+00:00:17,013 --> 00:00:18,547
+Lahat mas mabilis pa sa kurap.
+
+9
+00:00:19,047 --> 00:00:19,672
+Puputok?

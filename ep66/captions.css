@@ -1,0 +1,4 @@
+      /* ep66 (v5, "Your Brain Is Tricking You", rose-plum wall; no mascot): kara captions span x 60-1020 in the lower band (y 1352-1450), over the forearm, clear of thumb and clock. */
+      .kara { position: absolute; left: 60px; top: 1352px; width: 960px; text-align: center; font-size: 66px; font-weight: 900; line-height: 1.08; letter-spacing: -0.01em; color: #FFFFFF; padding: 12px 20px 16px; background: rgba(30, 10, 40, 0.9); border-radius: 22px; transform-origin: center center; }
+      .kara b { color: #FFC15E; font-weight: 900; }
+      html, body { background: #1e0c2c !important; }

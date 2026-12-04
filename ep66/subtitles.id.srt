@@ -1,0 +1,43 @@
+1
+00:00:00,150 --> 00:00:01,151
+Acungkan jempol, luruskan lengan.
+
+2
+00:00:01,151 --> 00:00:01,929
+Tutup satu mata.
+
+3
+00:00:01,929 --> 00:00:02,707
+Sekarang yang lain.
+
+4
+00:00:04,007 --> 00:00:04,537
+Jempolnya melompat!
+
+5
+00:00:04,537 --> 00:00:05,831
+Tanganmu tidak bergerak.
+
+6
+00:00:06,331 --> 00:00:08,257
+Tiap mata melihatnya dari posisi berbeda.
+
+7
+00:00:08,757 --> 00:00:11,138
+Otakmu lebih mengandalkan salah satunya: mata dominan.
+
+8
+00:00:11,638 --> 00:00:13,831
+Tutup mata dominan, jempolnya melompat.
+
+9
+00:00:13,831 --> 00:00:15,476
+Tutup yang lain, jempolnya diam.
+
+10
+00:00:15,976 --> 00:00:18,988
+Pada sekitar 2 dari 3 orang, mata dominannya mata kanan.
+
+11
+00:00:19,488 --> 00:00:20,015
+Kiri?
