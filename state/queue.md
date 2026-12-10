@@ -4,7 +4,7 @@ Open work carried between runs. The coordinator reads this first and updates it 
 
 ## In progress
 
-(none) 2026-12-08 run v20: same blocker (claude-in-chrome 0 browsers, no built-in browser tools, vidIQ 5 credits, resets 2026-12-26), nothing built; eps 65-67 were finished and scheduled on 2026-12-05. 2026-12-03 run v20: same blocker again (claude-in-chrome 0 browsers, no built-in browser tools, vidIQ 5 credits, resets 2026-12-26), nothing built. 2026-12-01 run v20: no new Shorts built. Reason: no browser reachable (claude-in-chrome lists 0 browsers, no built-in browser tools) and vidIQ has 5 credits; new videos could not be finished (subs, translations, dubs, music), and 61–64 are already Public and still unfinished. Resume building when a browser is reachable.
+(none) 2026-12-10 run v20: same blocker (claude-in-chrome 0 browsers, no built-in browser tools, vidIQ 5 credits, resets 2026-12-26), nothing built. 2026-12-08 run v20: same blocker (claude-in-chrome 0 browsers, no built-in browser tools, vidIQ 5 credits, resets 2026-12-26), nothing built; eps 65-67 were finished and scheduled on 2026-12-05. 2026-12-03 run v20: same blocker again (claude-in-chrome 0 browsers, no built-in browser tools, vidIQ 5 credits, resets 2026-12-26), nothing built. 2026-12-01 run v20: no new Shorts built. Reason: no browser reachable (claude-in-chrome lists 0 browsers, no built-in browser tools) and vidIQ has 5 credits; new videos could not be finished (subs, translations, dubs, music), and 61–64 are already Public and still unfinished. Resume building when a browser is reachable.
 
 ## Waiting for browser finishing (step 10 of docs/runbook.md)
 
