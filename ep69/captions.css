@@ -1,0 +1,4 @@
+      /* ep69 (v5, "Your Brain Is Tricking You", violet party palette, look=flat; no mascot): kara captions span x 60-1020 at the BOTTOM band (y 1384-1480), title/labels/question at the top slot. */
+      .kara { position: absolute; left: 60px; top: 1384px; width: 960px; text-align: center; font-size: 64px; font-weight: 900; line-height: 1.08; letter-spacing: -0.01em; color: #FFF6EA; padding: 12px 20px 16px; background: rgba(30, 10, 46, 0.9); border-radius: 22px; transform-origin: center center; }
+      .kara b { color: #FFCE3C; font-weight: 900; }
+      html, body { background: #1c0a30 !important; }

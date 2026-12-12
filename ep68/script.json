@@ -1,0 +1,51 @@
+{
+ "title": "Why honey coils like a rope when you pour it from high up",
+ "format": "short",
+ "voice": "auto",
+ "pause_note": "v5, Kitchen Science, hook=try len=short look=flat, DO + WEIRD. Frame 0: a spoon high up, a thin gold honey thread falling straight onto a big slice of toast, the bottom already winding into a neat turning coil; title 'Why does it coil?'. Wrong guess 'twisting?' struck on 'falls straight'. Reveal at ~8 s on 'stops': slow-mo, the bottom of the thread slams to a stop on the toast (flash, ring, flow dots pile up). Why: honey keeps arriving from above, the bottom is squashed (arrows) and buckles sideways; each bend is carried round into a coil. Consequence: a rope dropped on the floor coils the same way (Brun 2017 analogy). One-word question 'Shampoo?'. Last frame = frame 0. No mascot.",
+ "related_episode": 63,
+ "scenes": [
+  {
+   "id": "hook",
+   "beats": [
+    "Pour honey from high. It coils like a rope!"
+   ]
+  },
+  {
+   "id": "guess",
+   "beats": [
+    "It isn't twisting. It falls straight."
+   ]
+  },
+  {
+   "id": "reveal",
+   "beats": [
+    "Then the bottom stops dead on the toast."
+   ]
+  },
+  {
+   "id": "why",
+   "beats": [
+    "Honey keeps piling on top, so the thread is squashed, and buckles sideways."
+   ]
+  },
+  {
+   "id": "coil",
+   "beats": [
+    "Each bend gets pushed round and round. A coil."
+   ]
+  },
+  {
+   "id": "rope",
+   "beats": [
+    "Drop a rope. Same thing."
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Shampoo?"
+   ]
+  }
+ ]
+}

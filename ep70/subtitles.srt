@@ -1,0 +1,35 @@
+1
+00:00:00,150 --> 00:00:02,381
+Why are so many manhole covers round?
+
+2
+00:00:02,881 --> 00:00:03,784
+Not for looks.
+
+3
+00:00:03,784 --> 00:00:04,881
+Try a square lid.
+
+4
+00:00:05,381 --> 00:00:06,621
+Tip it on its edge,
+
+5
+00:00:07,021 --> 00:00:09,123
+and it slips through, corner to corner.
+
+6
+00:00:09,623 --> 00:00:12,426
+A circle is the same width every way you turn it.
+
+7
+00:00:12,926 --> 00:00:16,091
+So a round lid can never fall into its own hole.
+
+8
+00:00:16,591 --> 00:00:18,982
+And you can roll it, instead of lifting it.
+
+9
+00:00:19,482 --> 00:00:20,279
+Triangle?
