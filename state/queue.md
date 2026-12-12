@@ -21,3 +21,5 @@ Open work carried between runs. The coordinator reads this first and updates it 
 - [ ] ep61 leftovers also: music, end screen, thumbnail, verify dubs published.
 
 - [ ] 2026-12-01: eps 61–64 are PUBLIC (scheduled by Trường): the 'schedule 63/64' item is moot. Browser finishing still open for 61–64: music (61), end screen, thumbnail, verify ja/zh dubs published. Needs any device with the Claude app/Chrome open.
+
+- 2026-12-05 (Friday, Chrome ext): ep61 music added (Spring In My Step, 'Không cần ghi công' confirmed, mix 16, saved; processing, re-check 'publishedAudioswaps'/dubs still published). ja + zh-Hant dubs verified 'Đã xuất bản' on eps 61-64. End screen: not available for Shorts (Studio editor row greyed, no section on details page) -> N/A for 61-64. Thumbnail: Shorts have no custom-thumbnail upload on desktop Studio -> N/A. Items for 61-64 closed.
