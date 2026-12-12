@@ -1,0 +1,55 @@
+{
+ "title": "Why manhole covers are round",
+ "format": "short",
+ "voice": "auto",
+ "pause_note": "v5, Why Is It Designed Like That?, hook=why len=short look=boil (boil only on this Short). One stage, top view of a street: ONE big cast-iron manhole cover over its hole. Frame 0: the round lid hovers on its edge over the open hole, spinning, and never drops in; title 'Why are they round?'. Lid clangs into its seat. Wrong guess 'looks?' struck on 'Not for looks'. The lid morphs into a square over a square hole; tipped on edge and turned to the diagonal it slips through (strongest event ~8 s, crash, dust). Back to round: the lid on edge spins over the hole, both ends always on the lip. Rolls. One-word question 'Triangle?'; lid back to the frame-0 spin (loop). No mascot.",
+ "related_episode": 54,
+ "scenes": [
+  {
+   "id": "hook",
+   "beats": [
+    "Why are so many manhole covers round?"
+   ]
+  },
+  {
+   "id": "guess",
+   "beats": [
+    "Not for looks. Try a square lid."
+   ]
+  },
+  {
+   "id": "reveal",
+   "beats": [
+    "Tip it on its edge,",
+    "and it slips through, corner to corner."
+   ],
+   "gaps": [
+    0.4
+   ]
+  },
+  {
+   "id": "why",
+   "beats": [
+    "A circle is the same width every way you turn it."
+   ]
+  },
+  {
+   "id": "never",
+   "beats": [
+    "So a round lid can never fall into its own hole."
+   ]
+  },
+  {
+   "id": "roll",
+   "beats": [
+    "And you can roll it, instead of lifting it."
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Triangle?"
+   ]
+  }
+ ]
+}

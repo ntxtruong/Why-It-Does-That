@@ -1,0 +1,19 @@
+◆  Capturing 9 frames at [19.6s, 20s, 20.9s, 21.8s, 22.4s, 23s, 23.6s, 24.2s, 24.8s] from ep68
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /root/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+
+   Fonts: 1 loaded, 4 unused
+
+◇  9 snapshots saved to snapshots/
+   snapshots/frame-00-at-19.6s.png
+   snapshots/frame-01-at-20s.png
+   snapshots/frame-02-at-20.9s.png
+   snapshots/frame-03-at-21.8s.png
+   snapshots/frame-04-at-22.4s.png
+   snapshots/frame-05-at-23s.png
+   snapshots/frame-06-at-23.6s.png
+   snapshots/frame-07-at-24.2s.png
+   snapshots/frame-08-at-24.8s.png
+   contact-sheet.jpg (grid view for AI review)
+   --describe: GEMINI_API_KEY not set, skipping

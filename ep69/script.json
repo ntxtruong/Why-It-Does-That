@@ -1,0 +1,47 @@
+{
+ "title": "Why you hear your name across a noisy room",
+ "format": "short",
+ "voice": "auto",
+ "pause_note": "v5, Your Brain Is Tricking You, hook=why len=short look=flat, no mascot. Cocktail-party effect. One stage: a big listener's head in profile (facing left) at a party, name tag ALEX, a crowd of silhouettes on the left whose word bubbles stream into the big ear. Frame 0: grey 'blah' bubbles flowing, one gold 'ALEX!' bubble already among them; title 'Heard your name?'. Wrong guess 'louder?' struck. Reveal 7.5-9 s: the skull opens into a cutaway, a mixing desk of faders (one per voice) lights up. Why: faders slide down (not off), the name's fader slams up. Consequence: lights out, eyes shut, the name still spikes the brain. End 'Nickname?'; loop to frame 0.",
+ "related_episode": 58,
+ "scenes": [
+  {
+   "id": "hook",
+   "beats": [
+    "Loud party. Every voice is a blur... then, your name."
+   ],
+   "hold": 0.6
+  },
+  {
+   "id": "guess",
+   "beats": [
+    "It wasn't louder. Your ears heard every voice the same."
+   ]
+  },
+  {
+   "id": "reveal",
+   "beats": [
+    "Your brain was quietly listening to all of them."
+   ]
+  },
+  {
+   "id": "why",
+   "beats": [
+    "It turns most voices down, not off. And your own name slips through."
+   ],
+   "hold": 0.5
+  },
+  {
+   "id": "sleep",
+   "beats": [
+    "It even reacts to your name while you sleep."
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Nickname?"
+   ]
+  }
+ ]
+}

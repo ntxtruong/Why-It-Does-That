@@ -1,0 +1,4 @@
+      /* ep68 (v5, Kitchen Science, wine-red kitchen wall, honey gold, look=flat; no mascot): kara captions span x 60-1020 in the BOTTOM band. */
+      .kara { position: absolute; left: 60px; top: 1372px; width: 960px; text-align: center; font-size: 64px; font-weight: 900; line-height: 1.08; letter-spacing: -0.01em; color: #FFFFFF; padding: 12px 20px 16px; background: rgba(44, 10, 24, 0.9); border-radius: 22px; transform-origin: center center; }
+      .kara b { color: #FFC83A; font-weight: 900; }
+      html, body { background: #3a0e1e !important; }

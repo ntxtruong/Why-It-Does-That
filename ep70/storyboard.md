@@ -1,0 +1,17 @@
+# Ep 70 storyboard (manhole covers, am_michael by rotation, look=boil, 22.2 s, no mascot)
+Narration measured with TTS (am_michael, auto): hook 0.15-2.38 ("round" ~2.0), guess 2.88-4.88 ("Not" 2.9, "square" ~4.35), reveal 5.38-6.62 ("edge" ~6.3) + 7.02-9.12 ("slips" ~7.4, "corner" ~8.2), why 9.62-12.43 ("same width" ~10.4, "every way" ~11.3), never 12.93-16.09 ("never" ~14.1, "own hole" ~15.3), roll 16.59-18.98 ("roll" ~17.3, "lifting" ~18.4), end 19.48-20.28 "Triangle?", total 22.23 s. Events by char share.
+
+Look: ONE stage for the whole Short, top view of a street: one big cast-iron cover (bronze, gold rim, brightest thing) over its dark shaft (ladder rungs inside) set in a steel frame with a seat (lip); hole r 390, lid r 445, frame r 470, centred (540, 780): ~87 % of the width. Pillar palette "Why Is It Designed Like That?": warm asphalt grey-brown, safety-yellow road paint, orange accents; not navy. Boil 12 Hz on outlines, fixed hashes on labels. Title chip top (y ~190), kara captions bottom band (y ~1384), one label at a time in the upper-right slot, out before in.
+
+| t (s) | Scene | On screen | Hands over by |
+| --- | --- | --- | --- |
+| 0-2.7 | hook | Frame 0: the round lid tilted on its edge, hovering and spinning over the open shaft; its rim scrapes the lip (sparks), it never drops in. "Why are they round?". On "round" (~2.0) it flops flat into its seat: clang, dust ring. | lid lying in its seat |
+| 2.7-5.2 | guess | "looks?" chip; struck on "Not" (~3.2); light sweep on the lid. On "square" (~4.35) lid, hole and frame morph into squares (whoosh). | square lid in a square seat |
+| 5.2-9.5 | reveal | Lid lifts, turns 45 deg to the diagonal and tips onto its edge on "edge" (~6.3); dashed gold diagonal + "diagonal" chip. On "slips" (7.4) it drops into the shaft, shrinking and darkening; crash + dust + camera shake ~8.05 (strongest event, 7.5-9 s); camera pushed in; gold arrow corner to corner. | lid lying at the bottom of the shaft |
+| 9.5-12.8 | why | Hole and frame morph round again; the lid rises out of the shaft as a round lid on edge (a bar, both ends on the lip, gold contact sparks) on "same width"; on "every way you turn it" it turns 180 deg leaving a fan of ghost bars, ends always on the lip. | bar resting on the lip |
+| 12.8-16.4 | never | "lip" chip at the seat; on "never" (14.1) and "fall" (14.5) the lid is shoved down twice, both ends clang on the lip and bounce back; on "hole" (15.3-15.9) it flops flat into its seat (clang). | flat lid |
+| 16.4-19.3 | roll | Lid stands on edge and rolls along the street (tread ticks scrolling, track dots behind), then back to the hole; "~100 kg" chip on "lifting". | lid back at the hole |
+| 19.3-22.2 | end | "Triangle?" big at the top; lid, hole and frame morph into triangles, the triangle lid lifts, tilts and teeters over its hole (left open); then back to round and into the frame-0 tilt spin with the title back: last frame = frame 0 (loop). | loop |
+
+SFX planned: scrape ticks 0.2-1.8, thud+chime clang 2.2, crack (strike) 3.2, whoosh 4.3, tick 6.3, whoosh 7.4, thud + crack crash 8.05, rise 9.6, ticks on contact 10.4 / 11.3-12.3, thud clangs 14.1 / 14.5, thud 15.8, whoosh 16.7, ticks rolling 17.2-18.6, pop 19.45, whoosh 19.6, tick 20.6 / 21.0, whoosh 21.4.
+Risks: top view of a lid "on its edge" is a bar; reads only with the tilt in-between frames and the shadow. Rolling in top view is a bar moving along its length: tread ticks and the track must carry it.

@@ -308,3 +308,32 @@ Terms from episodes 19–21 (2026-11-07), with the two new languages (machine-dr
 | cabin pressure | áp suất cabin | ความดันในห้องโดยสาร | 客室の気圧 | 기내 기압 | 機艙氣壓 | tekanan kabin | pressure sa cabin | केबिन का दबाव | tekanan kabin | ciśnienie w kabinie | Kabinendruck |
 
 - eardrum (trial languages, others in the main table): id gendang telinga / fil eardrum / hi कान का पर्दा / ms gegendang telinga / pl błona bębenkowa / de Trommelfell
+
+## Glossary additions (ep 70, 2026-12-12; machine-drafted, native check pending; with hi / ms / pl / de)
+
+| English | vi | th | ja | ko | zh-Hant | id | fil | hi | ms | pl | de |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| manhole cover | nắp cống | ฝาท่อ | マンホールのふた | 맨홀 뚜껑 | 人孔蓋 | tutup manhole | takip ng manhole | मैनहोल का ढक्कन | penutup lurang | pokrywa włazu | Kanaldeckel |
+| lip (seat of the frame) | gờ đỡ | ขอบรอง | 受け（段） | 턱 | 凸緣 | bibir | gilid (lip) | किनारा (लिप) | bibir | występ | Auflage |
+| diagonal | đường chéo | แนวทแยง | 対角線 | 대각선 | 對角線 | diagonal | diagonal | विकर्ण | pepenjuru | przekątna | Diagonale |
+| Reuleaux triangle | tam giác Reuleaux | สามเหลี่ยมรูโลซ์ | ルーローの三角形 | 뢸로 삼각형 | 勒洛三角形 | segitiga Reuleaux | Reuleaux triangle | रूलो त्रिभुज | segi tiga Reuleaux | trójkąt Reuleaux | Reuleaux-Dreieck |
+| same width every way (constant width) | rộng như nhau theo mọi hướng | กว้างเท่ากันทุกทิศ | 定幅（どの向きでも幅が同じ） | 정폭 | 定寬 | lebar konstan | parehong lapad sa lahat ng direksyon | स्थिर चौड़ाई | lebar malar | stała szerokość | konstante Breite (Gleichdick) |
+
+## Glossary additions (ep 68, 2026-12-12; machine-drafted, native check pending; with hi / ms / pl / de)
+
+| English | vi | th | ja | ko | zh-Hant | id | fil | hi | ms | pl | de |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| honey | mật ong | น้ำผึ้ง | はちみつ | 꿀 | 蜂蜜 | madu | honey (pulot) | शहद | madu | miód | Honig |
+| liquid rope coiling | sự cuộn của dây chất lỏng | การขดของสายของเหลว | 液体ロープのコイリング | 액체 밧줄 감김 | 液體繩索盤繞 | gulungan tali cairan | liquid rope coiling | द्रव रस्सी का कुंडलन | gelungan tali cecair | zwijanie się cieczowej liny | Flüssigkeitsseil-Aufwicklung |
+| buckle (bend sideways under squeezing) | oằn | โก่ง | 座屈（横に曲がる） | 좌굴 (옆으로 휨) | 挫曲 | melengkung | bumaluktot | बगल में मुड़ना | melentur | wyboczenie (wygięcie na bok) | Knicken |
+| coil (noun) | cuộn | ขด | 渦（コイル） | 똬리 | 線圈 | gulungan | pulupot | कुंडली | gelung | zwój | Windung |
+| toast | bánh mì nướng | ขนมปังปิ้ง | トースト | 토스트 | 吐司 | roti panggang | toast | टोस्ट | roti bakar | tost | Toast |
+
+## Glossary additions (ep 69, 2026-12-12; machine-drafted, native check pending; with hi / ms / pl / de)
+
+| English | vi | th | ja | ko | zh-Hant | id | fil | hi | ms | pl | de |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| cocktail party effect | hiệu ứng tiệc cocktail | ปรากฏการณ์งานเลี้ยงค็อกเทล | カクテルパーティー効果 | 칵테일 파티 효과 | 雞尾酒會效應 | efek pesta koktail | cocktail party effect | कॉकटेल पार्टी इफ़ेक्ट | kesan parti koktel | efekt przyjęcia koktajlowego | Cocktailparty-Effekt |
+| selective attention | chú ý có chọn lọc | ความสนใจแบบเลือกสรร | 選択的注意 | 선택적 주의 | 選擇性注意 | perhatian selektif | selective attention | चयनात्मक ध्यान | perhatian terpilih | uwaga selektywna | selektive Aufmerksamkeit |
+| attenuation (of attention) | sự suy giảm | การลดทอน | 減衰 | 약화 | 衰減 | atenuasi | attenuation | एटेन्युएशन (क्षीणन) | atenuasi | osłabianie | Abschwächung |
+| nickname | biệt danh | ชื่อเล่น | あだ名 | 별명 | 綽號 | nama panggilan | palayaw | उपनाम | nama timangan | przezwisko | Spitzname |
