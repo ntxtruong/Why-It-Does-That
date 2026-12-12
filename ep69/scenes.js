@@ -9,16 +9,18 @@ window.NODIP = window.NOPUSH;
 const BGT = [74, 28, 104], BGB = [28, 10, 48], SKIN = [255, 202, 162], SKIN_D = [232, 158, 120], OUTL = [40, 14, 40];
 const HAIR = [104, 58, 44], HAIR_L = [150, 92, 64], SHIRT = [38, 170, 156], SHIRT_D = [24, 120, 112];
 const CREAM = [255, 246, 232], TAGRED = [226, 64, 84], INKD = [40, 22, 52], GOLDC = [255, 206, 60];
-const BRAIN = [246, 164, 196], BRAIN_D = [196, 96, 140], CAV = [70, 22, 46], DESK = [36, 22, 54], SLOT = [14, 8, 22];
+const BRAIN = [246, 164, 196], BRAIN_D = [196, 96, 140], CAV = [70, 22, 46], DESK_C = [36, 22, 54], SLOT = [14, 8, 22];
 const VOICES = [[80, 226, 236], [186, 140, 255], [130, 230, 120], [255, 140, 120], GOLDC];   // friend, guest A, B, C, the name
 const GUEST = [120, 66, 150], GUEST_D = [78, 40, 104];
 const TOT = () => TL.total;
 
 // ---- camera: [time, scale, cx, cy]; world (cx, cy) lands on screen (540, 760) ----
-const C0 = [1.0, 540, 760];
-const CAM = [[-2, ...C0], [-1, ...C0], [0, ...C0], [2.9, 1.0, 540, 760], [4.3, 1.28, 690, 820], [7.5, 1.34, 720, 815],
-  [8.55, 1.2, 730, 640], [10.6, 1.22, 730, 650], [12.7, 1.24, 720, 660], [13.5, 1.08, 620, 700], [15.3, 1.1, 640, 700],
-  [17.6, 1.18, 700, 680], [19.9, ...C0], [30, ...C0], [31, ...C0]];
+const C0 = [1.06, 560, 790];
+// round 2 (review 7): guess pushes onto the ear with a tall meter on its right; reveal tilts up as the lid flies at 7.6;
+// why dives into the brain so the mixing desk fills ~40 % of the frame; sleep pulls back to the closed eye.
+const CAM = [[-2, ...C0], [-1, ...C0], [0, ...C0], [2.9, 1.06, 560, 790], [4.4, 1.3, 860, 830], [7.3, 1.34, 880, 825],
+  [8.2, 1.2, 730, 640], [9.55, 1.24, 760, 620], [10.55, 1.75, 815, 570], [12.7, 1.78, 815, 572], [14.85, 1.75, 815, 570],
+  [15.75, 1.12, 660, 690], [17.6, 1.16, 680, 680], [19.9, ...C0], [30, ...C0], [31, ...C0]];
 function camAt(T) {
   let i = 1; while (i < CAM.length - 2 && T >= CAM[i + 1][0]) i++;
   const p0 = CAM[i - 1], p1 = CAM[i], p2 = CAM[i + 1], p3 = CAM[i + 2], u = clamp((T - p1[0]) / (p2[0] - p1[0]));
@@ -30,27 +32,33 @@ function camSet(T) { const [s, cx, cy] = camAt(T); g.setTransform(s, 0, 0, s, 54
 
 // ---- state as pure functions of T ----
 const NAME1 = 2.97, NAME2 = 13.56, NAME3 = 16.75, END_Q = 18.07;
-const lidOpen = T => seg(T, 7.95, 8.45) * (1 - seg(T, 19.0, 19.7));
+const lidOpen = T => seg(T, 7.6, 8.05) * (1 - seg(T, 19.0, 19.7));
 const dimAt = T => seg(T, 15.35, 15.9) * (1 - seg(T, 17.5, 18.0));          // sleep: room lights down
 const eyeClosed = T => seg(T, 15.6, 15.85) * (1 - seg(T, 17.85, 18.05));
 const surprise = T => Math.max(win(T, NAME1 - 0.05, 4.1, 0.12), win(T, NAME2 - 0.02, 14.9, 0.12), win(T, 20.75, 99, 0.1));
 const turnAt = T => -0.045 * Math.max(win(T, NAME1, 4.0, 0.25), win(T, NAME2, 15.0, 0.25));
+// desk / brain zoom inside the head (1 = resting size): grows as the camera dives in, shrinks for sleep, back for the loop
+const zoomK = T => seg(T, 9.6, 10.6) - (2 / 3) * seg(T, 14.9, 15.7) - (1 / 3) * seg(T, 18.4, 19.0);
+const DK_A = [815, 640], BK_A = [835, 640];
+const dkAt = T => 1 + 0.5 * zoomK(T), bkAt = T => 1 + 0.45 * zoomK(T);
+const deskPt = (x, y, T) => { const k = dkAt(T); return [DK_A[0] + (x - DK_A[0]) * k, DK_A[1] + (y - DK_A[1]) * k]; };
+const hookQuiet = T => Math.max(1 - seg(T, 3.0, 3.6), seg(T, 19.9, 20.5));
 // fader level per voice (0..1)
 function fader(i, T) {
   const jig = (a, f) => a * Math.sin(T * f + i * 1.9);
   let v;
-  if (i === 0) v = 0.78 - 0.6 * seg(T, 15.5, 16.0) + 0.6 * seg(T, 18.6, 19.2);
+  if (i === 0) v = 0.8 - 0.6 * seg(T, 15.5, 16.0) + 0.6 * seg(T, 18.6, 19.2);
   else {
-    const td = [0, 11.0, 11.3, 11.6, 11.9][i];
-    v = 0.74 - 0.56 * seg(T, td, td + 0.25) + 0.56 * seg(T, 18.6 + 0.1 * i, 19.2 + 0.1 * i);
+    const td = [0, 11.0, 11.3, 11.6, 11.9][i];   // snap down with a small bounce (spring), not a slow slide
+    v = 0.78 - 0.66 * clamp(spring(T, td, 22, 0.45), 0, 1.15) + 0.66 * seg(T, 18.6 + 0.1 * i, 19.2 + 0.1 * i);
   }
-  const listen = seg(T, 8.5, 8.9);   // all faders jiggle while the brain "listens"
-  v += listen * jig(0.06, 7 + i) * (1 - seg(T, 10.9, 11.2)) + 0.02 * Math.sin(T * 9 + i);
+  const listen = seg(T, 8.3, 8.7);   // all faders bob hard while the brain "listens"
+  v += listen * jig(0.13, 8 + i) * (1 - seg(T, 10.8, 11.0)) + 0.03 * Math.sin(T * 9 + i);
   if (i === 4) v += 0.86 * Math.max(spring(T, NAME2 + 0.05, 14, 0.4) * (1 - seg(T, 14.6, 15.3)), 0.75 * spring(T, NAME3 + 0.02, 16, 0.35) * (1 - seg(T, 17.2, 17.7)));
   return clamp(v, 0.04, 1.05);
 }
 // how much a voice's bubbles show in the room (turned-down voices fade but never vanish)
-const voiceVis = (i, T) => { const td = [0, 11.0, 11.3, 11.6, 11.9][i]; const down = i === 0 ? 0 : seg(T, td, td + 0.25) * (1 - seg(T, 18.6, 19.3)); return lerp(1, 0.38, down) * (1 - (i === 0 ? 0.5 : 0.4) * dimAt(T)); };
+const voiceVis = (i, T) => { const td = [0, 11.0, 11.3, 11.6, 11.9][i]; const down = i === 0 ? 0 : seg(T, td, td + 0.25) * (1 - seg(T, 18.6, 19.3)); return lerp(1, 0.45, down) * (1 - (i === 0 ? 0.5 : 0.4) * dimAt(T)); };
 
 // ---- guests: mouth position, colour, scale ----
 const SPK = [
@@ -98,19 +106,19 @@ function goldAt(T, G) {
   const [t0, d, big] = G, r = T - t0, u = r / d; if (u < 0 || u > 1) return null;
   const m = [140, 380];
   if (big === 1) {   // arrives next to the face, swells on "name", then dives into the ear
-    const A = 3.82, p = r < A ? 0.3 * eio(r / A) : r < A + 0.55 ? lerp(0.3, 0.36, (r - A) / 0.55) : lerp(0.36, 1, eio((r - A - 0.55) / (d - A - 0.55)));
+    const A = 3.82, p = r < A ? lerp(0.2, 0.3, eio(r / A)) : r < A + 0.55 ? lerp(0.3, 0.36, (r - A) / 0.55) : lerp(0.36, 1, eio((r - A - 0.55) / (d - A - 0.55)));
     const [x, y] = bpath(m, p), sw = r > A - 0.1 ? clamp(spring(r, A - 0.1, 12, 0.45), 0, 1.3) : 0;
-    return [x, y, 1.0 * (1 + 0.35 * sw) * (1 - 0.8 * seg(p, 0.45, 0.9)), 1 - seg(u, 0.95, 1)];
+    return [x, y, 1.2 * (1 + 0.3 * sw) * (1 - 0.8 * seg(p, 0.45, 0.9)), seg(r, 0, 0.3) * (1 - seg(u, 0.95, 1))];
   }
   const [x, y] = bpath(m, eio(u));
   const s = (0.84 + 0.16 * seg(u, 0, 0.1)) * (1 - 0.85 * seg(u, 0.7, 1)) * (big === 0.35 ? 1.1 : 1);
-  return [x, y, s, (1 - seg(u, 0.93, 1)) * (G === GOLDS[4] ? 0.75 : 1)];
+  return [x, y, s, (1 - seg(u, 0.93, 1))];
 }
 // dots travelling up the wires from the ear to the faders (reveal onwards)
 const WIRE_START = [790, 790];
-const faderX = i => 662 + i * 74, SLOT_Y0 = 446, SLOT_Y1 = 606;
-function wirePt(i, u) {
-  const A = WIRE_START, B = [faderX(i), SLOT_Y1 + 40], C = [lerp(A[0], B[0], 0.5) + 30, 720];
+const faderX = i => 662 + i * 74, SLOT_Y0 = 444, SLOT_Y1 = 650, DESK = [624, 392, 382, 320];
+function wirePt(i, u, T) {
+  const A = WIRE_START, B = deskPt(faderX(i), DESK[1] + DESK[3], T), C = [lerp(A[0], B[0], 0.5) + 30, Math.max(720, B[1] + 20)];
   const v = 1 - u; return [v * v * A[0] + 2 * v * u * C[0] + u * u * B[0], v * v * A[1] + 2 * v * u * C[1] + u * u * B[1]];
 }
 
@@ -157,13 +165,7 @@ function body(T) {
   // shirt and name tag
   g.save(); smooth([[140, 2100], [230, 1360], [420, 1236], [640, 1200], [960, 1212], [1200, 1260], [1220, 2100]], SHIRT, OUTL, 10);
   poly([[640, 1200], [700, 1290], [780, 1214]], SHIRT_D, 1, 10);
-  const tx = 300, ty = 1238, tw = 250, th = 132;
-  const tagA = 1 - seg(camAt(T)[0], 1.02, 1.06); g.save(); g.globalAlpha = tagA; g.translate(tx + tw / 2, ty + th / 2); g.rotate(-0.06);
-  rrect(-tw / 2, -th / 2, tw, th, 16, CREAM, tagA, OUTL, 6);
-  g.save(); g.beginPath(); g.roundRect(-tw / 2, -th / 2, tw, 46, [16, 16, 0, 0]); g.fillStyle = css(TAGRED); g.fill(); g.restore();
-  text("HELLO", 0, -th / 2 + 24, 40, CREAM, "center", 900, tagA);
-  text("ALEX", 0, 30, 64, INKD, "center", 900, tagA);
-  g.restore(); g.restore();
+  g.restore();
 }
 function ear(T) {
   const [ex, ey] = [800, 850];
@@ -204,35 +206,39 @@ function brain(T) {
   const k = lidOpen(T); if (k <= 0.01) return;
   g.save(); g.globalAlpha = clamp(k * 2);
   // skull cavity, then the brain
+  const bk = bkAt(T); g.save(); g.translate(BK_A[0], BK_A[1]); g.scale(bk, bk); g.translate(-BK_A[0], -BK_A[1]);
   g.fillStyle = css(CAV); g.beginPath(); g.ellipse(840, 560, 300, 210, 0, 0, TAU2); g.fill();
-  const flashA = Math.max(win(T, 7.98, 8.7, 0.1), win(T, NAME2, 14.3, 0.08), 0.8 * win(T, NAME3, 17.3, 0.08));
+  const flashA = Math.max(win(T, 7.62, 8.5, 0.1), win(T, NAME2, 14.3, 0.08), 0.8 * win(T, NAME3, 17.3, 0.08));
   const gold = Math.max(win(T, NAME2, 14.6, 0.08), win(T, NAME3, 17.4, 0.08));
   const bc = mix(BRAIN, [255, 214, 120], gold * 0.6);
   smooth([[560, 560], [580, 450], [660, 380], [780, 350], [920, 352], [1050, 400], [1110, 500], [1110, 640], [1040, 720], [900, 742], [740, 736], [620, 700]], bc, BRAIN_D, 10);
   g.strokeStyle = css(BRAIN_D); g.lineWidth = 9; g.lineCap = "round";
   [[600, 520, 640, 470, 600, 430], [1080, 460, 1040, 520, 1090, 580], [640, 690, 700, 650, 760, 700], [960, 720, 1000, 680, 1060, 700], [700, 380, 740, 410, 800, 380], [900, 372, 950, 400, 1010, 390]].forEach(([a, b, c, d, e, f]) => { g.beginPath(); g.moveTo(a, b); g.quadraticCurveTo(c, d, e, f); g.stroke(); });
+  g.restore();
   // wires from the ear to the desk
-  for (let i = 0; i < 5; i++) { const pts = []; for (let j = 0; j <= 16; j++) pts.push(wirePt(i, j / 16)); poly(pts, VOICES[i], 0.55 + 0.45 * clamp(fader(i, T)), 8); }
+  for (let i = 0; i < 5; i++) { const pts = []; for (let j = 0; j <= 16; j++) pts.push(wirePt(i, j / 16, T)); poly(pts, VOICES[i], 0.55 + 0.45 * clamp(fader(i, T)), 8); }
   // mixing desk
-  rrect(624, 410, 382, 250, 26, DESK, 1, OUTL, 8);
+  const dk = dkAt(T); g.save(); g.translate(DK_A[0], DK_A[1]); g.scale(dk, dk); g.translate(-DK_A[0], -DK_A[1]);
+  rrect(DESK[0], DESK[1], DESK[2], DESK[3], 26, DESK_C, 1, OUTL, 8);
   for (let i = 0; i < 5; i++) {
     const x = faderX(i), v = fader(i, T), y = lerp(SLOT_Y1, SLOT_Y0, clamp(v));
     rrect(x - 7, SLOT_Y0 - 6, 14, SLOT_Y1 - SLOT_Y0 + 12, 7, SLOT, 1);
     // level glow along the slot
     g.save(); g.globalAlpha = 0.55; g.fillStyle = css(VOICES[i]); g.fillRect(x - 5, y, 10, SLOT_Y1 + 6 - y); g.restore();
-    rrect(x - 30, y - 16, 60, 32, 9, VOICES[i], 1, OUTL, 6);
-    line(x - 20, y, x + 20, y, OUTL, 0.6, 5);
+    rrect(x - 32, y - 18, 64, 36, 9, VOICES[i], 1, OUTL, 6);
+    if (i === 4) text("ALEX", x, y + 1, 17, INKD, "center", 900, 1); else line(x - 20, y, x + 20, y, OUTL, 0.6, 5);
     // LED above: blinks while the voice is still "on"
     const led = 0.45 + 0.55 * Math.abs(Math.sin(T * 6 + i * 1.3));
-    dot(x, 430, 9, VOICES[i], lerp(0.35, 1, led) * (0.4 + 0.6 * clamp(v + 0.3)));
+    dot(x, 420, 10, VOICES[i], lerp(0.35, 1, led) * (0.4 + 0.6 * clamp(v + 0.3)));
   }
-  if (flashA > 0.01) { g.globalCompositeOperation = "lighter"; soft(830, 540, 420, gold > 0.3 ? GOLDC : [255, 220, 240], 0.55 * flashA); g.globalCompositeOperation = "source-over"; }
+  g.restore();
+  if (flashA > 0.01) { g.globalCompositeOperation = "lighter"; soft(830, 540, 420 * dk, gold > 0.3 ? GOLDC : [255, 220, 240], (gold > 0.3 ? 0.32 : 0.55) * flashA); g.globalCompositeOperation = "source-over"; }
   g.restore();
   // dots running up the wires (each bubble that reached the ear)
   const BB = bubblesAt(T - 0.0);
   if (k > 0.5) {
-    SPK.forEach((S, i) => { const P = S.per(TOT()); for (let kk = -2; kk < 14; kk++) { const ta = S.off + kk * P + BD, u = (T - ta) / 0.7; if (u < 0 || u > 1) continue; const [x, y] = wirePt(S.col, eio(u)); dot(x, y, 12, VOICES[S.col], voiceVis(S.col, T) * (k - 0.5) * 2); soft(x, y, 40, VOICES[S.col], 0.4); } });
-    GOLDS.forEach(G => { const ta = G[0] + G[1], u = (T - ta) / 0.45; if (u < 0 || u > 1 || G[2] === 1) return; const [x, y] = wirePt(4, eio(u)); dot(x, y, 16, GOLDC, 1); soft(x, y, 60, GOLDC, 0.6); });
+    SPK.forEach((S, i) => { const P = S.per(TOT()); for (let kk = -2; kk < 14; kk++) { const ta = S.off + kk * P + BD, u = (T - ta) / 0.7; if (u < 0 || u > 1) continue; const [x, y] = wirePt(S.col, eio(u), T); dot(x, y, 14, VOICES[S.col], voiceVis(S.col, T) * (k - 0.5) * 2); soft(x, y, 40, VOICES[S.col], 0.4); } });
+    GOLDS.forEach(G => { const ta = G[0] + G[1], u = (T - ta) / 0.45; if (u < 0 || u > 1 || G[2] === 1) return; const [x, y] = wirePt(4, eio(u), T); dot(x, y, 20, GOLDC, 1); soft(x, y, 80, GOLDC, 0.7); });
   }
 }
 function rings(T) {   // a ring at the canal for every bubble that arrives: all the same size
@@ -241,19 +247,26 @@ function rings(T) {   // a ring at the canal for every bubble that arrives: all 
   GOLDS.forEach(G => { const ta = G[0] + G[1], u = (T - ta) / 0.6; if (u < 0 || u > 1) return;
     g.save(); g.globalAlpha = (1 - u) * 0.9; g.strokeStyle = css(GOLDC); g.lineWidth = 9; g.beginPath(); g.arc(EAR[0], EAR[1], 20 + 70 * eout(u), 0, TAU2); g.stroke(); g.restore(); });
 }
-function meter(T) {   // "every voice the same": five equal bars beside the ear, one shared level line
-  const a = win(T, 4.92, 7.75, 0.08); if (a <= 0.01) return;
-  const x0 = 896, y1 = 1050, bw = 30, sp = 34; rrect(x0 - 24, 690, 5 * sp + 44, 390, 24, DESK, a * 0.95, OUTL, 8);
-  const bounce = 210 + 60 * Math.abs(Math.sin(T * 6.2));   // identical for every voice: none is louder
+function meter(T) {   // "every voice the same": five tall equal bars right of the ear (screen space), one shared level line
+  const a = win(T, 4.85, 7.55, 0.12); if (a <= 0.01) return;
+  const slide = 1 - eout((T - 4.85) / 0.3), X0 = 652 + 420 * slide, Y0 = 360, PW = 384, PH = 960;
+  g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
+  rrect(X0, Y0, PW, PH, 30, DESK_C, a * 0.96, OUTL, 10);
+  const bw = 56, sp = 70, bx = X0 + 22, y1 = Y0 + PH - 30;
+  const bounce = 640 + 200 * Math.abs(Math.sin(T * 6.2));   // identical for every voice: none is louder
   for (let i = 0; i < 5; i++) {
-    const gr = seg(T, 4.92 + i * 0.03, 5.07 + i * 0.03), h = bounce * gr;
-    g.save(); g.globalAlpha = a; g.fillStyle = css(VOICES[i]); g.beginPath(); g.roundRect(x0 + i * sp, y1 - h, bw, h, 8); g.fill(); g.restore();
+    const gr = seg(T, 4.95 + i * 0.04, 5.15 + i * 0.04), h = bounce * gr;
+    g.globalAlpha = a; g.fillStyle = css(VOICES[i]); g.beginPath(); g.roundRect(bx + i * sp, y1 - h, bw, h, 12); g.fill();
+    g.strokeStyle = css(OUTL); g.lineWidth = 6; g.stroke();
   }
-  const lv = seg(T, 5.45, 5.75); if (lv > 0.01) { g.save(); g.setLineDash([22, 12]); line(x0 - 14, y1 - bounce - 14, x0 - 14 + (5 * sp + 28) * lv, y1 - bounce - 14, CREAM, a, 8); g.restore(); }
+  g.globalAlpha = 1;
+  const lv = seg(T, 5.45, 5.75); if (lv > 0.01) line(bx - 10, y1 - bounce - 18, bx - 10 + (5 * sp + 6) * lv, y1 - bounce - 18, CREAM, a, 10, [26, 14]);
+  g.restore();
 }
-function zz(T) {
-  const a = win(T, 15.8, 17.9, 0.3); if (a <= 0.01) return;
-  for (let i = 0; i < 3; i++) { const u = ((T - 15.8) * 0.6 + i / 3) % 1; text("z", 430 - 60 * u + 20 * i, 520 - 200 * u, 56 + 20 * i, [200, 210, 255], "center", 900, a * Math.sin(Math.PI * u)); }
+function zz(T) {   // one big, clean "Zz" by the closed eye (review 7: no tiny z marks)
+  const a = win(T, 15.85, 17.75, 0.25); if (a <= 0.01) return;
+  const k = 0.85 + 0.15 * clamp(spring(T, 15.85, 10, 0.5), 0, 1.1), y = 520 - 30 * Math.sin((T - 15.85) * 2.2);
+  g.save(); g.translate(330, y); g.scale(k, k); text("Zz", 0, 0, 120, [210, 214, 255], "center", 900, a); g.restore();
 }
 function burst(x, y, t0, T, col, n = 12, R = 190) {
   const u = (T - t0) / 0.6; if (u < 0 || u > 1) return;
@@ -296,12 +309,15 @@ function draw(T) {
   meter(T);
   rings(T);
   // bubbles in the room (drawn over everything: they travel to the ear)
-  bubblesAt(T).forEach(([x, y, s, a, w, c]) => bubble(x, y, w, VOICES[c], s, a, false));
-  GOLDS.forEach(G => { const q = goldAt(T, G); if (q) bubble(q[0], q[1], "ALEX!", GOLDC, q[2], q[3], true, G[2] === 1); });
-  burst(360, 760, NAME1 - 0.05, T, GOLDC, 12, 220);
-  burst(830, 540, 8.0, T, [255, 230, 250], 14, 300);
-  burst(faderX(4), SLOT_Y0, NAME2 + 0.05, T, GOLDC, 12, 200);
-  burst(faderX(4), SLOT_Y0, NAME3 + 0.02, T, GOLDC, 10, 150);
+  const qa = (1 - 0.45 * hookQuiet(T)) * (1 - dimAt(T));
+  bubblesAt(T).forEach(([x, y, s, a, w, c]) => bubble(x, y, w, VOICES[c], s, a * qa, false));
+  const hq = hookQuiet(T) * (1 - win(T, NAME1 - 0.05, 3.6, 0.1));   // frame 0: the ear already glows gold for the name
+  if (hq > 0.01) { g.globalCompositeOperation = "lighter"; soft(EAR[0], EAR[1], 120, GOLDC, (0.5 + 0.15 * Math.sin(T * 6)) * hq); g.globalCompositeOperation = "source-over"; }
+  GOLDS.forEach(G => { const q = goldAt(T, G); if (!q) return; if (G[2] === 1) soft(q[0], q[1], 190 * q[2], GOLDC, 0.45 * q[3]); bubble(q[0], q[1], "ALEX!", GOLDC, q[2], q[3], true, G[2] === 1); });
+  burst(272, 615, NAME1 - 0.05, T, GOLDC, 12, 220);
+  burst(830, 520, 7.65, T, [255, 230, 250], 16, 340);
+  burst(...deskPt(faderX(4), SLOT_Y0, T), NAME2 + 0.05, T, GOLDC, 14, 260);
+  burst(...deskPt(faderX(4), SLOT_Y0, T), NAME3 + 0.02, T, GOLDC, 12, 200);
   zz(T);
   // sleep: the room goes dark around the head, the brain still glows
   const d = dimAt(T);
