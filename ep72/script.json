@@ -1,0 +1,57 @@
+{
+ "title": "Why a cat's tongue feels like sandpaper",
+ "format": "short",
+ "voice": "auto",
+ "pause_note": "v5, Animals Explained, hook=why len=short look=boil. One stage: a big ginger cat licking a finger; the camera pushes into the tongue (macro side section: pink tongue slab, backward keratin hooks with hollow tips, finger skin below, then the cat's own fur). Frame 0: cat licking a finger, white hooks visible on the tongue, title 'Why so scratchy?'. 'taste buds?' struck. Hooks spring up and snap backward at ~8 s (strongest event). One hook pushed into, hollow tip fills with blue spit. Hooks dig through fur and leave spit at the skin. One lick combs and washes. End 'Dogs?', back to frame 0 (loop). No mascot.",
+ "related_episode": 55,
+ "scenes": [
+  {
+   "id": "hook",
+   "beats": [
+    "Why does a cat's tongue feel like sandpaper?"
+   ]
+  },
+  {
+   "id": "guess",
+   "beats": [
+    "Not taste buds. Look closer."
+   ]
+  },
+  {
+   "id": "reveal",
+   "beats": [
+    "Hundreds of tiny hooks,",
+    "all pointing backward."
+   ],
+   "gaps": [
+    0.25
+   ],
+   "hold": 0.5
+  },
+  {
+   "id": "scoop",
+   "beats": [
+    "Each tip is hollow, like a scoop that soaks up spit."
+   ]
+  },
+  {
+   "id": "fur",
+   "beats": [
+    "The hooks dig through the fur and leave the spit on the skin."
+   ],
+   "hold": 0.3
+  },
+  {
+   "id": "comb",
+   "beats": [
+    "One lick combs and washes at once."
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Dogs?"
+   ]
+  }
+ ]
+}

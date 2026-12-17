@@ -1,0 +1,4 @@
+      /* ep73 (v5, "Why Is It Designed Like That?", walnut/baize-green/silver palette, look=flat; no mascot): kara captions span x 60-1020 at the BOTTOM band (y 1396-1500), labels top-left. */
+      .kara { position: absolute; left: 60px; top: 1396px; width: 960px; text-align: center; font-size: 64px; font-weight: 900; line-height: 1.08; letter-spacing: -0.01em; color: #FFFFFF; padding: 12px 20px 16px; background: rgba(12, 38, 30, 0.92); border-radius: 22px; transform-origin: center center; }
+      .kara b { color: #FFD24A; font-weight: 900; }
+      html, body { background: #1c4a3a !important; }

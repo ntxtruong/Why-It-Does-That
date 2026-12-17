@@ -1,0 +1,79 @@
+{
+ "title": "Why coins have ridged edges",
+ "format": "short",
+ "voice": "auto",
+ "pause_note": "v5, Why Is It Designed Like That?, hook=why len=long look=flat (E2 long arm, 40-50 s). One stage: ONE big silver coin on a green counting mat, ridged rim (reeding). Frame 0: the coin turning, ridges ticking past, title 'Why the ridges?'. 'grip?' struck. Coin turns into an old silver coin with a smooth rim; a blade shaves a sliver off the whole rim (strongest event ~8 s), slivers pile up. Ridges come back; a shave now leaves a smooth gap you can see. Today: silver struck, ridges stay; fake; dime vs penny under a fingertip. Quarter 119 ridges, end 'Dime?'; back to frame-0 (loop). No mascot.",
+ "related_episode": 23,
+ "scenes": [
+  {
+   "id": "hook",
+   "beats": [
+    "Why do so many coins have tiny ridges around the edge?"
+   ]
+  },
+  {
+   "id": "guess",
+   "beats": [
+    "Not for grip. Blame the thieves."
+   ]
+  },
+  {
+   "id": "clip",
+   "beats": [
+    "Old coins were real silver.",
+    "So thieves shaved a sliver off the edge,",
+    "then spent the coin like nothing happened."
+   ],
+   "gaps": [
+    0.2,
+    0.3
+   ]
+  },
+  {
+   "id": "pile",
+   "beats": [
+    "Shave enough coins, and you could sell the pile of silver."
+   ],
+   "hold": 0.5
+  },
+  {
+   "id": "fix",
+   "beats": [
+    "The fix? Ridges, all the way around.",
+    "Shave a ridged coin, and the ridges vanish.",
+    "Everyone can see it was clipped."
+   ],
+   "gaps": [
+    0.4,
+    0.7
+   ]
+  },
+  {
+   "id": "today",
+   "beats": [
+    "Today's coins aren't silver, so nobody bothers.",
+    "But the ridges stayed."
+   ],
+   "hold": 0.4
+  },
+  {
+   "id": "touch",
+   "beats": [
+    "They make fakes harder,",
+    "and they let people who can't see tell coins apart by touch.",
+    "A dime has ridges. A penny doesn't."
+   ],
+   "gaps": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "A quarter has a hundred and nineteen.",
+    "Dime?"
+   ]
+  }
+ ]
+}

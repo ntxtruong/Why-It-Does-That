@@ -1,0 +1,47 @@
+{
+ "title": "Why ice cracks when you drop it in a drink",
+ "format": "short",
+ "voice": "auto",
+ "pause_note": "v5, Kitchen Science, DO + WEIRD, hook=try len=short look=flat. One stage: a tall glass of iced tea, side view, ONE big ice cube. Frame 0: the cube hits the tea, splash, a white crack already running through it; title 'Why did it crack?'. Guess 'the fall?' struck. Push into the cube: the warm skin glows orange and swells, the core stays blue; on 'snaps' the crack tears through the core (strongest event ~8 s). Ice barely stretches: the halves pull apart, pop ring. Tempered cube (timer ring, frost turns glossy) drops in and stays whole. 'Glass?' then a new frosty cube falls in = frame 0 (loop). No mascot.",
+ "related_episode": 44,
+ "scenes": [
+  {
+   "id": "hook",
+   "beats": [
+    "Drop ice in a warm drink. Crack!"
+   ]
+  },
+  {
+   "id": "guess",
+   "beats": [
+    "Not the drop. The warmth."
+   ]
+  },
+  {
+   "id": "reveal",
+   "beats": [
+    "The skin warms and swells,",
+    "the freezer-cold centre doesn't. Snap!"
+   ]
+  },
+  {
+   "id": "why",
+   "beats": [
+    "Ice barely stretches, so the strain tears it open, with a pop."
+   ]
+  },
+  {
+   "id": "temper",
+   "beats": [
+    "Let the ice sit out for a few minutes first, and it hardly cracks."
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Glass?"
+   ],
+   "hold": 0.6
+  }
+ ]
+}
