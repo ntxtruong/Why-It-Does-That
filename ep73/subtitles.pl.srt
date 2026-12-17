@@ -1,0 +1,75 @@
+1
+00:00:00,150 --> 00:00:03,262
+Dlaczego tyle monet ma drobne ząbki na brzegu?
+
+2
+00:00:03,762 --> 00:00:04,550
+Nie dla chwytu.
+
+3
+00:00:04,550 --> 00:00:05,640
+Winni są złodzieje.
+
+4
+00:00:06,140 --> 00:00:07,675
+Dawne monety były z prawdziwego srebra.
+
+5
+00:00:07,975 --> 00:00:09,968
+Złodzieje zeskrobywali cienki pasek z brzegu,
+
+6
+00:00:10,268 --> 00:00:12,188
+a potem wydawali monetę, jakby nic się nie stało.
+
+7
+00:00:12,688 --> 00:00:15,599
+Zeskrob dość monet, a sprzedasz kupkę srebra.
+
+8
+00:00:16,599 --> 00:00:17,122
+Rozwiązanie?
+
+9
+00:00:17,122 --> 00:00:18,890
+Ząbki na całym obwodzie.
+
+10
+00:00:19,290 --> 00:00:21,637
+Zeskrob monetę z ząbkami, a ząbki znikną.
+
+11
+00:00:22,337 --> 00:00:23,917
+Każdy widzi, że ją obcięto.
+
+12
+00:00:24,417 --> 00:00:27,223
+Dzisiejsze monety nie są srebrne, więc nikt się nie trudzi.
+
+13
+00:00:27,523 --> 00:00:28,617
+Ale ząbki zostały.
+
+14
+00:00:29,517 --> 00:00:30,629
+Utrudniają fałszerstwa,
+
+15
+00:00:30,929 --> 00:00:33,952
+i pozwalają niewidomym rozróżniać monety dotykiem.
+
+16
+00:00:34,352 --> 00:00:35,536
+Dime ma ząbki.
+
+17
+00:00:35,536 --> 00:00:36,588
+Penny nie ma.
+
+18
+00:00:37,088 --> 00:00:39,109
+Quarter ma 119.
+
+19
+00:00:39,409 --> 00:00:39,935
+A dime?

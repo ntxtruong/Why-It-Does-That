@@ -1,0 +1,39 @@
+1
+00:00:00,150 --> 00:00:01,935
+Masukkan es ke minuman hangat.
+
+2
+00:00:01,935 --> 00:00:02,363
+Krak!
+
+3
+00:00:02,863 --> 00:00:03,670
+Bukan karena jatuh.
+
+4
+00:00:03,670 --> 00:00:04,353
+Karena hangatnya.
+
+5
+00:00:04,853 --> 00:00:06,549
+Lapisan luar menghangat dan memuai,
+
+6
+00:00:06,849 --> 00:00:08,848
+inti yang sedingin freezer tidak.
+
+7
+00:00:08,848 --> 00:00:09,161
+Pletak!
+
+8
+00:00:09,661 --> 00:00:13,082
+Es hampir tak bisa meregang, jadi tegangan merobeknya, pletak.
+
+9
+00:00:13,582 --> 00:00:17,016
+Biarkan es di luar beberapa menit dulu, dan es hampir tak retak.
+
+10
+00:00:17,516 --> 00:00:18,357
+Gelas?
