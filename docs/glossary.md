@@ -337,3 +337,33 @@ Terms from episodes 19–21 (2026-11-07), with the two new languages (machine-dr
 | selective attention | chú ý có chọn lọc | ความสนใจแบบเลือกสรร | 選択的注意 | 선택적 주의 | 選擇性注意 | perhatian selektif | selective attention | चयनात्मक ध्यान | perhatian terpilih | uwaga selektywna | selektive Aufmerksamkeit |
 | attenuation (of attention) | sự suy giảm | การลดทอน | 減衰 | 약화 | 衰減 | atenuasi | attenuation | एटेन्युएशन (क्षीणन) | atenuasi | osłabianie | Abschwächung |
 | nickname | biệt danh | ชื่อเล่น | あだ名 | 별명 | 綽號 | nama panggilan | palayaw | उपनाम | nama timangan | przezwisko | Spitzname |
+
+## Glossary additions (ep 72, 2026-12-17; machine-drafted, native check pending; with hi / ms / pl / de)
+
+| English | vi | th | ja | ko | zh-Hant | id | fil | hi | ms | pl | de |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| filiform papillae | nhú dạng sợi | ปุ่มฟิลิฟอร์ม | 糸状乳頭 | 사상유두 | 絲狀乳突 | papila filiformis | filiform papillae | फ़िलिफ़ॉर्म पैपिली | papila filiform | brodawki nitkowate | Fadenpapillen |
+| taste buds | nụ vị giác | ปุ่มรับรส | 味蕾 | 미뢰 | 味蕾 | pengecap rasa | taste buds | स्वाद कलिकाएँ | tunas rasa | kubki smakowe | Geschmacksknospen |
+| keratin | keratin | เคราติน | ケラチン | 케라틴 | 角蛋白 | keratin | keratin | केराटिन | keratin | keratyna | Keratin |
+| saliva / spit | nước bọt | น้ำลาย | 唾液 | 침 | 唾液 | air liur / ludah | laway | लार | air liur | ślina | Speichel |
+| grooming (cat) | chải lông | การเลียขน | 毛づくろい | 털 손질 (그루밍) | 理毛 | merawat bulu | paglilinis ng balahibo | सफ़ाई (ग्रूमिंग) | menjilat bulu | pielęgnacja futra | Fellpflege |
+
+## Glossary additions (ep 73, 2026-12-17; machine-drafted, native check pending; with hi / ms / pl / de)
+
+| English | vi | th | ja | ko | zh-Hant | id | fil | hi | ms | pl | de |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| reeding / ridged (reeded) edge | gờ khía mép xu | รอยหยักที่ขอบเหรียญ | ギザギザ（リーディング） | 톱니 테두리 (리딩) | 齒紋（滾邊） | tepi bergerigi | ukit sa gilid (reeding) | धारीदार किनारा | tepi bergerigi | rant ząbkowany | Riffelrand |
+| coin clipping | xén xu | การตัดเหรียญ | 削り取り | 동전 깎기 | 剪幣 | pemotongan koin | clipping (pagkayod ng barya) | सिक्का छीलना | pemotongan syiling | obcinanie monet | Münzbeschneidung |
+| counterfeit / fake coin | tiền giả | เหรียญปลอม | 偽造（偽硬貨） | 위조 동전 | 偽幣 | koin palsu | pekeng barya | नकली सिक्का | syiling palsu | fałszywa moneta | Falschmünze |
+| dime / penny / quarter (US) | xu 10 cent / 1 cent / 25 cent | เหรียญ 10 / 1 / 25 เซนต์ | 10セント / 1セント / 25セント硬貨 | 10센트 / 1센트 / 25센트 동전 | 一角 / 一分 / 二角五分 | koin 10 sen / 1 sen / 25 sen | dime / penny / quarter | डाइम / पेनी / क्वार्टर | dime / penny / quarter | dime / penny / quarter | Dime / Penny / Quarter |
+
+## Glossary additions (ep 71, 2026-12-17; machine-drafted, native check pending; with hi / ms / pl / de)
+
+| English | vi | th | ja | ko | zh-Hant | id | fil | hi | ms | pl | de |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| thermal shock | sốc nhiệt | การช็อกจากความร้อน | 熱衝撃 | 열충격 | 熱衝擊 | kejut termal | thermal shock | तापीय आघात | kejutan terma | szok termiczny | Thermoschock |
+| tempering (ice) | ủ đá (tempering) | การ tempering น้ำแข็ง | テンパリング（氷をなじませる） | 얼음 템퍼링 | 回溫（冰塊） | tempering es | tempering ng yelo | टेम्परिंग (बर्फ़) | tempering ais | temperowanie lodu | Temperieren (Eis) |
+| brittle | giòn | เปราะ | もろい | 잘 부서지는 (취성) | 脆 | rapuh | malutong | भंगुर | rapuh | kruchy | spröde |
+| outer layer / skin (of the cube) | lớp ngoài | ผิวนอก | 外側 | 겉층 | 外層 | lapisan luar | panlabas na layer | बाहरी परत | lapisan luar | warstwa zewnętrzna | Außenschicht |
+| core / centre (of the cube) | lõi | แกนกลาง | 中心 | 중심 | 中心 | inti | gitna | बीच का हिस्सा | teras | środek | Kern |
+| strain / stress | lực căng (ứng suất) | ความเค้น | ひずみ（応力） | 변형력 (응력) | 應力 | tegangan | strain | खिंचाव (प्रतिबल) | tegangan | naprężenie | Spannung |

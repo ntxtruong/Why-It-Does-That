@@ -1,0 +1,40 @@
+◆  Capturing 30 frames at [0s, 0.75s, 1.5s, 2.25s, 3s, 3.75s, 4.5s, 5.25s, 6s, 6.75s, 7.5s, 8.25s, 9s, 9.75s, 10.5s, 11.25s, 12s, 12.75s, 13.5s, 14.25s, 15s, 15.75s, 16.5s, 17.25s, 18s, 18.75s, 19.5s, 20.25s, 8.5s, 8.7s] from ep71
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /root/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+
+   Fonts: 1 loaded, 4 unused
+
+◇  30 snapshots saved to snapshots/
+   snapshots/frame-00-at-0s.png
+   snapshots/frame-01-at-0.75s.png
+   snapshots/frame-02-at-1.5s.png
+   snapshots/frame-03-at-2.25s.png
+   snapshots/frame-04-at-3s.png
+   snapshots/frame-05-at-3.75s.png
+   snapshots/frame-06-at-4.5s.png
+   snapshots/frame-07-at-5.25s.png
+   snapshots/frame-08-at-6s.png
+   snapshots/frame-09-at-6.75s.png
+   snapshots/frame-10-at-7.5s.png
+   snapshots/frame-11-at-8.25s.png
+   snapshots/frame-12-at-9s.png
+   snapshots/frame-13-at-9.75s.png
+   snapshots/frame-14-at-10.5s.png
+   snapshots/frame-15-at-11.25s.png
+   snapshots/frame-16-at-12s.png
+   snapshots/frame-17-at-12.75s.png
+   snapshots/frame-18-at-13.5s.png
+   snapshots/frame-19-at-14.25s.png
+   snapshots/frame-20-at-15s.png
+   snapshots/frame-21-at-15.75s.png
+   snapshots/frame-22-at-16.5s.png
+   snapshots/frame-23-at-17.25s.png
+   snapshots/frame-24-at-18s.png
+   snapshots/frame-25-at-18.75s.png
+   snapshots/frame-26-at-19.5s.png
+   snapshots/frame-27-at-20.25s.png
+   snapshots/frame-28-at-8.5s.png
+   snapshots/frame-29-at-8.7s.png
+   contact-sheet-1..4.jpg (grid view for AI review)
+   --describe: GEMINI_API_KEY not set, skipping
