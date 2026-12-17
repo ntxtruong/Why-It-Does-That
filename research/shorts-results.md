@@ -146,6 +146,20 @@ Totals and notes: 35 analytics Shorts sum to 16,265 views in the 28-day window; 
 
 Audience geography (vidIQ channel_analytics audience_geography, 28 d, Shorts views by country, average view seconds in brackets): VN 7,163 (17 s) · PH 1,378 (19) · US 1,221 (22) · ID 656 (18) · IN 604 (18) · GB 360 (19) · MY 255 (25) · AU 167 (19) · BD 141 (20) · PL 122 (17) · DE 106 (18) · CA 99 (19) · ZA 89 (16). Top 3 countries hold about 76 % of the country-tagged views (VN, PH, US combined 9,762 of 12,779 across the 25 country rows returned; the country total is below the 16,265 video total, so some views carry no country tag).
 
+## 2026-11-28 block (vidIQ analytics 11-24 to 11-28; avg view in s / avg % viewed / views / subs)
+
+| ep | video id | avg view | avg % | views | subs |
+|---|---|---|---|---|---|
+| 52 floating finger | naMxN3RhNsI | 21 | 72.6 | 1,600 | 0 |
+| 51 nose hum | vIcsvxcAPjo | 25 | 85.5 | 1,513 | 2 |
+| 47 ice thread | X-WCbBQgG-o | 16 | 62.0 | 1,264 | 1 |
+| 46 spaghetti | 87bY1d5qLyg | 24 | 81.4 | 1,221 | 1 |
+| 54 plane windows | ly6j5FGA5nI | 21 | 66.1 | 1,191 | 1 |
+| 45 blue banana | LyOw8UnK4hw | 22 | 80.5 | 1,070 | 1 |
+| 48 light flicker | bkFole10bRs | 14 | 53.1 | 996 | 0 |
+| 53 apple | txhUyxA7h50 | 16 | 54.6 | 909 | 0 |
+
+Lifetime views (vidIQ videos list, 11-28): ep 61 4,972 (14 h, 104 vph) · eps 62/63/64 1,332 / 1,252 / 1,441 (2-3 h) · eps 55-60 1,005-1,238 (~1.5 days). Analytics rows for eps 55-64 not out yet. Stayed % not read (needs Studio).
 ## 2026-11-27 (daily learning, vidIQ channel_videos, 1 call)
 
 Lifetime views (analytics rows for 11-25..27 empty: avg view, avg %, subs stay missing): ep62 Mobius 974 (2 h) · ep63 raw egg 945 (1 h) · ep64 ruler 1,125 (1 h; vph 125) · ep61 two noses 1,674 (15 h) · 11-26 batch 640-1,106 (earlier: dRTEC3p brain freeze 974, clock 1,014) · 11-25 batch 1,107-1,781. Audience geography 28 d (vidIQ): VN 7,777 (17 s) · US 2,780 (21) · PH 2,289 (22) · ID 1,065 (19) · IN 802 (19) · GB 486 (20) · MY 422 (25) · AU 317 (21) · BD 227 · CA 176 · DE 158 · PL 147 · ZA 139 · CZ 100 · RO 100.
