@@ -46,7 +46,7 @@ Score predictions in the Hypotheses table (`docs/learning.md`; under 48 h public
 
 ## 3. Research and pick topics
 
-≤ 5 lookups in total (vidIQ `vidiq_outliers`, `vidiq_keyword_research`, `vidiq_trending_videos`, web search). Add 2–3 scored candidates to the swipe file. Pick one Short per pillar group as in the v18 rules (favour Kitchen Science, Animals Explained, Why Is It Designed Like That?, Your Brain, Your Body). Never repeat a row of `docs/episodes.md`. No idea gate.
+≤ 5 lookups in total (vidIQ `vidiq_outliers`, `vidiq_keyword_research`, `vidiq_trending_videos`, web search). Add 2–3 scored candidates to the swipe file. Pick one Short of each series in CLAUDE.md "Series" (Try This On Yourself, Animals, What If You...). Never repeat a row of `docs/episodes.md`. No idea gate.
 
 Experiment labels: give every picked Short a label `hook=<try|why|claim> len=<short|long> look=<flat|boil>` (see "Experiments" for the current assignment) and write it in its brief. Optionally use one `vidiq_outliers` lookup on a topic we already cover, to see how small channels frame it.
 

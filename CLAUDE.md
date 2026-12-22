@@ -46,6 +46,18 @@ When a section name in an older prompt ("Episodes table", "Uploading to YouTube"
 - Quality rules from the episode 1 review (Trường, 2026-10-08; numbers in `ep01/review.md`): no picture frozen for more than 3 s outside the end card; text at least 40 px at 1080p and the subject filling most of the frame; the question on screen within the first 3 s and a thumbnail that shows the phenomenon itself; sentences of about 7 s at most with a 1 to 2 s pause after each key idea, 900 to 1,000 words for a long video; the mascot present and reacting throughout; the narration checked by speech recognition before Trường listens.
 - Render tools (Trường, 2026-10-08): he wants better-looking videos and asked for Hyperframes and Remotion to be installed and used. The physics stays a code-drawn canvas simulation; Hyperframes is the first choice for the layer around it (animated titles and labels, transitions, audio tracks, layout and contrast checks), tried first on episode 2. Remotion is installed as the alternative. FlowKit (generated footage through Google Flow) is set aside for now.
 
+## Series (Trường, 2026-12-22; replaces pillar rotation in older rules)
+
+Every run makes one Short of each series, never two of the same series in a row. Shared promise: something odd you can see or meet in real life, then why.
+
+| Series | Viewer's role | Playlist | Notes |
+|---|---|---|---|
+| Try This On Yourself | does it | Try This On Yourself (create) | main series; safe tests only (nothing pressing eyes or neck, no breath holding) |
+| Animals | watches | Animals Explained | wider than cats: pets and familiar animals |
+| What If You... (survival, 60 s scale of danger) | guesses | What If You... (create) | "If/When ... you" opening; safety advice only from an official source (Red Cross, fire or road agencies), cited |
+
+Each series has its own accent colour and a small series tag with the episode number. Link neighbouring series by a shared question (a cat's night vision, then your own eyes adapting) through "Related video". Review after 6 Shorts per series (stayed %, views at 72 h): rework or replace the weakest. Long videos and the design/kitchen pillars are paused. First ideas (verify before scripting): arm floats up by itself (Kohnstamm), a shape fades while you stare (Troxler), contagious yawning; why cats knead, slow-blink, love boxes; fall through ice, brakes fail, quicksand. Basis: `research/niche-review-2026-12-22.md`.
+
 ## Channel v5 direction (Trường, 2026-11-25: "tự đánh giá kênh và cải thiện chất lượng nội dung, có thể xây thêm chủ đề khác để tăng tính thu hút, làm tốt hơn")
 
 Self-assessment that drives this (numbers in `research/shorts-results.md`, 2026-11-18 block): accurate and on-brand but not gripping. Avg view ~9 s, stayed 42 % (target ≥ 60 %), 15.2 K views / 28 days, +8 subscribers (almost no reason to follow). Frames look like slides: same navy background in every video, objects small in a mostly empty frame, mascot small and static; flat TTS voice; almost no sound effects; 52 episodes in ~7 weeks with near-identical templates (also the profile YouTube's "inauthentic / template-based" policy describes, relevant if monetisation ever becomes a goal).
