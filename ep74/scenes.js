@@ -117,8 +117,10 @@ const inside = (T, u) => (J, hx, hy) => {
 };
 const xray = T => seg(T, NV + .1, NV + .85) * (1 - seg(T, FL + .02, FL + .6));
 
+const C3 = typeof cut3d === "undefined" ? null : cut3d;         // cutaway3d.js, only loaded after tools/stage3d/build.js
 function room(T) {
-  const face = T >= HN && T < OU, c = face ? alive({ x: -6, y: -800, z: lerp(2.6, 3.15, (T - tFace) / (OU - tFace)), r: lerp(2.5, -1, (T - tFace) / (OU - tFace)), hy: -600 }, T, 4, 2.5 * pressing(T)) : cam(T), h = hero(T), x = xray(T), n = near(T), crowd = T > t34 - .8 && T < EN + .55 ? 1 : 0;
+  if (C3 && C3.on(T) && C3.full(T)) return C3.draw(T);
+  const face = T >= HN && T < OU, c = face ? alive({ x: -6, y: -800, z: lerp(2.6, 3.15, (T - tFace) / (OU - tFace)), r: lerp(2.5, -1, (T - tFace) / (OU - tFace)), hy: -600 }, T, 4, 2.5 * pressing(T)) : cam(T), h = hero(T), x = C3 ? 0 : xray(T), n = near(T), crowd = T > t34 - .8 && T < EN + .55 ? 1 : 0;
   setLight([-.55, -.83], mixc("#ffcf9a", "#7fd8ff", x), lerp(.8, .95, x));
   g.fillStyle = "#2a1250"; g.fillRect(0, 0, W, H);
   view(c, .82, () => blit(farRoom)); view(c, 1, () => blit(wall));
@@ -140,6 +142,7 @@ function room(T) {
   const lf = (1 - x) * seg(c.z, .8, 1); if (lf > 0) { const sw = Math.sin(T * .9) * .025; view(c, 1.55, () => { g.save(); g.translate(-560, 330); g.scale(.8, .8); g.rotate(sw + .3); blit(leaves, lf); g.restore(); g.save(); g.translate(650, -1370); g.scale(.62, .62); g.rotate(Math.PI + .5 - sw); blit(leaves, lf); g.restore(); }); g.globalAlpha = 1; }
   if (T > D - .1 && T < D + .5) { const u = pulse(T, D - .1, .6); add(() => { for (let i = 0; i < 18; i++) { const a = hash(i, 8) * TAU, r0 = 620 + 200 * hash(i, 9), r1 = r0 + 300 + 260 * u; stroke([[W / 2 + Math.cos(a) * r0, 900 + Math.sin(a) * r0 * 1.4], [W / 2 + Math.cos(a) * r1, 900 + Math.sin(a) * r1 * 1.4]], "#ffe6c0", 5, .3 * u); } }); }
   vignette(.5);
+  if (C3 && C3.on(T)) C3.draw(T);
 }
 
 // ---------------------------------------------------------------- close-up: the back of the hand against the frame (screen units)
@@ -209,6 +212,6 @@ function renderFrame(T) {
   { const u = seg(T, tPush + .5, tPush + .8, "back") * (1 - seg(T, HN - .4, HN - .2)); if (u > 0) { g.save(); g.globalAlpha = clamp(u); g.font = `800 44px ${FONT}`; g.textAlign = "center"; g.fillStyle = "#ffe3bd"; g.fillText("Sore shoulder? Skip this one.", 540, 170 - (1 - u) * 30); g.restore(); } }
   // labels in the cutaway
   const h = hero(T), c = cam(T), pt = (x, y) => { const p = jointWorld(h, [x, y]); return toScreen(c, p[0], p[1]); };
-  if (T > NV + .7 && T < FL) { const m = pt(128, -690), b = pt(-40, -935); label(T, "deltoid", m[0], m[1], 800, 930, tFire - .1, tWhy - .1, { size: 48 }); label(T, "brain", b[0], b[1], 190, 420, NV + .95, tFire + .9, { size: 54 }); if (T > tWhy - .1) { const q = pt(0, -925), a = seg(T, tWhy - .05, tWhy + .3, "back"); g.save(); g.translate(q[0] + 235, q[1] - 200); g.rotate((8 + 5 * Math.sin(T * 5)) * RAD); g.scale(a, a); g.font = `900 260px ${FONT}`; g.textAlign = "center"; g.textBaseline = "middle"; g.shadowColor = "rgba(217,255,91,.6)"; g.shadowBlur = 40; g.fillStyle = LIME; g.fillText("?", 0, 0); g.restore(); } }
+  if (T > NV + .7 && T < FL) { const m = C3 ? C3.muscle() : pt(128, -690), b = C3 ? C3.at([-46, 940, 40]) : pt(-40, -935); label(T, "deltoid", m[0], m[1], C3 ? 900 : 800, 930, tFire - .1, tWhy - .1, { size: 48 }); label(T, "brain", b[0], b[1], C3 ? Math.max(130, b[0] - 170) : 190, C3 ? Math.max(120, b[1] - 250) : 420, NV + .95, C3 ? tFire - .5 : tFire + .9, { size: 54 }); if (T > tWhy - .1) { const q = C3 ? C3.at([0, 925, 0]) : pt(0, -925), a = seg(T, tWhy - .05, tWhy + .3, "back"); g.save(); g.translate(q[0] + (C3 ? 290 : 235), q[1] - 200); g.rotate((8 + 5 * Math.sin(T * 5)) * RAD); g.scale(a, a); g.font = `900 260px ${FONT}`; g.textAlign = "center"; g.textBaseline = "middle"; g.shadowColor = "rgba(217,255,91,.6)"; g.shadowBlur = 40; g.fillStyle = LIME; g.fillText("?", 0, 0); g.restore(); } }
   const tg = Math.max(1 - seg(T, 2.3, 2.6), seg(T, EN + .5, EN + .8)); seriesTag("Try This On Yourself", "1", 240, 190, tg);
 }

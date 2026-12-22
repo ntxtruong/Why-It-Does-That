@@ -3,7 +3,7 @@
 const pp = require("puppeteer-core"), fs = require("fs"), path = require("path");
 (async () => {
   const [out, ts, cols = 6, tw = 300] = process.argv.slice(2), r = ts.split(":").map(Number), T = ts.includes(":") ? Array.from({ length: Math.floor((r[1] - r[0]) / r[2] + 1.001) }, (_, i) => +(r[0] + i * r[2]).toFixed(3)) : ts.split(",").map(Number);
-  const b = await pp.launch({ executablePath: process.env.HYPERFRAMES_BROWSER_PATH, args: ["--no-sandbox", "--allow-file-access-from-files"] }), p = await b.newPage();
+  const b = await pp.launch({ executablePath: process.env.HYPERFRAMES_BROWSER_PATH, args: ["--no-sandbox", "--allow-file-access-from-files", ...(/stage3d\.js/.test(fs.readFileSync("index.html", "utf8")) ? ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] : [])] }), p = await b.newPage();
   p.on("pageerror", e => console.log("PAGE ERROR", e.message)); p.on("console", m => m.type() === "error" && !/favicon|ERR_FILE/.test(m.text()) && console.log(m.text()));
   await p.setViewport({ width: 1080, height: 1920 }); await p.goto("file://" + path.resolve("index.html")); await p.evaluate(() => document.fonts.ready);
   const url = await p.evaluate((T, cols, tw) => { const th = Math.round(tw * 16 / 9), c = document.createElement("canvas"); c.width = cols * tw; c.height = Math.ceil(T.length / cols) * th; const q = c.getContext("2d"); q.imageSmoothingQuality = "high"; const t0 = performance.now();

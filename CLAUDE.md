@@ -58,6 +58,10 @@ Every run makes one Short of each series, never two of the same series in a row.
 
 Each series has its own accent colour and a small series tag with the episode number. Link neighbouring series by a shared question (a cat's night vision, then your own eyes adapting) through "Related video". Review after 6 Shorts per series (stayed %, views at 72 h): rework or replace the weakest. Long videos and the design/kitchen pillars are paused. First ideas (verify before scripting): arm floats up by itself (Kohnstamm), a shape fades while you stare (Troxler), contagious yawning; why cats knead, slow-blink, love boxes; fall through ice, brakes fail, quicksand. Basis: `research/niche-review-2026-12-22.md`.
 
+## Build method (Trường, 2026-12-22: chose Three.js on the decision card)
+
+HyperFrames + GSAP stay. From now on: several shots per Short with camera moves, lit drawn characters and sets from `tools/stage/`, and a Three.js 3D scene from `tools/stage3d/` for inside/cutaway/mechanism shots (no GPU: about 0.6 s per 3D frame). Read both READMEs; `ep74/` is the reference sample.
+
 ## Channel v5 direction (Trường, 2026-11-25: "tự đánh giá kênh và cải thiện chất lượng nội dung, có thể xây thêm chủ đề khác để tăng tính thu hút, làm tốt hơn")
 
 Self-assessment that drives this (numbers in `research/shorts-results.md`, 2026-11-18 block): accurate and on-brand but not gripping. Avg view ~9 s, stayed 42 % (target ≥ 60 %), 15.2 K views / 28 days, +8 subscribers (almost no reason to follow). Frames look like slides: same navy background in every video, objects small in a mostly empty frame, mascot small and static; flat TTS voice; almost no sound effects; 52 episodes in ~7 weeks with near-identical templates (also the profile YouTube's "inauthentic / template-based" policy describes, relevant if monetisation ever becomes a goal).
