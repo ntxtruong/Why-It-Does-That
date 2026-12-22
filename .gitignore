@@ -5,6 +5,7 @@ node_modules/
 ep*/part*.mp4
 ep*/shots*/
 ep*/gsap.min.js
+ep*/stage3d.js
 ep*/snapshots/
 ep*/renders/
 templates/hyperframes/gsap.min.js
