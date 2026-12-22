@@ -8,9 +8,9 @@ function pose3(P0) {
   U3.uHead.value.set(-P.tilt * RAD, P.yaw * 8, -(P.pitch * 6 - P.shrug * 4));
 }
 // ---- skin: one melted surface
-function skinSdf(x0, y, z) {
+function skinSdf(x0, y, z, bare) {                               // bare = 1: no head and no fingers (6-people.js brings its own)
   const x = Math.abs(x0), S = RIG3.S, E = RIG3.E, Wr = RIG3.W; let d = 1e3, b = 1e3;
-  if (y > 740) {
+  if (y > 740 && !bare) {
     d = smin(sEll(x, y, z, [0, 896, -4], [80, 88, 88]), sEll(x, y, z, [0, 842, 24], [54, 48, 56]), 34);                          // skull, jaw
     d = smin(d, sEll(x, y, z, [36, 852, 54], [22, 20, 20]), 22); d = smin(d, sEll(x, y, z, [0, 861, 84], [9, 15, 13]), 14); d = smin(d, sEll(x, y, z, [0, 826, 72], [19, 8, 9]), 8); d = smax(d, -sEll(x, y, z, [33, 882, 92], [19, 13, 16]), 16);   // cheeks, nose, mouth, eye sockets
     d = smin(d, sEll(x, y, z, [82, 868, -8], [8, 21, 14]), 8);
@@ -22,20 +22,22 @@ function skinSdf(x0, y, z) {
   b = smin(b, sCap(x, y, z, [20, 736, -6], [72, 726, -4], 40, 37), 30);
   if (y < 480) b = smin(b, Math.min(sCap(x, y, z, [42, 420, 0], [45, 236, 0], 50, 42), sCap(x, y, z, [45, 236, 0], [47, 30, -4], 42, 32)), 26);
   let a = Math.min(sCap(x, y, z, [S[0], S[1], 0], [E[0], E[1], 0], 44, 33), sCap(x, y, z, [E[0], E[1], 0], [Wr[0], Wr[1], 4], 33, 23));
-  if (armT([x, y]) > 270) { const t = RIG3.up + RIG3.fore; a = smin(a, sCap(x, y, z, armPt(t + 4, 0, 2), armPt(t + 34, 0, 5), 17, 18), 16); for (const [k, l] of [[-13, 66], [-4, 74], [5, 72], [14, 60]]) a = smin(a, sCap(x, y, z, armPt(t + 34, 2, k + 4), armPt(t + l, -2, k * 1.15 + 5), 7.5, 6), 6); a = smin(a, sCap(x, y, z, armPt(t + 8, -4, 16), armPt(t + 42, -10, 30), 9, 7), 8); }
+  if (armT([x, y]) > 270 && !bare) { const t = RIG3.up + RIG3.fore; a = smin(a, sCap(x, y, z, armPt(t + 4, 0, 2), armPt(t + 34, 0, 5), 17, 18), 16); for (const [k, l] of [[-13, 66], [-4, 74], [5, 72], [14, 60]]) a = smin(a, sCap(x, y, z, armPt(t + 34, 2, k + 4), armPt(t + l, -2, k * 1.15 + 5), 7.5, 6), 6); a = smin(a, sCap(x, y, z, armPt(t + 8, -4, 16), armPt(t + 42, -10, 30), 9, 7), 8); }
   return Math.min(smin(d, b, 18), smin(a, b, 26));
 }
 const skinW = p => { const w = armW(p), x = Math.abs(p[0]), a = sCap(x, p[1], p[2], [...RIG3.S, 0], [...RIG3.W, 0], 44, 26), in1 = clamp((x - 62) / 40) * clamp((34 - a) / 30) * clamp((armT(p) + 20) / 60); const lim = clamp((30 - a) / 20); return [EASE.soft(Math.min(w[0], in1)), w[1] * lim, w[2] * lim]; };
 // ---- fan of muscle fibres from one line to another. mid(k, t) -> offset from the straight line; w(t, k) -> pose weight
 function fibres(M, n, from, to, r, o) {
   for (let i = 0; i < n; i++) { const k = n > 1 ? i / (n - 1) : .5, a = from(k), b = to(k), pts = Array.from({ length: 7 }, (_, j) => { const t = j / 6, q = V.mix(a, b, t); return o.at ? o.at(k, t, q) : V.add(q, V.mul(o.out(k), Math.sin(Math.PI * t) ** .8)); }), j = hash(i, 3), al = o.along || (u => 1);
-    M.tube(pts, u => r * (.16 + .84 * Math.sin(Math.PI * clamp(u * .94 + .03)) ** .55) * (.92 + .16 * j), { seg: o.seg || 26, rad: 8, flat: 1, cap: .8, c: (u, v) => { const td = clamp((Math.abs(u - .5) - .36) / .12); return mixc(mixc(o.c[0], o.c[1], .25 + .5 * j + .35 * wob(u * 9 + i * 3, i) * .5), o.c[2] || "#f2d3c4", td * .85); }, w: (p, u) => o.w(u, k, p), x: (u, v) => [.55 + .45 * Math.sin(Math.PI * clamp(u, .05, .95)), (o.swell || 0) * al(u) * Math.sin(Math.PI * u), 0, 0] }); }
+    M.tube(pts, u => r * (o.taper ? o.taper(u) : .16 + .84 * Math.sin(Math.PI * clamp(u * .94 + .03)) ** .55) * (.92 + .16 * j), { seg: o.seg || 26, rad: 8, flat: 1, cap: .8, c: (u, v) => { const td = clamp((Math.abs(u - .5) - .36) / .12); return mixc(mixc(o.c[0], o.c[1], .25 + .5 * j + .35 * wob(u * 9 + i * 3, i) * .5), o.c[2] || "#f2d3c4", td * .85); }, w: (p, u) => o.w(u, k, p), x: (u, v) => [.55 + .45 * Math.sin(Math.PI * clamp(u, .05, .95)), (o.swell || 0) * al(u) * Math.sin(Math.PI * u), 0, 0] }); }
 }
 const psiPt = (t, r, psi) => { const s = Math.sin(psi), c = Math.cos(psi); return armPt(t, r * c, r * s); };
 function deltoid(M, n = 21) {
   const O = key([[0, [50, 757, 26]], [.28, [88, 760, 24]], [.5, [108, 757, -2]], [.72, [92, 757, -30]], [1, [48, 740, -46]]].map(q => [...q, "lin"])), ps = k => lerp(82, -84, k) * RAD;
-  fibres(M, n, k => O(k), k => psiPt(112, 11, ps(k) * .8), 6.4, { c: ["#a82f45", "#e8604f", "#f6dccb"], swell: 5, w: t => [EASE.soft(clamp((t - .08) / .5)), 0, 0], at: (k, t, q) => { const c = psiPt(lerp(-14, 112, t ** .9), 11 + 25 * Math.sin(Math.PI * Math.min(1, .16 + t * .84)) ** .8, ps(k)); return V.mix(q, c, Math.sin(Math.PI * Math.min(.5, t * .9)) * (t > .92 ? 1 - (t - .92) / .08 * .3 : 1)); } });
+  fibres(M, n, k => O(k), k => psiPt(106 + 24 * Math.cos(ps(k)) ** 2, 9, ps(k) * .8), 6.4, { taper: u => .30 + .70 * EASE.soft(clamp(u / .30)) * EASE.soft(clamp((1.02 - u) / .42)), c: ["#a82f45", "#e8604f", "#f6dccb"], swell: 5, w: t => [EASE.soft(clamp((t - .08) / .5)), 0, 0], at: (k, t, q) => { const c = psiPt(lerp(-14, 106 + 24 * Math.cos(ps(k)) ** 2, t ** .9), 11 + 25 * Math.sin(Math.PI * Math.min(1, .16 + t * .84)) ** .8, ps(k)); return V.mix(q, c, Math.sin(Math.PI * Math.min(.5, t * .9)) * (t > .92 ? 1 - (t - .92) / .08 * .3 : 1)); } });
 }
+// the ridge of bone the deltoid hangs from (collar bone, shoulder tip, blade): closes the top of the muscle
+function ridge(M) { M.tube([[22, 757, 40], [50, 763, 30], [84, 768, 26], [109, 765, 2], [96, 765, -32], [48, 748, -50]], [6, 7.5, 9.5, 10.5, 9, 6], { c: "#b9c2f4", seg: 60, rad: 14 }); }
 const MUSCLE = ["#6d2747", "#a03f55", "#c9a3ae"];
 function contextMuscles(M) {
   // chest
@@ -86,13 +88,15 @@ function nerves(M) {
   for (let i = 0; i < 7; i++) { const y = 726 - i * 25; M.tube([[4, y, -34], [40, y - 2, -50], [62, y - 14, -14]], [2, 1.4, .6], { c: dim, seg: 18, rad: 5, x }); }
   M.mirror(f0, i0); M.tube([[0, 800, -28], [0, 700, -38], [0, 560, -40], [0, 440, -30]], [5, 5, 4, 2], { c: dim, seg: 40, rad: 8, x });
 }
+// o.fit(p) = moves points of the brain and nerves (bigger cartoon head), o.shell(add) = your own glass skin instead of the default one, o.into = parent object
 function body3(st, o = {}) {
-  const mk = f => { const M = new Mesher(); f(M); return M.geometry(); }, mir = f => M => { f(M); M.mirror(); }, B = {}, add = (n, g, m, ord) => B[n] = st.add(new THREE.Mesh(g, m), ord);
-  add("brain", mk(brainMesh), MAT3.brain(), 1); add("deltoid", mk(mir(deltoid)), MAT3.muscle(), 1);
-  const nv = mk(nerves); add("nerve", nv, MAT3.nerve(false), 2);
+  const mk = (f, fit) => { const M = new Mesher(); f(M); if (fit && o.fit) for (let i = 0; i < M.p.length; i += 3) [M.p[i], M.p[i + 1], M.p[i + 2]] = o.fit(M.p.slice(i, i + 3)); return M.geometry(); }, mir = f => M => { f(M); M.mirror(); }, B = {}, add = (n, g, m, ord) => { B[n] = st.add(new THREE.Mesh(g, m), ord); if (o.into) o.into.add(B[n]); return B[n]; };
+  add("brain", mk(brainMesh, 1), MAT3.brain(), 1); add("deltoid", mk(mir(deltoid)), MAT3.muscle(), 1); add("ridge", mk(mir(ridge)), MAT3.solid(), 1);
+  const nv = mk(nerves, 1); add("nerve", nv, MAT3.nerve(false), 2);
   add("bones", mk(skeleton), MAT3.glass({ edge: "#b9c8ff", warm: "#8f7bff", fill: .22, max: .72, k: 1.7, gain: .5, occ: .85 }), 3);
   add("muscles", mk(mir(contextMuscles)), MAT3.glass({ edge: "#ff8fb4", warm: "#c04a7a", fill: .16, max: .5, k: 1.5, gain: .22, occ: .8 }), 4);
   add("nerveGhost", nv, MAT3.nerve(true), 5);
+  if (o.shell) { o.shell(add); return B; }
   const sk = mk(M => M.sdf(skinSdf, [-385, 24, -125], [385, 1070, 125], o.cell || 6, { c: "#2a3f9e", w: skinW }));
   add("skin", sk, MAT3.glass({ edge: "#7fdcff", warm: "#ff9a78", fill: .07, max: .42, k: 2.3, gain: .85, occ: .55 }), 6); add("skinDepth", sk, MAT3.depth(), 7); return B;
 }
