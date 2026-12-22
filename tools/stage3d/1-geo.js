@@ -34,7 +34,12 @@ class Mesher {
   // surface nets: a mesh of sdf(x, y, z) = 0 inside the box, one cell = `h` units. Melts primitives into one skin with no joint rings.
   sdf(f, [x0, y0, z0], [x1, y1, z1], h, o = {}) {
     const nx = Math.ceil((x1 - x0) / h) + 1, ny = Math.ceil((y1 - y0) / h) + 1, nz = Math.ceil((z1 - z0) / h) + 1, F = new Float32Array(nx * ny * nz), id = new Int32Array(nx * ny * nz).fill(-1), at = (i, j, k) => i + nx * (j + ny * k);
-    for (let k = 0; k < nz; k++) for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) F[at(i, j, k)] = f(x0 + i * h, y0 + j * h, z0 + k * h);
+    // o.cull = 1: skip 4x4x4 blocks far from the surface (needs f to be close to a true distance)
+    const q4 = o.cull ? 4 : 1, far4 = q4 * h * .87 * 1.7 + (o.pad || 6);
+    for (let K = 0; K < nz; K += q4) for (let J = 0; J < ny; J += q4) for (let I = 0; I < nx; I += q4) {
+      if (o.cull) { const v = f(x0 + (I + 1.5) * h, y0 + (J + 1.5) * h, z0 + (K + 1.5) * h); if (Math.abs(v) > far4) { for (let k = K; k < Math.min(nz, K + q4); k++) for (let j = J; j < Math.min(ny, J + q4); j++) F.fill(v, at(I, j, k), at(Math.min(nx, I + q4) - 1, j, k) + 1); continue; } }
+      for (let k = K; k < Math.min(nz, K + q4); k++) for (let j = J; j < Math.min(ny, J + q4); j++) for (let i = I; i < Math.min(nx, I + q4); i++) F[at(i, j, k)] = f(x0 + i * h, y0 + j * h, z0 + k * h);
+    }
     const E = [[0, 1], [2, 3], [4, 5], [6, 7], [0, 2], [1, 3], [4, 6], [5, 7], [0, 4], [1, 5], [2, 6], [3, 7]], cr = c => [c & 1, c >> 1 & 1, c >> 2];
     for (let k = 0; k < nz - 1; k++) for (let j = 0; j < ny - 1; j++) for (let i = 0; i < nx - 1; i++) {
       const v = [0, 1, 2, 3, 4, 5, 6, 7].map(c => { const q = cr(c); return F[at(i + q[0], j + q[1], k + q[2])]; }), neg = v.filter(a => a < 0).length; if (!neg || neg === 8) continue;
