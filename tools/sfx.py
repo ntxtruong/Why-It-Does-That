@@ -1,6 +1,7 @@
 """Sound-design layer (channel v5, 2026-11-25): short synthesized SFX mixed under the narration.
   python3 ../tools/sfx.py            (in an episode folder: reads sfx.json + narration.wav, writes mix.wav)
-sfx.json: [[time_s, kind, gain_db], ...]; kinds: whoosh, pop, tick, chime, drip, crack, hiss, thud, rise.
+sfx.json: [[time_s, kind, gain_db], ...]; kinds: whoosh, pop, tick, chime, drip, crack, hiss, thud, rise, hum (soft swell for
+something floating), down (power-down glide), zap (short electric buzz).
 All sounds are generated here from noise and sine waves (no samples, no licence questions). Claude cannot hear the
 result: list the timings in the run report so Trường can check one video."""
 import json, numpy as np, soundfile as sf
@@ -37,6 +38,13 @@ def make(kind):
         n = int(0.9 * SR); x = noise(n); t = np.arange(n) / n; return 0.25 * (x - lp(x, 0.2)) * np.sin(np.pi * t)
     if kind == "thud":
         n = int(0.3 * SR); return 0.9 * sweep(140, 45, n) * env(n, 0.002, 0.08)
+    if kind == "hum":
+        n = int(1.5 * SR); t = np.arange(n) / SR; f = 1 + 0.35 * (t / 1.5) ** 1.5; ph = 2 * np.pi * np.cumsum(220 * f) / SR
+        return 0.3 * (np.sin(ph) + 0.6 * np.sin(1.5 * ph + 0.4 * np.sin(2 * np.pi * 5 * t)) + 0.25 * np.sin(3 * ph)) * np.sin(np.pi * t / 1.5) ** 1.3
+    if kind == "down":
+        n = int(0.55 * SR); t = np.arange(n) / n; return 0.4 * sweep(520, 110, n) * (1 - t) ** 1.2 * np.minimum(1, t * 40)
+    if kind == "zap":
+        n = int(0.4 * SR); t = np.arange(n) / SR; b = np.sign(np.sin(2 * np.pi * 95 * t)) * np.sin(2 * np.pi * 1400 * t); return 0.3 * lp(b.astype(np.float32), 0.35) * env(n, 0.004, 0.13)
     raise ValueError(kind)
 nar, sr = sf.read("narration.wav", dtype="float32"); assert sr == SR
 if nar.ndim > 1: nar = nar.mean(axis=1)
