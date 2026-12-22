@@ -4,6 +4,7 @@ Open work carried between runs. The coordinator reads this first and updates it 
 
 ## In progress
 
+- [ ] 2026-12-23 run: eps 75, 76, 77 built, reviewed (7.8 / 7.6 / 7.6), dubbed; NOT uploaded (Chrome 0 browsers, Windsor disconnected, vidIQ 0 credits until 12-26). Next run with a browser (or Windsor) does this first: upload Unlisted, playlists (create "Try This On Yourself" and "What If You..." Unlisted), Related 45 / 72 / 60, altered = No, EN + 11 subtitle translations (tr_output.json), music, ja + zh-Hant dubs last, then schedule (finish + 3 h, 1 h apart). ep72 is uploaded (fuwbMkcrivw) for ep76's Related link. Master has not watched these yet.
 - [ ] 2026-12-22: ep 74 (arm floats up, Kohnstamm) is a visual-quality sample built in a project thread for Trường to review. A scheduled run must not build, upload or schedule ep 74; start new episodes at 75.
 
 - [x] 2026-12-19 eps 71 (vBK60NNKAow), 72 (fuwbMkcrivw), 73 (eoySRwh9XBQ) uploaded, finished and SCHEDULED for 19/12/2026 (+07): ep71 14:45, ep72 15:45, ep73 16:45. All items done (details, playlist, Related, EN subs, 10 translations, music, ja + zh-Hant dubs; ep73 dubs showed published, 71/72 were 'Đang xử lý' ~11:50: re-check). No end screen / thumbnail. Auto mode blocks pressing Enter in the schedule time box: type the time, click 'Xong' twice, then 'Lưu'.

@@ -1,0 +1,43 @@
+1
+00:00:00,120 --> 00:00:01,345
+Gawin ito sa pusa.
+
+2
+00:00:01,645 --> 00:00:02,867
+Baka gayahin ka nito.
+
+3
+00:00:03,187 --> 00:00:05,821
+Lumambot ang mata, parang relaks na ngiti.
+
+4
+00:00:06,071 --> 00:00:07,971
+Ipikit ito nang dalawang segundo.
+
+5
+00:00:08,791 --> 00:00:09,703
+Ngayon, panoorin.
+
+6
+00:00:11,023 --> 00:00:14,660
+Sa maliit na pag-aaral, mas madalas pipikit ang mga pusa.
+
+7
+00:00:15,180 --> 00:00:18,432
+Mas malamang din silang lumapit sa kamay ng estranghero.
+
+8
+00:00:18,952 --> 00:00:19,193
+Bakit?
+
+9
+00:00:19,193 --> 00:00:21,247
+Baka ang matagal na pagtitig ay parang banta,
+
+10
+00:00:21,497 --> 00:00:23,046
+at sinisira ito ng mabagal na kurap.
+
+11
+00:00:23,666 --> 00:00:25,072
+Kumurap ba pabalik ang pusa mo?

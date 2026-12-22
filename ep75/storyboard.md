@@ -1,0 +1,6 @@
+# ep75 storyboard: the ring that fades while you stare (Troxler), series Try This On Yourself #2
+1. HOOK (2D): a pink ring round a dot is being eaten away in patches; it is gone on "vanish", then pops back pale. -> the same ring simply stays.
+2. TEST (2D, flat, frozen for about 15 s): ring, dot, background do not change by one pixel; captions and a small timer bar sit at the bottom edge. -> the timer runs out and the dot itself starts to move.
+3. PAYOFF (2D): the dot hops from the centre onto the ring and runs round it, so the eyes land on the ring: it is back. Ring still unchanged. -> dot returns to the centre and grows into a pupil, the ring turns into the edge of an iris.
+4. MECHANISM (Three.js): that iris is a real eye; the camera dives through the pupil to the back wall: a carpet of nerve cells where the ring's image lights a ring of cells -> CUT along the nerve to the brain inside a glass head, glow at the back -> both dim on "tune out" -> back to the wall: on "Move" the image jumps sideways onto fresh cells and they flash.
+5. END (Three.js -> 2D): out through the pupil, the eye looks at you, blinks; "Did yours fade?"; behind the blink the iris is the pink ring of frame 0 again (loop).

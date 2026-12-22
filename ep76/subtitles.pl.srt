@@ -1,0 +1,43 @@
+1
+00:00:00,120 --> 00:00:01,345
+Zrób to kotu.
+
+2
+00:00:01,645 --> 00:00:02,867
+Może odpowiedzieć tym samym.
+
+3
+00:00:03,187 --> 00:00:05,821
+Zmiękcz oczy, jak w zrelaksowanym uśmiechu.
+
+4
+00:00:06,071 --> 00:00:07,971
+Potem zamknij je na dwie sekundy.
+
+5
+00:00:08,791 --> 00:00:09,703
+Teraz patrz.
+
+6
+00:00:11,023 --> 00:00:14,660
+W małym badaniu koty częściej mrużyły oczy.
+
+7
+00:00:15,180 --> 00:00:18,432
+Chętniej też podchodziły do obcej dłoni.
+
+8
+00:00:18,952 --> 00:00:19,193
+Dlaczego?
+
+9
+00:00:19,193 --> 00:00:21,247
+Może wpatrywanie się wydaje się kotu groźbą,
+
+10
+00:00:21,497 --> 00:00:23,046
+a powolne mrugnięcie to przerywa.
+
+11
+00:00:23,666 --> 00:00:25,072
+Czy twój kot odmrugnął?
