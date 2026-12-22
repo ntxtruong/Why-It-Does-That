@@ -1,0 +1,16 @@
+{
+ "title": "What if you fall through the ice?",
+ "format": "short",
+ "voice": "auto",
+ "series": "What If You... #1",
+ "scenes": [
+  {"id": "hook", "beats": ["You fall through the ice.", "The cold makes you gasp."], "gaps": [0.15]},
+  {"id": "guess", "beats": ["Climb straight out?", "No. Breathe first."], "gaps": [0.35]},
+  {"id": "shock", "beats": ["This is cold shock.", "It can last two or three minutes, or more."], "gaps": [0.12]},
+  {"id": "turn", "beats": ["Then turn around.", "The ice behind you probably held."], "gaps": [0.12]},
+  {"id": "out", "beats": ["Arms flat. Kick until you're level.", "Slide out."], "gaps": [0.2], "hold": 0.35},
+  {"id": "roll", "beats": ["Don't stand up. Roll away."], "hold": 1.2},
+  {"id": "safe", "beats": ["If someone falls in, don't walk out.", "Call for help. Reach, or throw."], "gaps": [0.15], "hold": 0.5},
+  {"id": "end", "beats": ["Would you have stood up?"]}
+ ]
+}

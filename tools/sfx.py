@@ -1,7 +1,7 @@
 """Sound-design layer (channel v5, 2026-11-25): short synthesized SFX mixed under the narration.
   python3 ../tools/sfx.py            (in an episode folder: reads sfx.json + narration.wav, writes mix.wav)
 sfx.json: [[time_s, kind, gain_db], ...]; kinds: whoosh, pop, tick, chime, drip, crack, hiss, thud, rise, hum (soft swell for
-something floating), down (power-down glide), zap (short electric buzz).
+something floating), down (power-down glide), zap (short electric buzz), purr (cat, 1.6 s).
 All sounds are generated here from noise and sine waves (no samples, no licence questions). Claude cannot hear the
 result: list the timings in the run report so Trường can check one video."""
 import json, numpy as np, soundfile as sf
@@ -45,6 +45,8 @@ def make(kind):
         n = int(0.55 * SR); t = np.arange(n) / n; return 0.4 * sweep(520, 110, n) * (1 - t) ** 1.2 * np.minimum(1, t * 40)
     if kind == "zap":
         n = int(0.4 * SR); t = np.arange(n) / SR; b = np.sign(np.sin(2 * np.pi * 95 * t)) * np.sin(2 * np.pi * 1400 * t); return 0.3 * lp(b.astype(np.float32), 0.35) * env(n, 0.004, 0.13)
+    if kind == "purr":
+        n = int(1.6 * SR); t = np.arange(n) / SR; am = np.clip(np.sin(2 * np.pi * 26 * t), 0, 1) ** 2; x = lp(lp(noise(n), 0.06), 0.06); return (5.0 * x + 0.25 * np.sin(2 * np.pi * 104 * t)) * am * (0.75 + 0.25 * np.sin(2 * np.pi * 0.9 * t)) * np.sin(np.pi * t / 1.6) ** 0.7
     raise ValueError(kind)
 nar, sr = sf.read("narration.wav", dtype="float32"); assert sr == SR
 if nar.ndim > 1: nar = nar.mean(axis=1)

@@ -1,0 +1,13 @@
+{
+ "title": "Stare at the dot and the ring fades",
+ "format": "short",
+ "voice": "auto",
+ "series": "Try This On Yourself #2",
+ "scenes": [
+  {"id": "hook", "beats": ["Stare, and this ring can vanish."], "gaps": [0.3]},
+  {"id": "test", "beats": ["Phone close. Eyes on the dot.", "Hold them still.", "For many people, it starts to fade within ten to twenty seconds.", "Don't look away yet."], "gaps": [0.9, 1.4, 2.3, 3.2]},
+  {"id": "back", "beats": ["Now, follow the dot!", "There it is. The ring never changed."], "gaps": [0.3]},
+  {"id": "cells", "beats": ["Nerve cells in your eyes and brain tune out what stays the same.", "Move your eyes, and they respond again."], "gaps": [0.2]},
+  {"id": "end", "beats": ["Did yours fade?"]}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "Slow-blink at a cat and it may blink back",
+ "format": "short",
+ "voice": "auto",
+ "series": "Animals #1",
+ "label": "hook=try len=short look=flat",
+ "related_episode": 72,
+ "scenes": [
+  {"id": "hook", "beats": ["Do this to a cat.", "It may do it back."], "gaps": [0.3]},
+  {"id": "how", "beats": ["Soften your eyes, like a relaxed smile.", "Then close them for two seconds."], "gaps": [0.15], "hold": 0.5},
+  {"id": "cat", "beats": ["Now watch."], "hold": 1.0},
+  {"id": "study", "beats": ["In a small study, cats narrowed their eyes back more often."], "hold": 0.2},
+  {"id": "hand", "beats": ["They were also more likely to approach a stranger's hand."], "hold": 0.2},
+  {"id": "why", "beats": ["Why? Maybe staring feels like a threat,", "and a slow blink breaks it."], "gaps": [0.12], "hold": 0.3},
+  {"id": "end", "beats": ["Did your cat blink back?"], "hold": 0.5}
+ ]
+}
