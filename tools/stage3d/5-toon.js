@@ -6,7 +6,16 @@ const UW = { uKey: { value: new THREE.Vector3(-.50, .72, .66).normalize() }, uKe
   uSM: { value: null }, uSV: { value: ID4() }, uSR: { value: 1 / 1536 }, uSoft: { value: 5 }, uBias: { value: .0016 }, uTime: { value: 0 }, uDoorZ: { value: -60 } };
 const G_BONE = `attribute vec3 color; attribute vec4 aux; varying vec3 vW, vN, vC, vP, vM; varying vec4 vX;
 #ifdef SKIN
-attribute vec4 bi, bw; uniform mat4 uB[${NB}];
+#ifndef BONES
+#define BONES ${NB}
+#endif
+attribute vec4 bi, bw; uniform mat4 uB[BONES];
+#endif
+#ifdef FLEX
+uniform vec3 uFlex;
+#endif
+#if defined(CLOTH) || defined(LEGS)
+uniform vec3 uCloth; uniform vec4 uBend;
 #endif
 #ifdef FACE
 uniform vec4 uMouth; uniform vec4 uCheek;
@@ -14,8 +23,17 @@ uniform vec4 uMouth; uniform vec4 uCheek;
 #ifdef SWAY
 uniform float uTime;
 #endif
+#ifdef REST
+attribute vec3 rest;
+#endif
+#ifdef SHELL
+uniform float uLay, uFur; varying float vLay;
+#endif
 void place(){
   vec3 p = position, n = normal;
+#ifdef SHELL
+  vLay = uLay; { vec3 q = n; p += (q * (1. - .30 * uLay * uLay) + aux.yzw * 0. + FURDIR * uLay * .75) * uFur * uLay * aux.y; }
+#endif
 #ifdef FACE
   float lowr = smoothstep(846., 806., p.y) * smoothstep(0., 60., p.z); p.y -= uMouth.x * 13. * lowr; p.z -= uMouth.x * 3. * lowr;
   vec3 ck = vec3(abs(p.x), p.y, p.z) - vec3(56., 848., 62.); float cw = exp(-dot(ck, ck) / 900.); p += n * cw * (uCheek.x * 10.) ; p.y += cw * uCheek.y * 5.;
@@ -23,19 +41,41 @@ void place(){
 #ifdef SWAY
   p.x += sin(uTime * 1.1 + p.y * .003) * aux.y; p.z += cos(uTime * .9) * aux.y * .5;
 #endif
+#ifdef CLOTH
+  { float t = (abs(p.x) - 84. - p.y + 724.) * .70711, arm = aux.z, bd = p.x > 0. ? uBend.x : uBend.y, sl = exp(-pow((t - 162.) / 44., 2.)) * arm; p += uCloth * mix(smoothstep(720., 540., p.y) * smoothstep(446., 500., p.y), sin(3.1416 * clamp(t / 290., 0., 1.)) * .7, arm);
+    float fr = smoothstep(-.4, .7, n.z); p += n * sl * bd * (fr * (3. * sin(t * .27 + p.y * .05) - 4.) + (1. - fr) * 1.); }
+#endif
+#ifdef LEGS
+  { float bd = p.x > 0. ? uBend.z : uBend.w, sl = exp(-pow((p.y - 236.) / 44., 2.)), bk = smoothstep(.4, -.7, n.z); p += n * sl * bd * (bk * (5. * sin(p.y * .24 + p.x * .06) - 3.) + (1. - bk) * 4.); p.z += uCloth.z * .3 * smoothstep(300., 100., p.y) * smoothstep(60., 110., p.y); }
+#endif
+#ifdef FLEX
+  p += uFlex * aux.z * aux.z;
+#endif
 #ifdef SKIN
   mat4 m = uB[int(bi.x + .5)] * bw.x + uB[int(bi.y + .5)] * bw.y + uB[int(bi.z + .5)] * bw.z + uB[int(bi.w + .5)] * bw.w;
 #else
   mat4 m = modelMatrix;
 #endif
-  vec4 w = m * vec4(p, 1.); vW = w.xyz; vN = mat3(m) * n; vP = position; vM = normal; vC = color; vX = aux; gl_Position = projectionMatrix * viewMatrix * w;
+  vec4 w = m * vec4(p, 1.); vW = w.xyz; vN = mat3(m) * n; vP = position; vM = normal; vC = color;
+#ifdef REST
+  vP = rest;
+#endif
+ 
+#ifdef TANG
+  vC = mat3(m) * (color * 2. - 1.);
+#endif
+  vX = aux; gl_Position = projectionMatrix * viewMatrix * w;
 }`;
-const G_TOON = `varying vec3 vW, vN, vC, vP, vM; varying vec4 vX; uniform vec3 uKey, uKeyC, uSky, uGnd, uBackC; uniform sampler2D uSM; uniform mat4 uSV; uniform float uSR, uSoft, uBias, uTime, uDoorZ;
+const G_TOON = `
+#ifndef TAPS
+#define TAPS 14
+#endif
+varying vec3 vW, vN, vC, vP, vM; varying vec4 vX; uniform vec3 uKey, uKeyC, uSky, uGnd, uBackC; uniform sampler2D uSM; uniform mat4 uSV; uniform float uSR, uSoft, uBias, uTime, uDoorZ;
 vec3 lin(vec3 c){ return pow(max(c, 0.), vec3(2.2)); } vec3 hx(float r, float g, float b){ return lin(vec3(r, g, b) / 255.); }
 float h21(vec2 p){ p = fract(p * vec2(123.34, 345.45)); p += dot(p, p + 34.345); return fract(p.x * p.y); }
 float ns(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(h21(i), h21(i + vec2(1., 0.)), f.x), mix(h21(i + vec2(0., 1.)), h21(i + 1.), f.x), f.y); }
 float shade(vec3 n){ vec4 s = uSV * vec4(vW + n * 5., 1.); vec3 q = s.xyz * .5 + .5; if (q.x < 0. || q.x > 1. || q.y < 0. || q.y > 1.) return 1.; float a = 0.;
-  for (int i = 0; i < 14; i++) { float r = sqrt((float(i) + .5) / 14.), t = float(i) * 2.399963; a += smoothstep(-uBias, uBias * .3, texture2D(uSM, q.xy + vec2(cos(t), sin(t)) * r * uSoft * uSR).r - q.z + uBias * .2); } a /= 14.; vec2 e = min(q.xy, 1. - q.xy); return mix(1., a, smoothstep(0., .06, min(e.x, e.y))); }
+  for (int i = 0; i < TAPS; i++) { float r = sqrt((float(i) + .5) / float(TAPS)), t = float(i) * 2.399963; a += smoothstep(-uBias, uBias * .3, texture2D(uSM, q.xy + vec2(cos(t), sin(t)) * r * uSoft * uSR).r - q.z + uBias * .2); } a /= float(TAPS); vec2 e = min(q.xy, 1. - q.xy); return mix(1., a, smoothstep(0., .06, min(e.x, e.y))); }
 // b = base colour (linear), k = (terminator softness, highlight, highlight tightness, rim), sss = colour bleeding at the terminator
 vec3 lightUp(vec3 b, vec3 n, vec3 v, float ao, vec4 k, vec3 sss, float sh){
   float back = smoothstep(uDoorZ + 8., uDoorZ - 40., vW.z); float d = dot(n, uKey), lit = smoothstep(-k.x, .62, d) * sh; vec3 sky = mix(uSky, vec3(1.15, .80, .55), back), gnd = mix(uGnd, vec3(.62, .40, .27), back);
