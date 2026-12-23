@@ -4,7 +4,7 @@ Open work carried between runs. The coordinator reads this first and updates it 
 
 ## In progress
 
-- [ ] 2026-12-24 (Trường in the niche thread): that thread does, from 24/12 morning: (1) smoother, less crude 3D characters (rig, skinning, easing), (2) rebuild eps 75-77 in 3D, (3) build the next 3 Shorts, eps 78-80, on new topics. Scheduled runs must NOT build new Shorts and must NOT upload the old 2D-style files of eps 75-77 until that is done; upload/finishing of other items is fine.
+- [ ] 2026-12-24 (Trường in the niche thread): that thread does, from 24/12 morning: (1) smoother, less crude 3D characters (rig, skinning, easing), (2) rebuild eps 75-77 in 3D, (3) build the next 3 Shorts, eps 78-80, on new topics. Scheduled runs must NOT build new Shorts Upload/finishing of other items is fine. Note: eps 75-77 are already uploaded and scheduled (see below); do not re-upload a rebuilt version unless Trường asks (asked him 24/12).
 
 - [x] 2026-12-23 eps 75 (9TScZgkmK2A, 23/12 23:30), 76 (A5XGh9UC7PU, 24/12 00:30), 77 (EJ67ORfD4T8, 24/12 01:30, +07) uploaded via the built-in browser, all items done, SCHEDULED. Check next run: the 6 ja/zh dubs showed 'Đang xử lý' at ~20:00 (+07), confirm they read published; then measure (predictions H14). Master has not watched them.
 - [ ] 2026-12-22: ep 74 (arm floats up, Kohnstamm) is a visual-quality sample built in a project thread for Trường to review. A scheduled run must not build, upload or schedule ep 74; start new episodes at 75.
