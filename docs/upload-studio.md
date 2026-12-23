@@ -102,3 +102,10 @@ Editor: `https://studio.youtube.com/video/<video ID>/editor` → "Âm thanh". Ta
 - Dub dialog: `#language-details-text-button-audio` → `ytcp-button#upload-button` ("Chọn tệp"; capture the file input with the `HTMLInputElement.prototype.click` override) → set `files` (File type `audio/mpeg`) + `change` → `ytcp-button#publish-button`. Closing the language dialog then shows "Lưu và tiếp tục?": real click on "Lưu nội dung thay đổi".
 - The Filipino row is "Tiếng Philippines"; the language picker holds 238 `tp-yt-paper-item`s in the DOM, find by exact text.
 - Upload defaults already add 5 tag chips; add the episode's tags after them.
+
+## Lessons from the 2026-12-23 upload (eps 75-77, built-in browser)
+
+- Studio blocks `eval` (Trusted Types): define helpers as `window.*` functions. In-app navigation keeps them: `history.pushState({},'','/video/<id>/translations')` then dispatch a `popstate` event.
+- Translations ran as one background job per video (11 languages, about 4 min); poll with calls under 45 s. The language picker says "Tiếng Trung (Phồn thể)", the row says "(Phồn Thể)".
+- Dub dialog: after "Xuất bản", close the language dialog with its top-right X (its aria-label changes, so pick it by position) AND click "Lưu nội dung thay đổi". Opening another row without saving silently dropped one Japanese dub. Re-read the rows after a full reload: a dub in progress shows "Đang xử lý...", a missing one shows "–".
+- Schedule on the details page: visibility box, expand "Lên lịch", triple-click the time field and type (check the field changed before going on), "Xong" twice, "Lưu". The default timezone is the computer's (GMT+7).
