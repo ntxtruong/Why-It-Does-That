@@ -58,9 +58,9 @@ Every run makes one Short of each series, never two of the same series in a row.
 
 Each series has its own accent colour and a small series tag with the episode number. Link neighbouring series by a shared question (a cat's night vision, then your own eyes adapting) through "Related video". Review after 6 Shorts per series (stayed %, views at 72 h): rework or replace the weakest. Long videos and the design/kitchen pillars are paused. First ideas (verify before scripting): arm floats up by itself (Kohnstamm), a shape fades while you stare (Troxler), contagious yawning; why cats knead, slow-blink, love boxes; fall through ice, brakes fail, quicksand. Basis: `research/niche-review-2026-12-22.md`.
 
-## Build method (Trường, 2026-12-22: chose Three.js on the decision card)
+## Build method (Trường, 2026-12-22/23: all 3D)
 
-HyperFrames + GSAP stay. From now on: several shots per Short with camera moves, lit drawn characters and sets from `tools/stage/`, and a Three.js 3D scene from `tools/stage3d/` for inside/cutaway/mechanism shots (no GPU: about 0.6 s per 3D frame). Read both READMEs; `ep74/` is the reference sample.
+New Shorts are made entirely in Three.js (`tools/stage3d/`), captions and labels stay crisp 2D on top; HyperFrames + GSAP stay for timeline and export. Reference sample: `ep74-3d/` (about 0.9 s per frame, ~13 min per Short, no GPU). Trường wants the 3D models improved further (2026-12-23). The older 2D stage (`tools/stage/`) is only a fallback when a 3D scene cannot be made to pass review.
 
 ## Channel v5 direction (Trường, 2026-11-25: "tự đánh giá kênh và cải thiện chất lượng nội dung, có thể xây thêm chủ đề khác để tăng tính thu hút, làm tốt hơn")
 
