@@ -10,6 +10,8 @@
 | "Most cats chose nothing at all." | [P][C] 9 of 30 cats chose any shape | ok |
 | "The ones that did may see edges that aren't drawn. Just like you." | [A] authors: cats are susceptible to illusory contours, as people are | ok, "may" |
 | Label "30 cats, at home" | [A][P] | ok |
+| Counters "8 picks real / 7 picks fake", panel "All picks: just 9 of 30 cats" | [P] 8 square, 7 illusion, 1 control: 16 picks, made by 9 cats | ok; picks, not cats |
+| "you see this" + dashed edges | our drawing of the illusory edges, never solid | ok |
 
 Not said: that cats love boxes because of safety, or that your cat will do it (the odds are low; the description says 9 of 30 cats, within 5 minutes).
 Not verified: what the "real square" looked like exactly (the full paper could not be read); draw it as the four circles with the edges taped in, and keep it generic. Description should name the study as small.

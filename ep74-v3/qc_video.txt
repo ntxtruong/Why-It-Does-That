@@ -1,0 +1,11 @@
+Length 0:29.5. Frozen stretches longer than 3 s: 0, total 0 s (0% of the video).
+
+scene        lit area   moving px   still time   bottom 15% used
+hook           42.5%     24.92%          0%           98%
+door           32.9%     42.99%          0%           68%
+hand           38.4%     22.97%          0%           84%
+out            38.3%     50.16%          0%           92%
+float          39.2%     41.56%          0%           95%
+nerve          42.3%     42.73%          0%          100%
+crowd          37.0%     44.73%          0%           52%
+end            41.5%     42.04%          0%           81%

@@ -1,0 +1,9 @@
+Length 0:24.5. Frozen stretches longer than 3 s: 0, total 0 s (0% of the video).
+
+scene        lit area   moving px   still time   bottom 15% used
+hook           32.6%     35.00%          0%           87%
+how            30.9%     22.44%          0%           88%
+reveal         30.9%     23.89%          0%           80%
+why            32.7%     23.53%          0%           80%
+more           33.4%     39.02%          0%           91%
+end            31.9%     34.23%          0%           94%

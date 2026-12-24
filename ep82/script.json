@@ -1,0 +1,17 @@
+{
+ "title": "This cat isn't real. Real cats say hello anyway",
+ "format": "short",
+ "voice": "auto",
+ "series": "Animals #3",
+ "label": "hook=try len=short look=flat",
+ "related_episode": 76,
+ "scenes": [
+  {"id": "hook", "beats": ["This cat isn't real.", "A real cat says hello anyway."], "gaps": [0.3], "hold": 0.2},
+  {"id": "test", "beats": ["Watch her tail.", "Straight up."], "gaps": [0.6], "hold": 0.5},
+  {"id": "study", "beats": ["In one study, cats walked faster to a flat cat with its tail up."], "hold": 0.5},
+  {"id": "down", "beats": ["Tail down?", "Some swished or tucked their tails instead."], "gaps": [0.4], "hold": 0.4},
+  {"id": "why", "beats": ["Tail up seems to mean: I'm friendly."], "hold": 0.4},
+  {"id": "you", "beats": ["And they do it to us, too."], "hold": 0.5},
+  {"id": "end", "beats": ["Is your cat's tail up right now?"], "hold": 0.5}
+ ]
+}
