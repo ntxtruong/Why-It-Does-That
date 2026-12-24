@@ -1,0 +1,51 @@
+1
+00:00:00,120 --> 00:00:02,591
+Eine Rippenströmung zieht dich aufs Meer hinaus.
+
+2
+00:00:02,911 --> 00:00:04,500
+Gerade zurückschwimmen?
+
+3
+00:00:05,000 --> 00:00:05,722
+Nein.
+
+4
+00:00:06,342 --> 00:00:08,953
+Sie zieht dich vom Ufer weg, nicht unter Wasser.
+
+5
+00:00:09,473 --> 00:00:10,580
+Kämpf nicht dagegen an.
+
+6
+00:00:10,580 --> 00:00:11,022
+Lass dich treiben.
+
+7
+00:00:11,022 --> 00:00:12,054
+Winke und ruf.
+
+8
+00:00:12,674 --> 00:00:15,735
+Wenn du schwimmen kannst, seitwärts am Strand entlang.
+
+9
+00:00:15,985 --> 00:00:18,460
+Wenn der Sog nachlässt, schräg zurück zum Ufer.
+
+10
+00:00:19,080 --> 00:00:20,431
+Siehst du jemanden, der erfasst wird?
+
+11
+00:00:20,431 --> 00:00:21,284
+Geh nicht ins Wasser.
+
+12
+00:00:21,534 --> 00:00:24,918
+Hol einen Rettungsschwimmer oder ruf an und wirf etwas, das schwimmt.
+
+13
+00:00:25,638 --> 00:00:27,615
+Würdest du geradewegs zurückschwimmen?
