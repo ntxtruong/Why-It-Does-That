@@ -1,0 +1,15 @@
+{
+ "title": "Draw a 6 and your foot turns around",
+ "format": "short",
+ "voice": "auto",
+ "series": "Try This On Yourself #3",
+ "label": "hook=try len=short look=flat",
+ "scenes": [
+  {"id": "hook", "beats": ["Sit down. Circle your right foot clockwise."], "gaps": [0.2], "hold": 0.6},
+  {"id": "test", "beats": ["Keep it going.", "Now draw a six in the air with your right hand."], "gaps": [0.4], "hold": 1.8},
+  {"id": "reveal", "beats": ["Did your foot just turn around?"], "hold": 0.6},
+  {"id": "left", "beats": ["Try your left hand. It's often easier."], "hold": 1.2},
+  {"id": "why", "beats": ["A hand and foot on the same side like to turn the same way.", "Your six goes the other way."], "gaps": [0.2], "hold": 0.3},
+  {"id": "end", "beats": ["Did your foot give in?"], "hold": 0.5}
+ ]
+}

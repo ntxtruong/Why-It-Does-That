@@ -11,6 +11,9 @@ const G_BONE = `attribute vec3 color; attribute vec4 aux; varying vec3 vW, vN, v
 #endif
 attribute vec4 bi, bw; uniform mat4 uB[BONES];
 #endif
+#ifdef SPIN
+uniform float uSpin;
+#endif
 #ifdef FLEX
 uniform vec3 uFlex;
 #endif
@@ -47,6 +50,9 @@ void place(){
 #endif
 #ifdef LEGS
   { float bd = p.x > 0. ? uBend.z : uBend.w, sl = exp(-pow((p.y - 236.) / 44., 2.)), bk = smoothstep(.4, -.7, n.z); p += n * sl * bd * (bk * (5. * sin(p.y * .24 + p.x * .06) - 3.) + (1. - bk) * 4.); p.z += uCloth.z * .3 * smoothstep(300., 100., p.y) * smoothstep(60., 110., p.y); }
+#endif
+#ifdef SPIN
+  { float a = uSpin * aux.z * aux.z, c = cos(a), s = sin(a); p.xz = vec2(c * p.x + s * (p.z + 14.), c * (p.z + 14.) - s * p.x - 14.); }
 #endif
 #ifdef FLEX
   p += uFlex * aux.z * aux.z;
