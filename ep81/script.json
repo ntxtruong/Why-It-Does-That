@@ -1,0 +1,15 @@
+{
+ "title": "Make a pencil go rubbery",
+ "format": "short",
+ "voice": "auto",
+ "series": "Try This On Yourself #4",
+ "label": "hook=try len=short look=flat",
+ "scenes": [
+  {"id": "hook", "beats": ["Grab a pencil. Make it go rubbery."], "hold": 0.3},
+  {"id": "how", "beats": ["Hold it loosely, near one end.", "Now bounce your hand."], "gaps": [0.25], "hold": 1.5},
+  {"id": "reveal", "beats": ["It never bends.", "Every moment, it's perfectly straight."], "gaps": [0.3], "hold": 0.3},
+  {"id": "why", "beats": ["It moves and tilts at the same time.", "Your eyes blur the positions together, and the blur is curved."], "gaps": [0.3], "hold": 0.5},
+  {"id": "more", "beats": ["That's only part of it.", "Scientists still can't fully explain the rest."], "gaps": [0.15], "hold": 0.3},
+  {"id": "end", "beats": ["Did yours go rubbery?"], "hold": 0.5}
+ ]
+}

@@ -1,5 +1,5 @@
 // tools/stage 4/4: captions drawn in the picture. Every shot can place them somewhere else, and draw order lets a character stand in front.
-const FONT = "Inter, sans-serif";
+const FONT = "'Stage Inter', Inter, sans-serif";
 // words of every beat with their time (share of the beat's characters)
 const WORDS = {};
 SCRIPT.scenes.forEach(sc => { const T = TL.scenes.find(s => s.id === sc.id); sc.beats.forEach((txt, b) => { const w = txt.split(" "), n = w.reduce((s, x) => s + x.length + 1, 0), B = T.beats[b]; let u = 0; WORDS[sc.id + b] = w.map(x => { const t = T.start + B.start + (B.end - B.start) * u / n; u += x.length + 1; return { x, t }; }); }); });

@@ -4,6 +4,7 @@
 | Said / shown | Support | Verdict |
 |---|---|---|
 | Foot clockwise, then draw a 6 with the same-side hand: "Did your foot just turn around?" | [B] moving hand and foot in opposite directions takes effort and tends to slide back to the same direction; [N] opposite directions are more variable and less accurate | ok as a question; it may reverse, stall or wobble, never say it always does |
+| "One number can turn your foot around." (cold open, round 3) | same as the row above | ok with "can"; not a promise that it always does |
 | "Try your left hand. It's often easier." | [N] the constraint is stronger for same-side limbs than for opposite-side limbs | ok, "often" |
 | "A hand and foot on the same side like to turn the same way." | [B] [N] | ok, simplified |
 | "Your six goes the other way." | the loop of a handwritten 6 is drawn anticlockwise, seen by the person drawing it | ok, geometry; show the stroke order |

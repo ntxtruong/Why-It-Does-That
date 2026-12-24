@@ -1,0 +1,17 @@
+{
+ "title": "Your arms will float up by themselves",
+ "format": "short",
+ "voice": "auto",
+ "speed": 1.15,
+ "series": "Try This On Yourself #1",
+ "scenes": [
+  {"id": "hook", "beats": ["Nobody is lifting these arms.", "Not even her."], "gaps": [0.15]},
+  {"id": "door", "beats": ["Stand in a doorway.", "Push the backs of your hands into the frame."], "gaps": [0.15]},
+  {"id": "hand", "beats": ["Firm, but comfortable, for thirty seconds."], "hold": 1.35},
+  {"id": "out", "beats": ["Step out, and relax."], "hold": 0.45},
+  {"id": "float", "beats": ["Your arms float up."], "hold": 0.8},
+  {"id": "nerve", "beats": ["You stopped pushing.", "Your shoulder muscle didn't.", "Why? Still debated."], "gaps": [0.15, 0.35]},
+  {"id": "crowd", "beats": ["It works on about three in four people."], "hold": 0.3},
+  {"id": "end", "beats": ["Did yours?"], "hold": 0.3}
+ ]
+}

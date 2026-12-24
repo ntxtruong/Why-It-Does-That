@@ -2,6 +2,7 @@
  "title": "What if a rip current drags you out?",
  "format": "short",
  "voice": "auto",
+ "speed": 1.12,
  "series": "What If You... #2",
  "scenes": [
   {"id": "hook", "beats": ["A rip current drags you out to sea."], "gaps": [0.2]},

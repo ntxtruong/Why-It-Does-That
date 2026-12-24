@@ -60,7 +60,7 @@ Judge motion on strips of 10-15 frames a second, never on stills. Give a move ab
 
 **Rebuild the skins**: venv as in the v2 section, then `cd blender && PYTHONDONTWRITEBYTECODE=1 /tmp/bv/bin/python rig3.py ../models [sweater tee hoodie shirt pants_f pants_m hand]`, about 30 s for all.
 
-**Limits**: clothes are smooth shapes with a springy lag, not live cloth; hands are simple; shoes are v2; only the bun hair is new, other styles reuse the v2 locks; stripes do not line up at the shoulder of the tee; the cat cannot open its mouth, run, jump or lie down.
+**Limits**: clothes are smooth shapes with a springy lag, not live cloth; hands are simple; shoes are v2 (since ep 81 the ankle part follows the shin, `shoeV3()`, so no bare skin pokes through the trousers and ep78's extra fold line is not needed in new scenes); only the bun hair is new, other styles reuse the v2 locks; stripes do not line up at the shoulder of the tee; the cat cannot open its mouth, run, jump or lie down.
 
 ## People and cats v2 (2026-12-23)
 
