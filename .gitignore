@@ -13,3 +13,4 @@ templates/hyperframes/renders/
 templates/hyperframes/snapshots/
 ep*/tts.log
 ep*/shots/
+ep*/*.log
