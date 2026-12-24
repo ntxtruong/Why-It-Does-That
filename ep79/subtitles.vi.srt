@@ -1,0 +1,39 @@
+1
+00:00:00,120 --> 00:00:01,208
+Hình vuông này không có thật.
+
+2
+00:00:01,458 --> 00:00:02,906
+Vẫn có mèo ngồi vào trong.
+
+3
+00:00:03,226 --> 00:00:05,181
+Cắt bốn hình tròn, mỗi hình có một miếng cắn.
+
+4
+00:00:05,431 --> 00:00:06,430
+Đặt chúng như thế này.
+
+5
+00:00:07,050 --> 00:00:07,832
+Giờ hãy xem.
+
+6
+00:00:09,552 --> 00:00:13,904
+Trong một nghiên cứu tại nhà, mèo chọn hình vuông giả gần như thường xuyên như hình thật.
+
+7
+00:00:14,524 --> 00:00:16,083
+Phần lớn mèo không chọn gì cả.
+
+8
+00:00:16,803 --> 00:00:19,235
+Những con có chọn có thể thấy các cạnh không hề được vẽ.
+
+9
+00:00:19,485 --> 00:00:20,369
+Giống như bạn.
+
+10
+00:00:20,989 --> 00:00:22,088
+Mèo nhà bạn có ngồi vào không?

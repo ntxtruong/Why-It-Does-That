@@ -1,0 +1,39 @@
+1
+00:00:00,120 --> 00:00:01,208
+Tego kwadratu tak naprawdę nie ma.
+
+2
+00:00:01,458 --> 00:00:02,906
+A mimo to niektóre koty w nim siadają.
+
+3
+00:00:03,226 --> 00:00:05,181
+Wytnij cztery kółka, każde z jednym kęsem.
+
+4
+00:00:05,431 --> 00:00:06,430
+Połóż je tak.
+
+5
+00:00:07,050 --> 00:00:07,832
+Teraz patrz.
+
+6
+00:00:09,552 --> 00:00:13,904
+W badaniu domowym koty wybierały fałszywy kwadrat prawie tak samo często jak prawdziwy.
+
+7
+00:00:14,524 --> 00:00:16,083
+Większość kotów nie wybrała nic.
+
+8
+00:00:16,803 --> 00:00:19,235
+Te, które wybrały, mogą widzieć krawędzie, których nie narysowano.
+
+9
+00:00:19,485 --> 00:00:20,369
+Tak jak ty.
+
+10
+00:00:20,989 --> 00:00:22,088
+Czy twój kot usiadłby w tym kwadracie?

@@ -4,7 +4,7 @@ Open work carried between runs. The coordinator reads this first and updates it 
 
 ## In progress
 
-- [ ] 2026-12-24 niche thread: eps 78-82 and the ep74 rebuild (media/ep74-v3-short.mp4) are built in 3D and sent to Trường, NOT uploaded. After his yes: translations, ja/zh dubs, upload, schedule. Scheduled runs must not build new Shorts while these wait. Eps 75-77 are already uploaded and scheduled (below); do not re-upload rebuilt versions unless Trường asks.
+- [ ] 2026-12-24 16:51 (+07) Trường APPROVED upload ("Đăng đi") for eps 78-82 and the ep74 rebuild (ep74-v3, media/ep74-v3-short.mp4). Ready in each folder: youtube-metadata.md, 11 subtitle languages, ja/zh-Hant dubs. NOT uploaded yet: no browser was connected. Upload in Studio when one is, then music, dubs last, then schedule (finish + 3 h, 1 h apart). Eps 75-77 are already uploaded; do not re-upload.
 
 - [x] 2026-12-23 eps 75 (9TScZgkmK2A, 23/12 23:30), 76 (A5XGh9UC7PU, 24/12 00:30), 77 (EJ67ORfD4T8, 24/12 01:30, +07) uploaded via the built-in browser, all items done, SCHEDULED. Check next run: the 6 ja/zh dubs showed 'Đang xử lý' at ~20:00 (+07), confirm they read published; then measure (predictions H14). Master has not watched them.
 - [ ] 2026-12-22: ep 74 (arm floats up, Kohnstamm) is a visual-quality sample built in a project thread for Trường to review. A scheduled run must not build, upload or schedule ep 74; start new episodes at 75.
