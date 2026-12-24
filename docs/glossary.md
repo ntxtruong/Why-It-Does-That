@@ -367,3 +367,13 @@ Terms from episodes 19–21 (2026-11-07), with the two new languages (machine-dr
 | outer layer / skin (of the cube) | lớp ngoài | ผิวนอก | 外側 | 겉층 | 外層 | lapisan luar | panlabas na layer | बाहरी परत | lapisan luar | warstwa zewnętrzna | Außenschicht |
 | core / centre (of the cube) | lõi | แกนกลาง | 中心 | 중심 | 中心 | inti | gitna | बीच का हिस्सा | teras | środek | Kern |
 | strain / stress | lực căng (ứng suất) | ความเค้น | ひずみ（応力） | 변형력 (응력) | 應力 | tegangan | strain | खिंचाव (प्रतिबल) | tegangan | naprężenie | Spannung |
+
+## Glossary additions (eps 83–85, 2026-12-24; machine-drafted, native check pending; with hi / ms / pl / de)
+
+| English | vi | th | ja | ko | zh-Hant | id | fil | hi | ms | pl | de |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| tendon | gân | เอ็น | 腱 | 힘줄 | 肌腱 | tendon | tendon | टेंडन (कंडरा) | tendon | ścięgno | Sehne |
+| ring finger | ngón áp út | นิ้วนาง | 薬指 | 약지 | 無名指 | jari manis | singsing na daliri | अनामिका | jari manis | palec serdeczny | Ringfinger |
+| lightning (strike) | sét | ฟ้าผ่า | 落雷 | 번개 | 閃電 | petir | kidlat | बिजली | kilat | piorun | Blitz |
+| thunder | sấm | ฟ้าร้อง | 雷鳴 | 천둥 | 雷聲 | guntur | kulog | गड़गड़ाहट | guruh | grzmot | Donner |
+| sweet taste receptor | thụ thể vị ngọt | ตัวรับรสหวาน | 甘味受容体 | 단맛 수용체 | 甜味受體 | reseptor rasa manis | sweet taste receptor | मीठे स्वाद का रिसेप्टर | reseptor rasa manis | receptor smaku słodkiego | Süßrezeptor |

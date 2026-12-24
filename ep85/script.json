@@ -1,0 +1,18 @@
+{
+ "title": "Your Cat Can't Taste Sugar",
+ "format": "short",
+ "voice": "auto",
+ "series": "Animals #4",
+ "label": "hook=claim len=short look=flat",
+ "related_episode": 72,
+ "scenes": [
+  {"id": "hook", "beats": ["Sugar? Your cat can't taste it."], "hold": 0.3},
+  {"id": "test", "beats": ["Plain or sweet? Cats don't care."], "hold": 0.2},
+  {"id": "you", "beats": ["On your tongue, sugar switches on a sweet sensor."], "hold": 0.25},
+  {"id": "cat", "beats": ["Cats can't build that sensor.", "The gene for it is broken."], "gaps": [0.2], "hold": 0.4},
+  {"id": "big", "beats": ["Tigers and cheetahs share the broken gene."], "hold": 0.1},
+  {"id": "why", "beats": ["Probably because they live on meat."], "hold": 0.25},
+  {"id": "ice", "beats": ["So if your cat licks ice cream, it's not for the sugar.", "Maybe the fat, or the protein."], "gaps": [0.2], "hold": 0.2},
+  {"id": "end", "beats": ["Does your cat beg for dessert?"], "hold": 0.5}
+ ]
+}
