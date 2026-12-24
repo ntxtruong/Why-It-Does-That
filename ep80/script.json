@@ -1,0 +1,15 @@
+{
+ "title": "What if a rip current drags you out?",
+ "format": "short",
+ "voice": "auto",
+ "series": "What If You... #2",
+ "scenes": [
+  {"id": "hook", "beats": ["A rip current drags you out to sea."], "gaps": [0.2]},
+  {"id": "guess", "beats": ["Swim straight back?", "No."], "gaps": [0.5], "hold": 0.3},
+  {"id": "what", "beats": ["It pulls you away from shore, not under."], "hold": 0.2},
+  {"id": "float", "beats": ["Don't fight it. Float. Wave and yell."], "hold": 0.3},
+  {"id": "side", "beats": ["If you can swim, go sideways, along the beach.", "When the pull eases, angle back in."], "gaps": [0.15], "hold": 0.3},
+  {"id": "safe", "beats": ["See someone caught? Don't go in.", "Get a lifeguard or call, and throw something that floats."], "gaps": [0.15], "hold": 0.4},
+  {"id": "end", "beats": ["Would you have swum straight back?"], "hold": 0.4}
+ ]
+}

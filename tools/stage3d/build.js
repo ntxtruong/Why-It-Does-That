@@ -2,7 +2,9 @@
 // Writes stage3d.js (three.js + tools/stage3d, one local file) and adds the 3D scripts to index.html in front of scenes.js.
 // Run tools/stage/build.js again to get the plain 2D page back. No network access anywhere.
 const fs = require("fs"), path = require("path"), D = __dirname, mine = process.argv.slice(2), parts = fs.readdirSync(D).filter(f => /^\d-.*\.js$/.test(f) ).sort();
-const models = "const MODELS3 = {" + fs.readdirSync(path.join(D, "models")).filter(f => f.endsWith(".json")).sort().map(f => JSON.stringify(f.slice(0, -5)) + ": " + fs.readFileSync(path.join(D, "models", f), "utf8")).join(",\n") + "};";
+// only the models that the scene can ask for: v3_* for personV3, the others for person2 (shoe and hand are shared); neither named = all
+const src = ["scenes.js", ...mine].filter(f => fs.existsSync(f)).map(f => fs.readFileSync(f, "utf8")).join("\n"), v2 = /\bperson2\s*\(/.test(src), v3 = /\bpersonV3\s*\(/.test(src), want = f => v2 === v3 || f === "shoe.json" || f.startsWith("v3_") === v3;
+const models = "const MODELS3 = {" + fs.readdirSync(path.join(D, "models")).filter(f => f.endsWith(".json") && want(f)).sort().map(f => JSON.stringify(f.slice(0, -5)) + ": " + fs.readFileSync(path.join(D, "models", f), "utf8")).join(",\n") + "};";
 fs.writeFileSync("stage3d.js", [fs.readFileSync(path.join(D, "vendor/three.min.js"), "utf8"), models, ...parts.map(f => fs.readFileSync(path.join(D, f), "utf8"))].join("\n"));
 const tag = '<script src="./scenes.js"></script>', html = fs.readFileSync("index.html", "utf8"); if (!html.includes(tag)) throw Error("index.html has no scenes.js tag: run tools/stage/build.js first");
 if (html.includes("stage3d.js")) throw Error("index.html already has the 3D scripts: run tools/stage/build.js first");

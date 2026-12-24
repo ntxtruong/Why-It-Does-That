@@ -1,3 +1,3 @@
 // Only what tools/stage3d uses; add an export here and run vendor.sh when a scene needs more.
-export { WebGLRenderer, WebGLRenderTarget, Scene, PerspectiveCamera, OrthographicCamera, Mesh, Points, Group, BufferGeometry, BufferAttribute, PlaneGeometry, SphereGeometry, ShaderMaterial, DepthTexture, ColorManagement, Vector2, Vector3, Vector4, Color, Matrix4,
+export { WebGLRenderer, WebGLRenderTarget, Scene, PerspectiveCamera, OrthographicCamera, Mesh, Points, Group, BufferGeometry, BufferAttribute, PlaneGeometry, SphereGeometry, ShaderMaterial, DepthTexture, ColorManagement, Vector2, Vector3, Vector4, Color, Matrix4, Quaternion,
   LinearFilter, NearestFilter, HalfFloatType, UnsignedByteType, UnsignedIntType, RGBAFormat, DepthFormat, LinearSRGBColorSpace, NoToneMapping, FrontSide, BackSide, DoubleSide, NoBlending, NormalBlending, AdditiveBlending, CustomBlending, OneFactor, OneMinusSrcAlphaFactor, AddEquation, REVISION } from "three";

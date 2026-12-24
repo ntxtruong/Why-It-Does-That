@@ -1,0 +1,17 @@
+{
+ "title": "This square isn't there. Cats sit in it",
+ "format": "short",
+ "voice": "auto",
+ "series": "Animals #2",
+ "label": "hook=try len=short look=flat",
+ "related_episode": 76,
+ "scenes": [
+  {"id": "hook", "beats": ["This square isn't there.", "Some cats sit in it anyway."], "gaps": [0.25]},
+  {"id": "how", "beats": ["Cut four circles, each with a bite.", "Lay them like this."], "gaps": [0.2], "hold": 0.3},
+  {"id": "cat", "beats": ["Now watch."], "hold": 1.4},
+  {"id": "study", "beats": ["In a home study, cats chose this fake square about as often as a real one."], "hold": 0.3},
+  {"id": "most", "beats": ["Most cats chose nothing at all."], "hold": 0.4},
+  {"id": "why", "beats": ["The ones that did may see edges that aren't drawn.", "Just like you."], "gaps": [0.2], "hold": 0.3},
+  {"id": "end", "beats": ["Would your cat sit in it?"], "hold": 0.5}
+ ]
+}
