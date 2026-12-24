@@ -1,0 +1,47 @@
+1
+00:00:00,120 --> 00:00:00,478
+Cukier?
+
+2
+00:00:00,478 --> 00:00:01,912
+Twój kot tego nie poczuje.
+
+3
+00:00:02,532 --> 00:00:03,497
+Zwykły czy słodki?
+
+4
+00:00:03,497 --> 00:00:04,526
+Kotom to obojętne.
+
+5
+00:00:05,046 --> 00:00:07,568
+Na twoim języku cukier włącza czujnik słodkiego smaku.
+
+6
+00:00:08,138 --> 00:00:09,670
+Koty nie potrafią zbudować tego czujnika.
+
+7
+00:00:09,920 --> 00:00:11,321
+Gen, który go tworzy, jest uszkodzony.
+
+8
+00:00:12,041 --> 00:00:14,560
+Tygrysy i gepardy mają ten sam uszkodzony gen.
+
+9
+00:00:14,980 --> 00:00:16,922
+Pewnie dlatego, że jedzą mięso.
+
+10
+00:00:17,492 --> 00:00:20,308
+Więc jeśli kot liże lody, to nie dla cukru.
+
+11
+00:00:20,558 --> 00:00:22,255
+Może dla tłuszczu, a może dla białka.
+
+12
+00:00:22,775 --> 00:00:24,227
+Czy twój kot prosi o deser?

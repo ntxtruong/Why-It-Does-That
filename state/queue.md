@@ -4,6 +4,8 @@ Open work carried between runs. The coordinator reads this first and updates it 
 
 ## In progress
 
+- [ ] 2026-12-25 run: eps 83 (7.5), 84 (7.5), 85 (8.0) built with EN + 11 translations and ja/zh-Hant dubs; ep82 re-reviewed 7.5 (so all of 78-82 + ep74-v3 may be scheduled). NOT uploaded: no browser connected, Windsor disconnected (reconnect card posted in the run thread). Upload order: 74v3, 78-85 (9 videos, never two of the same series in a row). Master said "Đăng đi" for 78-82 + 74v3 only; 83-85 follow the routine (schedule after finishing).
+- [ ] 2026-12-25: eps 75-77 are scheduled/published WITHOUT sound effects (encode.sh used narration.wav). Cannot be replaced on the same video; tell Master, do not delete.
 - [ ] 2026-12-24 16:51 (+07) Trường APPROVED upload ("Đăng đi") for eps 78-82 and the ep74 rebuild (ep74-v3, media/ep74-v3-short.mp4). Ready in each folder: youtube-metadata.md, 11 subtitle languages, ja/zh-Hant dubs. NOT uploaded yet: no browser was connected. Upload in Studio when one is, then music, dubs last, then schedule (finish + 3 h, 1 h apart). Eps 75-77 are already uploaded; do not re-upload.
 
 - [x] 2026-12-23 eps 75 (9TScZgkmK2A, 23/12 23:30), 76 (A5XGh9UC7PU, 24/12 00:30), 77 (EJ67ORfD4T8, 24/12 01:30, +07) uploaded via the built-in browser, all items done, SCHEDULED. Check next run: the 6 ja/zh dubs showed 'Đang xử lý' at ~20:00 (+07), confirm they read published; then measure (predictions H14). Master has not watched them.

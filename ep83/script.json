@@ -1,0 +1,15 @@
+{
+ "title": "Good luck lifting this finger",
+ "format": "short",
+ "voice": "auto",
+ "series": "Try This On Yourself #5",
+ "label": "hook=try len=short look=flat",
+ "scenes": [
+  {"id": "hook", "beats": ["Good luck lifting this finger."], "hold": 0.25},
+  {"id": "how", "beats": ["Palm down. Fold your middle finger under.", "Other fingertips on the table."], "gaps": [0.25], "hold": 0.15},
+  {"id": "try", "beats": ["Now lift your ring finger.", "Don't force it."], "gaps": [3.3], "hold": 0.1},
+  {"id": "easy", "beats": ["Thumb, index, little finger: usually easier."], "hold": 0.25},
+  {"id": "why", "beats": ["It's partly tendons. On the back of your hand, they're linked together.", "And partly nerves. Your fingers share some of their control."], "gaps": [0.3], "hold": 0.35},
+  {"id": "end", "beats": ["Did yours lift?"], "hold": 0.55}
+ ]
+}

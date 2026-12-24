@@ -1,0 +1,200 @@
+{
+ "vi": {
+  "title": "Mèo của bạn không nếm được vị đường #mèo #khoahọc",
+  "description": "Đặt thứ gì đó ngọt trước mặt mèo, và đường tự nó hầu như không có ý nghĩa gì với chúng. Mèo nhà không có khả năng tạo ra cảm biến nhận biết vị ngọt: gen của một phần cảm biến này, gọi là Tas1r2, đã bị hỏng.\n\nHổ và báo gêpa cũng mang cùng gen bị hỏng đó. Điều này có lẽ liên quan đến việc họ mèo sống bằng thịt.\n\nMèo vẫn phản ứng với một số axit amin, các khối xây dựng của protein. Vì vậy nếu mèo của bạn liếm kem, đó không phải vì đường. Có thể là vì chất béo hoặc protein.\n\nĐây không phải lời khuyên về chế độ ăn: hãy hỏi bác sĩ thú y trước khi cho mèo ăn đồ ăn của bạn.\n\nMèo của bạn có xin bạn cho ăn món tráng miệng không?\n\nNguồn\n- Li và cộng sự 2005, PLoS Genetics: https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n- Các hình minh họa chỉ mang tính sơ đồ: lưỡi, cảm biến và sợi gen không theo tỷ lệ thật.\n\nMọi thông tin đều được kiểm tra theo các nguồn trên.\n#Shorts",
+  "subtitles": [
+   "Đường?",
+   "Mèo của bạn không nếm được.",
+   "Nguyên chất hay ngọt?",
+   "Mèo không quan tâm.",
+   "Trên lưỡi bạn, đường bật một cảm biến vị ngọt.",
+   "Mèo không tạo được cảm biến đó.",
+   "Gen tạo ra nó đã bị hỏng.",
+   "Hổ và báo gêpa cũng có gen hỏng này.",
+   "Có lẽ vì chúng sống bằng thịt.",
+   "Vậy nên nếu mèo liếm kem, không phải vì đường.",
+   "Có lẽ là vì chất béo, hoặc protein.",
+   "Mèo của bạn có xin món tráng miệng không?"
+  ]
+ },
+ "th": {
+  "title": "แมวของคุณรับรสหวานไม่ได้ #แมว #วิทยาศาสตร์",
+  "description": "ถ้าวางของหวานไว้ตรงหน้าแมว น้ำตาลเองแทบไม่มีความหมายอะไรสำหรับมัน แมวบ้านไม่สามารถสร้างเซ็นเซอร์ที่รับรู้รสหวานได้ เพราะยีนของส่วนหนึ่งของเซ็นเซอร์นี้ ชื่อ Tas1r2 เสียหายไปแล้ว\n\nเสือโคร่งและเสือชีตาห์ก็มียีนที่เสียหายแบบเดียวกัน เรื่องนี้น่าจะเกี่ยวข้องกับการที่แมวกินเนื้อเป็นอาหาร\n\nแมวยังตอบสนองต่อกรดอะมิโนบางชนิด ซึ่งเป็นส่วนประกอบพื้นฐานของโปรตีน ดังนั้นถ้าแมวของคุณแอบเลียไอศกรีม มันไม่ได้ต้องการน้ำตาล อาจเป็นเพราะไขมันหรือโปรตีน\n\nนี่ไม่ใช่คำแนะนำเรื่องอาหาร: ควรปรึกษาสัตวแพทย์ก่อนให้อาหารของคุณกับแมว\n\nแมวของคุณขอของหวานไหม?\n\nแหล่งอ้างอิง\n- Li และคณะ 2005, PLoS Genetics: https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n- ภาพประกอบเป็นแผนผังเท่านั้น ลิ้น เซ็นเซอร์ และเส้นยีนไม่ได้อยู่ในสัดส่วนจริง\n\nข้อมูลทุกข้อถูกตรวจสอบกับแหล่งอ้างอิงข้างต้น\n#Shorts",
+  "subtitles": [
+   "น้ำตาลเหรอ?",
+   "แมวของคุณรับรสไม่ได้",
+   "ธรรมดาหรือหวาน?",
+   "แมวไม่สนใจ",
+   "บนลิ้นของคุณ น้ำตาลจะเปิดเซ็นเซอร์รสหวาน",
+   "แมวสร้างเซ็นเซอร์นั้นไม่ได้",
+   "ยีนที่สร้างมันเสียหาย",
+   "เสือโคร่งและเสือชีตาห์ก็มียีนที่เสียหายนี้",
+   "น่าจะเป็นเพราะพวกมันกินเนื้อ",
+   "ดังนั้นถ้าแมวเลียไอศกรีม ไม่ได้เป็นเพราะน้ำตาล",
+   "อาจเป็นเพราะไขมัน หรือโปรตีน",
+   "แมวของคุณขอของหวานไหม?"
+  ]
+ },
+ "ja": {
+  "title": "ネコは砂糖の味がわからない #ネコ #科学",
+  "description": "ネコの前に甘いものを置いても、砂糖そのものはほとんど意味を持ちません。イエネコは甘味を感じる感覚器官を作ることができないからです。その一部であるTas1r2という遺伝子が壊れています。\n\nトラやチーターも同じ壊れた遺伝子を持っています。これはおそらく、ネコが肉を食べて生きていることと関係があります。\n\nネコはタンパク質の材料であるアミノ酸の一部には反応します。ですから、あなたのネコがアイスクリームを舐めるのは、砂糖のためではありません。脂肪やタンパク質が理由かもしれません。\n\nこれは餌についてのアドバイスではありません。ネコに人間の食べ物を与える前に、獣医師に相談してください。\n\nあなたのネコはデザートをねだりますか？\n\n出典\n- Li et al. 2005、PLoS Genetics：https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n- 図は模式図です。舌、感覚器官、遺伝子の鎖は縮尺どおりではありません。\n\nすべての主張は上記の出典に照らして確認しています。\n#Shorts",
+  "subtitles": [
+   "砂糖？",
+   "ネコには味がわからない。",
+   "そのまま？それとも甘い？",
+   "ネコは気にしない。",
+   "舌の上で、砂糖は甘味の感覚器官を働かせる。",
+   "ネコはその感覚器官を作れない。",
+   "そのための遺伝子が壊れている。",
+   "トラとチーターも、壊れた遺伝子を共有している。",
+   "たぶん、肉食だからでしょう。",
+   "だから、ネコがアイスを舐めても砂糖のためではない。",
+   "脂肪か、タンパク質かもしれない。",
+   "あなたのネコはデザートをねだる？"
+  ]
+ },
+ "ko": {
+  "title": "고양이는 설탕 맛을 느끼지 못해요 #고양이 #과학",
+  "description": "고양이 앞에 달콤한 음식을 놓아도, 설탕 자체는 고양이에게 큰 의미가 없습니다. 집고양이는 단맛을 감지하는 센서를 만들 수 없습니다. 그 센서의 일부를 만드는 유전자인 Tas1r2가 망가져 있기 때문입니다.\n\n호랑이와 치타도 같은 망가진 유전자를 가지고 있습니다. 이는 아마도 고양이가 고기를 먹고 산다는 점과 관련이 있을 것입니다.\n\n고양이는 단백질을 구성하는 아미노산 일부에는 반응합니다. 그러니 고양이가 아이스크림을 핥는다면 설탕 때문이 아닙니다. 지방이나 단백질 때문일 수 있습니다.\n\n이것은 먹이에 대한 조언이 아닙니다. 고양이에게 사람 음식을 주기 전에 수의사와 상담하세요.\n\n여러분의 고양이도 디저트를 졸라요?\n\n출처\n- Li et al. 2005, PLoS Genetics: https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n- 그림은 개략도입니다. 혀, 센서, 유전자 가닥은 실제 비율과 다릅니다.\n\n모든 내용은 위의 출처와 대조해 확인했습니다.\n#Shorts",
+  "subtitles": [
+   "설탕?",
+   "고양이는 맛을 못 느껴요.",
+   "그냥이요, 달콤한 거요?",
+   "고양이는 신경 쓰지 않아요.",
+   "혀 위에서 설탕은 단맛 센서를 켜요.",
+   "고양이는 그 센서를 만들 수 없어요.",
+   "그걸 만드는 유전자가 망가졌어요.",
+   "호랑이와 치타도 망가진 유전자를 공유해요.",
+   "아마 고기를 먹고 살아서일 거예요.",
+   "그래서 고양이가 아이스크림을 핥아도 설탕 때문이 아니에요.",
+   "지방이나 단백질 때문일지도 몰라요.",
+   "여러분의 고양이도 디저트를 졸라요?"
+  ]
+ },
+ "zh-Hant": {
+  "title": "貓嚐不出糖的味道 #貓 #科學",
+  "description": "把甜的東西放在貓面前，糖本身對牠幾乎沒有意義。家貓造不出能偵測甜味的感受器，因為其中一部分的基因 Tas1r2 已經損壞。\n\n老虎和獵豹也有同樣損壞的基因。這很可能與貓以肉為食有關。\n\n貓確實會對某些胺基酸有反應，胺基酸是蛋白質的組成單位。所以如果你的貓舔你的冰淇淋，不是為了糖，可能是為了脂肪或蛋白質。\n\n這不是餵食建議：在把你的食物分給貓之前，請先問獸醫。\n\n你的貓會向你討甜點嗎？\n\n來源\n- Li 等人 2005，PLoS Genetics：https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n- 圖片為示意圖：舌頭、感受器和基因鏈並非按比例繪製。\n\n所有內容均已對照上述來源查核。\n#Shorts",
+  "subtitles": [
+   "糖？",
+   "你的貓嚐不出來。",
+   "原味還是甜的？",
+   "貓才不在乎。",
+   "糖在舌頭上會啟動甜味感受器。",
+   "貓造不出那個感受器。",
+   "製造它的基因壞掉了。",
+   "老虎和獵豹也有同樣壞掉的基因。",
+   "大概是因為牠們吃肉。",
+   "所以貓舔冰淇淋，不是為了糖。",
+   "也許是為了脂肪，或蛋白質。",
+   "你的貓會討甜點嗎？"
+  ]
+ },
+ "id": {
+  "title": "Kucingmu Tidak Bisa Merasakan Gula #kucing #sains",
+  "description": "Letakkan sesuatu yang manis di depan kucing, dan gulanya sendiri hampir tidak berarti baginya. Kucing rumahan tidak bisa membentuk sensor yang mendeteksi rasa manis: gen untuk salah satu bagian sensor itu, bernama Tas1r2, sudah rusak.\n\nHarimau dan cheetah juga memiliki gen rusak yang sama. Ini mungkin berkaitan dengan fakta bahwa kucing hidup dari daging.\n\nKucing tetap merespons beberapa asam amino, blok pembangun protein. Jadi jika kucingmu menjilat es krimmu, itu bukan karena gulanya. Bisa jadi karena lemak atau proteinnya.\n\nIni bukan saran pemberian makan: tanyakan dokter hewan sebelum membagi makananmu dengan kucing.\n\nApakah kucingmu meminta makanan penutup?\n\nSumber\n- Li et al. 2005, PLoS Genetics: https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n- Gambar bersifat skematis: lidah, sensor, dan untai gen tidak sesuai skala.\n\nSetiap klaim sudah diperiksa terhadap sumber di atas.\n#Shorts",
+  "subtitles": [
+   "Gula?",
+   "Kucingmu tidak bisa merasakannya.",
+   "Polos atau manis?",
+   "Kucing tidak peduli.",
+   "Di lidahmu, gula menyalakan sensor rasa manis.",
+   "Kucing tidak bisa membuat sensor itu.",
+   "Gen untuk membuatnya sudah rusak.",
+   "Harimau dan cheetah memiliki gen rusak yang sama.",
+   "Mungkin karena mereka makan daging.",
+   "Jadi jika kucing menjilat es krim, bukan karena gulanya.",
+   "Mungkin lemaknya, atau proteinnya.",
+   "Apakah kucingmu meminta makanan penutup?"
+  ]
+ },
+ "fil": {
+  "title": "Hindi Matikman ng Pusa Mo ang Asukal #pusa #agham",
+  "description": "Maglagay ng matamis sa harap ng pusa, at halos walang kahulugan sa kanya ang asukal mismo. Hindi kayang buuin ng mga alagang pusa ang sensor na nakakadama ng tamis: sira ang gene para sa isang bahagi nito, na tinatawag na Tas1r2.\n\nPareho ang sirang gene ng mga tigre at cheetah. Malamang na may kaugnayan ito sa pagiging karne ang pagkain ng mga pusa.\n\nTumutugon pa rin ang mga pusa sa ilang amino acid, ang mga bloke sa pagbuo ng protina. Kaya kung dinidilaan ng pusa mo ang ice cream mo, hindi dahil sa asukal. Maaaring dahil sa taba o protina.\n\nHindi ito payo sa pagpapakain: magtanong muna sa beterinaryo bago ibahagi ang pagkain mo sa pusa.\n\nNanghihingi ba ng dessert ang pusa mo?\n\nMga Sanggunian\n- Li et al. 2005, PLoS Genetics: https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n- Sketch lang ang mga larawan: hindi nakaayon sa tamang sukat ang dila, sensor, at hibla ng gene.\n\nBawat pahayag ay tiningnan laban sa mga sanggunian sa itaas.\n#Shorts",
+  "subtitles": [
+   "Asukal?",
+   "Hindi ito matikman ng pusa mo.",
+   "Simple o matamis?",
+   "Walang pakialam ang pusa.",
+   "Sa dila mo, binubuksan ng asukal ang sensor ng tamis.",
+   "Hindi kayang buuin ng pusa ang sensor na iyon.",
+   "Sira ang gene para dito.",
+   "Pareho ang sirang gene ng tigre at cheetah.",
+   "Siguro dahil kumakain sila ng karne.",
+   "Kaya kung dinidilaan ng pusa ang ice cream, hindi para sa asukal.",
+   "Siguro para sa taba, o protina.",
+   "Nanghihingi ba ng dessert ang pusa mo?"
+  ]
+ },
+ "hi": {
+  "title": "आपकी बिल्ली चीनी का स्वाद नहीं ले सकती #बिल्ली #विज्ञान",
+  "description": "बिल्ली के सामने कुछ मीठा रख दें, तो चीनी खुद उसके लिए लगभग कोई मायने नहीं रखती। घरेलू बिल्लियाँ मिठास पकड़ने वाला सेंसर नहीं बना पातीं: उसके एक हिस्से का जीन, जिसका नाम Tas1r2 है, टूटा हुआ है।\n\nबाघ और चीते में भी यही टूटा हुआ जीन होता है। संभवतः इसका संबंध इस बात से है कि बिल्लियाँ मांस पर जीती हैं।\n\nबिल्लियाँ कुछ अमीनो एसिड पर प्रतिक्रिया देती हैं, जो प्रोटीन के निर्माण खंड हैं। तो अगर आपकी बिल्ली आपकी आइसक्रीम चाटती है, तो वह चीनी के लिए नहीं है। शायद वजह चर्बी या प्रोटीन हो।\n\nयह खाने की सलाह नहीं है: बिल्ली के साथ अपना खाना बाँटने से पहले पशु चिकित्सक से पूछें।\n\nक्या आपकी बिल्ली मिठाई माँगती है?\n\nस्रोत\n- Li et al. 2005, PLoS Genetics: https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n- चित्र योजनाबद्ध हैं: जीभ, सेंसर और जीन की डोरी पैमाने के अनुसार नहीं हैं।\n\nहर दावे की जाँच ऊपर दिए स्रोतों से की गई है।\n#Shorts",
+  "subtitles": [
+   "चीनी?",
+   "आपकी बिल्ली इसे चख नहीं सकती।",
+   "सादा या मीठा?",
+   "बिल्ली को फ़र्क नहीं पड़ता।",
+   "आपकी जीभ पर चीनी मिठास का सेंसर चालू करती है।",
+   "बिल्ली वह सेंसर नहीं बना सकती।",
+   "उसे बनाने वाला जीन टूटा हुआ है।",
+   "बाघ और चीते में भी वही टूटा जीन है।",
+   "शायद इसलिए कि वे मांस खाते हैं।",
+   "तो अगर बिल्ली आइसक्रीम चाटे, तो वह चीनी के लिए नहीं है।",
+   "शायद चर्बी, या प्रोटीन के लिए।",
+   "क्या आपकी बिल्ली मिठाई माँगती है?"
+  ]
+ },
+ "ms": {
+  "title": "Kucing Anda Tidak Boleh Merasa Gula #kucing #sains",
+  "description": "Letakkan sesuatu yang manis di hadapan kucing, dan gula itu sendiri hampir tidak bermakna baginya. Kucing domestik tidak dapat membina sensor yang mengesan rasa manis: gen untuk sebahagian sensor itu, dinamakan Tas1r2, telah rosak.\n\nHarimau dan cheetah juga membawa gen rosak yang sama. Ini mungkin berkaitan dengan hakikat bahawa kucing hidup dengan makan daging.\n\nKucing masih bertindak balas terhadap beberapa asid amino, iaitu blok binaan protein. Jadi jika kucing anda menjilat ais krim anda, bukan kerana gulanya. Mungkin kerana lemak atau protein.\n\nIni bukan nasihat pemakanan: tanya doktor haiwan sebelum berkongsi makanan anda dengan kucing.\n\nAdakah kucing anda merayu untuk pencuci mulut?\n\nSumber\n- Li et al. 2005, PLoS Genetics: https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n- Gambar ini skematik: lidah, sensor dan untaian gen tidak mengikut skala.\n\nSetiap dakwaan telah disemak berbanding sumber di atas.\n#Shorts",
+  "subtitles": [
+   "Gula?",
+   "Kucing anda tidak dapat merasainya.",
+   "Biasa atau manis?",
+   "Kucing tidak peduli.",
+   "Di lidah anda, gula menghidupkan sensor rasa manis.",
+   "Kucing tidak dapat membina sensor itu.",
+   "Gen untuk membinanya telah rosak.",
+   "Harimau dan cheetah berkongsi gen yang rosak.",
+   "Mungkin kerana mereka makan daging.",
+   "Jadi jika kucing menjilat ais krim, bukan untuk gula.",
+   "Mungkin lemak, atau protein.",
+   "Adakah kucing anda merayu untuk pencuci mulut?"
+  ]
+ },
+ "pl": {
+  "title": "Twój kot nie czuje smaku cukru #kot #nauka",
+  "description": "Postaw coś słodkiego przed kotem, a sam cukier prawie nic dla niego nie znaczy. Koty domowe nie potrafią zbudować czujnika wykrywającego słodki smak: gen jednej z części tego czujnika, o nazwie Tas1r2, jest uszkodzony.\n\nTygrysy i gepardy mają ten sam uszkodzony gen. Prawdopodobnie ma to związek z tym, że koty żywią się mięsem.\n\nKoty reagują jednak na niektóre aminokwasy, czyli podstawowe elementy białek. Jeśli więc twój kot liże twoje lody, to nie dla cukru. Być może chodzi o tłuszcz lub białko.\n\nTo nie jest porada żywieniowa: zanim podzielisz się jedzeniem z kotem, zapytaj weterynarza.\n\nCzy twój kot prosi o deser?\n\nŹródła\n- Li i in. 2005, PLoS Genetics: https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n- Ilustracje są schematyczne: język, czujnik i nić genu nie są w skali.\n\nKażde twierdzenie zostało sprawdzone względem powyższych źródeł.\n#Shorts",
+  "subtitles": [
+   "Cukier?",
+   "Twój kot tego nie poczuje.",
+   "Zwykły czy słodki?",
+   "Kotom to obojętne.",
+   "Na twoim języku cukier włącza czujnik słodkiego smaku.",
+   "Koty nie potrafią zbudować tego czujnika.",
+   "Gen, który go tworzy, jest uszkodzony.",
+   "Tygrysy i gepardy mają ten sam uszkodzony gen.",
+   "Pewnie dlatego, że jedzą mięso.",
+   "Więc jeśli kot liże lody, to nie dla cukru.",
+   "Może dla tłuszczu, a może dla białka.",
+   "Czy twój kot prosi o deser?"
+  ]
+ },
+ "de": {
+  "title": "Deine Katze kann Zucker nicht schmecken #Katze #Wissenschaft",
+  "description": "Stell einer Katze etwas Süßes hin, und der Zucker selbst bedeutet ihr fast nichts. Hauskatzen können den Sensor für Süße nicht bilden: Das Gen für einen Teil dieses Sensors, Tas1r2, ist kaputt.\n\nTiger und Geparden haben dasselbe kaputte Gen. Das hängt wahrscheinlich damit zusammen, dass Katzen von Fleisch leben.\n\nKatzen reagieren aber auf manche Aminosäuren, die Bausteine von Eiweiß. Wenn deine Katze also an deinem Eis leckt, dann nicht wegen des Zuckers. Vielleicht wegen des Fetts oder des Eiweißes.\n\nDas ist keine Fütterungsempfehlung: Frag vor dem Teilen deines Essens mit einer Katze bitte deinen Tierarzt.\n\nBettelt deine Katze nach Nachtisch?\n\nQuellen\n- Li et al. 2005, PLoS Genetics: https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n- Die Bilder sind schematisch: Zunge, Sensor und Genstrang sind nicht maßstabsgetreu.\n\nJede Aussage wurde anhand der oben genannten Quellen geprüft.\n#Shorts",
+  "subtitles": [
+   "Zucker?",
+   "Deine Katze kann ihn nicht schmecken.",
+   "Pur oder süß?",
+   "Katzen ist das egal.",
+   "Auf deiner Zunge schaltet Zucker einen Süß-Sensor ein.",
+   "Katzen können diesen Sensor nicht bauen.",
+   "Das Gen dafür ist kaputt.",
+   "Tiger und Geparden haben dasselbe kaputte Gen.",
+   "Wahrscheinlich, weil sie Fleisch fressen.",
+   "Wenn also eine Katze an Eis leckt, dann nicht wegen Zucker.",
+   "Vielleicht wegen Fett oder Eiweiß.",
+   "Bettelt deine Katze nach Nachtisch?"
+  ]
+ }
+}

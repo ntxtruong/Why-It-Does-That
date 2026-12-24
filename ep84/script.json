@@ -1,0 +1,17 @@
+{
+ "title": "What if a thunderstorm catches you outside?",
+ "format": "short",
+ "voice": "auto",
+ "series": "What If You... #3",
+ "scenes": [
+  {"id": "hook", "beats": ["What if a thunderstorm catches you outside?"], "gaps": [0.1]},
+  {"id": "tree", "beats": ["Hide under the tree? No."], "gaps": [0.1]},
+  {"id": "crouch", "beats": ["Crouch down? That won't make you safe."], "gaps": [0.1]},
+  {"id": "flat", "beats": ["Lie flat? Riskier. Current can spread through the ground."], "hold": 0.2},
+  {"id": "hear", "beats": ["If you hear thunder, you're likely within striking distance."], "gaps": [0.1]},
+  {"id": "inside", "beats": ["So get inside a substantial building, or a hard-topped metal car."], "hold": 0.1},
+  {"id": "none", "beats": ["No shelter? Avoid open fields, hilltops, lone trees and water. And spread out."], "gaps": [0.1]},
+  {"id": "wait", "beats": ["Then wait thirty minutes after the last thunder."], "gaps": [0.1]},
+  {"id": "end", "beats": ["Would you have crouched?"], "hold": 0.2}
+ ]
+}
