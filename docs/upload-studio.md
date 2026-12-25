@@ -109,3 +109,8 @@ Editor: `https://studio.youtube.com/video/<video ID>/editor` → "Âm thanh". Ta
 - Translations ran as one background job per video (11 languages, about 4 min); poll with calls under 45 s. The language picker says "Tiếng Trung (Phồn thể)", the row says "(Phồn Thể)".
 - Dub dialog: after "Xuất bản", close the language dialog with its top-right X (its aria-label changes, so pick it by position) AND click "Lưu nội dung thay đổi". Opening another row without saving silently dropped one Japanese dub. Re-read the rows after a full reload: a dub in progress shows "Đang xử lý...", a missing one shows "–".
 - Schedule on the details page: visibility box, expand "Lên lịch", triple-click the time field and type (check the field changed before going on), "Xong" twice, "Lưu". The default timezone is the computer's (GMT+7).
+
+## 2026-12-25 run (9 videos, Claude in Chrome)
+- Dubs from the translations page: row button → `#language-details-text-button-audio` → `ytcp-button#upload-button` (patch `HTMLInputElement.prototype.click` to catch the input, set an `audio/mpeg` File) → `#publish-button`; the X of the language dialog is `ytcp-icon-button[aria-label="Hủy"]`, then "Lưu nội dung thay đổi". About 25 s per track.
+- Music: at a 1745x776 viewport the same real clicks work on every editor load (Âm thanh +, filter box, "Không cần ghi công", filter box, "Tâm trạng", "Thư thái", "Áp dụng", row +, licence dialog, Lưu, checkbox, confirm), about 1.5 min per video. The "no attribution" filter still lists some CC-BY tracks, so read the licence dialog each time.
+
