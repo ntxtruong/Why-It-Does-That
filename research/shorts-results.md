@@ -162,3 +162,22 @@ All of eps 61–64 are Public now (published 11-26 17:00 UTC, 11-27 05:50, 06:50
 | 64 | u9uj7b_JPd4 ruler | 2,008 | 19.3 | 71 | 1 | 1 | hook=try len=short look=boil |
 
 Other 11-25/26 Shorts: 1.0–1.4 K views, average view 17–27 s, 50–83 % viewed (finger floating 74 %, pinch-hum 83 %, spaghetti 77 %). Old 11-16 claim-hook batch stays at 1–8 views in the window. Windsor does not give stayed-to-watch or impressions. Average % over 100 on ep 61 means loops/replays. 4 days is enough to read E1/E4 only as hints: `try` hooks (61, 62, 64) beat `why` (63) on views by about 0–30 %, with one video each, so no conclusion. Ep 61 is the channel's best Short by far (5.3 K, about 2.5× any other).
+
+## 2026-12-30 (run v20, vidIQ channel_analytics, 23-29/12; stayed % not available)
+
+| Ep | Video | Views | Avg view s | Avg % viewed | Subs | Likes |
+|---|---|---|---|---|---|---|
+| 81 | pencil rubbery | 2,966 | 22 | 91 | 1 | 7 |
+| 76 | slow-blink cat | 2,536 | 22 | 82 | 3 | 29 |
+| 78 | draw a 6 | 1,890 | 23 | 90 | 0 | 7 |
+| 83 | lifting finger | 1,764 | 21 | 78 | 0 | 5 |
+| 79 | square cat | 1,395 | 15 | 66 | 0 | 1 |
+| 84 | thunderstorm | 1,347 | 24 | 84 | 2 | 7 |
+| 74 | arm floats | 1,267 | 22 | 75 | 1 | 6 |
+| 82 | cat not real | 1,259 | 17 | 66 | 1 | 13 |
+| 77 | fall through ice | 1,196 | 22 | 77 | 1 | 10 |
+| 75 | Troxler ring | 1,055 | 24 | 84 | 2 | 5 |
+| 85 | cat sugar | 1,004 | 20 | 79 | 1 | 9 |
+| 80 | rip current | 226 | 11 | 41 | 0 | 0 |
+
+Audience 1-29/12 (views): VN 8,787 · US 4,806 · PH 1,891 · DE 1,436 · IN 1,194 · GB 1,073 · CA 495 · AU 359 · MY 284 · ID 235 · ZA 235 · NL 204 · JP 198.

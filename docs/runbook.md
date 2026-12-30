@@ -113,7 +113,9 @@ Only if Claude in Chrome is reachable. Confirm channel ID first; one foreground 
 
 Not reachable: say so in one line; the items stay in the queue for the next run. The video is already on YouTube as Unlisted, without subtitles, translations, dubs or music.
 
-## 11. Lessons and report
+## 11. Schedule, lessons and report
+
+- Scheduling (Trường 2026-11-26, supersedes every "never scheduled" line in this file): after a video has every item done and review >= 7.5, schedule it in Studio: first = finish time of the last video + 3 h, then +1 h apart, Asia/Ho_Chi_Minh. Never Public immediately.
 
 - Predictions (stayed %, avg view s) per new Short into the Hypotheses table, with its experiment label.
 - Merge the round scores and the 2–3 most important new rules into the right file: rules every agent needs → CLAUDE.md core (drop or move a stale line for each one added, keep it under about 25 KB); production detail → `docs/production.md`; Studio detail → `docs/upload-studio.md`.

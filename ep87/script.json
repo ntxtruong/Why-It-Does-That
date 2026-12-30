@@ -1,0 +1,17 @@
+{
+ "title": "How a Wet Dog Shakes Itself Dry",
+ "format": "short",
+ "voice": "auto",
+ "series": "Animals #5",
+ "label": "hook=why len=short look=flat",
+ "related_episode": 85,
+ "scenes": [
+  {"id": "hook", "beats": ["Why does a wet dog shake like this?"], "hold": 0.2},
+  {"id": "fast", "beats": ["Dogs shake about four and a half to eight times a second."], "hold": 0.2},
+  {"id": "skin", "beats": ["The trick is loose skin.", "It swings three times as far as the spine."], "gaps": [0.35], "hold": 0.45},
+  {"id": "fling", "beats": ["So the water gets whipped right off."], "hold": 0.45},
+  {"id": "dry", "beats": ["Within seconds, up to seventy percent of it can be gone."], "hold": 0.4},
+  {"id": "mouse", "beats": ["A mouse has to shake faster, about thirty times a second."], "hold": 0.3},
+  {"id": "end", "beats": ["Does your dog wait until it's next to you?"], "hold": 0.5}
+ ]
+}

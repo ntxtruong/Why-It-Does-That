@@ -1,0 +1,1 @@
+. ../tools/env.sh; node ../tools/stage/build.js && node ../tools/stage3d/build.js chair3.js && mkdir -p shots && node ../tools/stage/sheet.js "$@" && { [ -z "$OUT2" ] || node ../tools/stage/sheet.js $OUT2; }

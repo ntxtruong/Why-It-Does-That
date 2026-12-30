@@ -1,0 +1,8 @@
+# ep87 retro (wet dog shake, Animals #5, bella_sarah 1.05, 23.7 s, hook=why, all 3D)
+- New: `dog3.js` = `dog3(st)` (golden dog: melted skin, ~1,500 wet locks, floppy ears, tail plume, x-ray skeleton, skin hoops) and `mouse3(st)`; `props87.js` = garden, stump, one mesh for all drops. Build: `bash b.sh shots/x.jpg <times> 8 240`. Reusable: `DOG.pose({ ph, amp, head, lid, tongue, cut })`; it only stands and shakes, no walk.
+- The shake is one closed formula per skin point (angle, lag from nose to tail), so locks, collar, drops and the loop all follow from the phase `ph`. Skin 60 degrees, bones 20: ratio 3:1 as in the paper.
+- Review 1: 6.5, three P0. Fixed: ears were thin rods (now 120 wide, broad side turns to the viewer, `tw` lower in side views); yellow line showed through the fur and a tail tuft floated (x-ray parts are cut at the same sweep plane); lengthwise 3x/1x arcs (now needles fixed to a skin hoop and the spine, labelled skin / spine).
+- P1 fixed: smaller clear drops that fly off, wider framing with head and legs, counter 1-5 once, dog larger in the 70 % shot, mouse beside the dog in a split picture with two counters (2 against 12).
+- Traps: `wordAt("it")` also matches "Within"; a const used in `window.EV` must be defined above it; the side camera looks past the set, so turn the garden (`GAR.g.rotation.y`) per shot.
+- Speed: first render 712 frames in 8 min 18 s with 2 workers; the split shot renders twice per frame.
+- Still weak: the mouse is a cartoon and not to scale; the dial shows this dog's 5 while the voice gives the range; 20.3-21.3 s is calm; nobody has listened to it (flapping whooshes under the voice).
