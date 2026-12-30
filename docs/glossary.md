@@ -377,3 +377,12 @@ Terms from episodes 19–21 (2026-11-07), with the two new languages (machine-dr
 | lightning (strike) | sét | ฟ้าผ่า | 落雷 | 번개 | 閃電 | petir | kidlat | बिजली | kilat | piorun | Blitz |
 | thunder | sấm | ฟ้าร้อง | 雷鳴 | 천둥 | 雷聲 | guntur | kulog | गड़गड़ाहट | guruh | grzmot | Donner |
 | sweet taste receptor | thụ thể vị ngọt | ตัวรับรสหวาน | 甘味受容体 | 단맛 수용체 | 甜味受體 | reseptor rasa manis | sweet taste receptor | मीठे स्वाद का रिसेप्टर | reseptor rasa manis | receptor smaku słodkiego | Süßrezeptor |
+
+## Glossary additions (eps 86–88, 2026-12-30; machine-drafted, native check pending; ar / ro added as new columns)
+
+| English | vi | th | ja | ko | zh-Hant | id | fil | hi | ms | pl | de | ar | ro |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| centre of mass / balance point | khối tâm | จุดศูนย์กลางมวล | 重心 | 무게중심 | 重心 | pusat massa | sentro ng masa | द्रव्यमान केंद्र | pusat jisim | środek masy | Schwerpunkt | مركز الكتلة | centrul de masă |
+| quicksand | cát lún | ทรายดูด | 流砂 | 유사 | 流沙 | pasir hisap | quicksand | क्विकसैंड | pasir jerlus | ruchome piaski | Treibsand | الرمال المتحركة | nisipuri mișcătoare |
+| loose skin | da lỏng lẻo | ผิวหนังหย่อนคล้อย | たるんだ皮膚 | 느슨한 피부 | 鬆弛皮膚 | kulit longgar | maluwag na balat | ढीली त्वचा | kulit longgar | luźna skóra | lockere Haut | جلد مرتخٍ | piele lejeră |
+| wet dog shake | chó lắc mình khi ướt | หมาสะบัดตัวตอนเปียก | 濡れた犬の震え | 젖은 개의 털기 | 濕狗甩身 | goyangan anjing basah | pagpagpag ng basang aso | भीगे कुत्ते का झटका | goncangan anjing basah | otrzepywanie mokrego psa | Nassschütteln | نفض الكلب المبلل | scuturatul câinelui ud |

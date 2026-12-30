@@ -1,0 +1,17 @@
+{
+ "title": "What if you step into quicksand?",
+ "format": "short",
+ "voice": "auto",
+ "series": "What If You... #4",
+ "scenes": [
+  {"id": "hook", "beats": ["What if you step into quicksand?"], "gaps": [0.1]},
+  {"id": "whole", "beats": ["Will it swallow you whole? No."], "gaps": [0.1]},
+  {"id": "float", "beats": ["Your body is about as dense as water, so you can't sink completely."], "gaps": [0.1]},
+  {"id": "stress", "beats": ["But stress the sand, and it turns liquid."], "gaps": [0.1]},
+  {"id": "pull", "beats": ["Pull your foot out fast? By one estimate, that's like lifting a car."], "gaps": [0.1]},
+  {"id": "tide", "beats": ["The real danger? Rising water."], "gaps": [0.1]},
+  {"id": "sit", "beats": ["So stay calm, sit back to spread your weight, and avoid moving."], "gaps": [0.1]},
+  {"id": "call", "beats": ["Keep others out, and call emergency services."], "gaps": [0.1]},
+  {"id": "end", "beats": ["Would you have pulled?"], "hold": 0.2}
+ ]
+}

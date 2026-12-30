@@ -1,0 +1,31 @@
+1
+00:00:00,120 --> 00:00:01,880
+Bakit ganito manginig ang basang aso?
+
+2
+00:00:02,400 --> 00:00:05,130
+Nanginginig ang aso nang mga 4.5 hanggang 8 beses kada segundo.
+
+3
+00:00:05,650 --> 00:00:06,859
+Ang sikreto ay ang maluwag na balat.
+
+4
+00:00:07,209 --> 00:00:09,432
+Umuugoy ito nang tatlong beses na mas malayo kaysa sa gulugod.
+
+5
+00:00:10,202 --> 00:00:11,923
+Kaya natatanggal agad ang tubig.
+
+6
+00:00:12,693 --> 00:00:15,671
+Sa loob ng ilang segundo, hanggang pitumpung porsyento ang mawawala.
+
+7
+00:00:16,391 --> 00:00:19,794
+Mas mabilis manginig ang daga, mga tatlumpung beses kada segundo.
+
+8
+00:00:20,414 --> 00:00:22,512
+Hinihintay ba ng aso mo na makalapit sa iyo?

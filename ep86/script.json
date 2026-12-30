@@ -1,0 +1,15 @@
+{
+ "title": "One finger keeps you in your chair",
+ "format": "short",
+ "voice": "auto",
+ "series": "Try This On Yourself #6",
+ "label": "hook=try len=short look=flat",
+ "scenes": [
+  {"id": "hook", "beats": ["One finger can keep you stuck in a chair."], "hold": 0.2},
+  {"id": "how", "beats": ["Sit back, feet flat, arms crossed.", "A friend rests one finger on your forehead.", "Now stand up."], "gaps": [0.2, 0.25], "hold": 1.9},
+  {"id": "why", "beats": ["This is your balance point.", "To stand, it has to get over your feet."], "gaps": [0.25], "hold": 0.3},
+  {"id": "lean", "beats": ["Normally, you lean forward first.", "Then up you go."], "gaps": [0.15], "hold": 0.5},
+  {"id": "block", "beats": ["But that finger is in the way."], "hold": 0.3},
+  {"id": "end", "beats": ["Could you stand up?"], "hold": 0.4}
+ ]
+}

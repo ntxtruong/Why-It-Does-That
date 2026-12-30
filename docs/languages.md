@@ -54,3 +54,4 @@ Views are counted from the first frame since 2026-08-27, and a country is not pr
 |---|---|
 | 2026-11-26 | Added hi, ms, pl to the subtitle/metadata list (trial) and a hi dub trial; de listed as next candidate. Reason: IN 604, MY 255, PL 122 views in 28 days. |
 | 2026-11-27 | Added de to the subtitle/metadata trial list (DE 158 views in 28 days; US 2,780, PH 2,289, ID 1,065, IN 802, GB 486, MY 422, BD 227 unchanged). cs (CZ 100) and ro (RO 100) on watch. No dub added. |
+| 2026-12-30 | Added ar (SA 124, IQ 113, AE 106) and ro (RO 130, was on watch) to subtitles/metadata, trial. Audience 1-29/12: DE 1,436, IN 1,194, JP 198. Also over 100 but NOT added, waiting for Trường: nl (204), sv (SE 162), ur (PK 174), pt (BR 138), it (123), el (GR 100); proposal: raise the threshold to 2 % of views. |
