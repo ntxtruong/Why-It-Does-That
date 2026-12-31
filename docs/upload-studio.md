@@ -114,3 +114,7 @@ Editor: `https://studio.youtube.com/video/<video ID>/editor` → "Âm thanh". Ta
 - Dubs from the translations page: row button → `#language-details-text-button-audio` → `ytcp-button#upload-button` (patch `HTMLInputElement.prototype.click` to catch the input, set an `audio/mpeg` File) → `#publish-button`; the X of the language dialog is `ytcp-icon-button[aria-label="Hủy"]`, then "Lưu nội dung thay đổi". About 25 s per track.
 - Music: at a 1745x776 viewport the same real clicks work on every editor load (Âm thanh +, filter box, "Không cần ghi công", filter box, "Tâm trạng", "Thư thái", "Áp dụng", row +, licence dialog, Lưu, checkbox, confirm), about 1.5 min per video. The "no attribution" filter still lists some CC-BY tracks, so read the licence dialog each time.
 
+
+## 2026-12-31 run (eps 86-88, Claude in Chrome)
+- The dubbed-audio "Thêm" button stays disabled while a music edit is processing (under 2 min on a Short).
+- Schedule date: open the date box, triple-click its field, type "31 thg 12, 2026", Enter; type the time, click "Múi giờ" to close the list, "Xong", "Lưu".
