@@ -181,3 +181,17 @@ Other 11-25/26 Shorts: 1.0–1.4 K views, average view 17–27 s, 50–83 % view
 | 80 | rip current | 226 | 11 | 41 | 0 | 0 |
 
 Audience 1-29/12 (views): VN 8,787 · US 4,806 · PH 1,891 · DE 1,436 · IN 1,194 · GB 1,073 · CA 495 · AU 359 · MY 284 · ID 235 · ZA 235 · NL 204 · JP 198.
+
+## 2027-01-01 (run v20, vidIQ channel_videos, 1 call, ~01:10 +07; lifetime views only)
+
+| Ep | Video | Views | Age |
+|---|---|---|---|
+| 86 | vB5-GH572no finger/chair | 1,020 | ~7 h |
+| 87 | ztgb_fHUxbM wet dog | 680 | ~6 h |
+| 88 | zBtHsm0gDj8 quicksand | 722 | ~5 h |
+| 81 | -_O5BoFBmAI pencil | 3,020 | 6 d |
+| 76 | A5XGh9UC7PU slow-blink cat | 2,549 | 8 d |
+| 83 | 1mmMSvSawik finger | 1,948 | 6 d |
+| 78 | fVmr9LcWqEE draw a 6 | 1,912 | 6 d |
+
+H16 not readable yet (under 48 h; needs average view from analytics). vidIQ balance 110 credits before the call, resets 2027-01-26.
