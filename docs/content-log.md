@@ -125,6 +125,6 @@ Loại: D = video dài, S = Short. Hình: mascot · kiểu dựng. `*` = theo gh
 | 83 | S | Không nhấc được ngón áp út | Gân và thần kinh liên kết | giải phẫu bàn tay | Try This #5 | không · 3D | bàn tay 3D | Công khai |
 | 84 | S | Gặp giông ngoài trời | Vào nhà hoặc xe kim loại | khuyến cáo NWS | What If #3 | không · 3D | mưa giông, xe | Công khai |
 | 85 | S | Mèo không nếm được ngọt | Gen thụ thể ngọt hỏng | Li 2005 | Animals #4 | không · 3D | mèo 3D | Công khai |
-| 86 | S | Một ngón tay giữ bạn trên ghế | Phải đưa trọng tâm qua chân mới đứng | trọng tâm | Try This #6 | không · 3D | ghế, người 3D | Chưa tải |
-| 87 | S | Chó ướt lắc mình | Da lỏng văng nước | tần số lắc theo cỡ | Animals #5 | không · 3D | chó 3D | Chưa tải |
-| 88 | S | Cát lún | Không chìm hẳn; nguy cơ là nước dâng | lực nổi, cát xúc biến | What If #4 | không · 3D | bãi triều | Chưa tải |
+| 86 | S | Một ngón tay giữ bạn trên ghế | Phải đưa trọng tâm qua chân mới đứng | trọng tâm | Try This #6 | không · 3D | ghế, người 3D | Hẹn đăng 31/12 |
+| 87 | S | Chó ướt lắc mình | Da lỏng văng nước | tần số lắc theo cỡ | Animals #5 | không · 3D | chó 3D | Hẹn đăng 31/12 |
+| 88 | S | Cát lún | Không chìm hẳn; nguy cơ là nước dâng | lực nổi, cát xúc biến | What If #4 | không · 3D | bãi triều | Hẹn đăng 31/12 |
