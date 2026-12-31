@@ -4,6 +4,8 @@ Open work carried between runs. The coordinator reads this first and updates it 
 
 ## In progress
 
+- [ ] 2027-01-01 run: nothing built. Waiting for Master: build new Shorts now, or wait for the adjustment plan (card in the run thread). Do not build until answered or a plan is agreed. No Chrome browser was connected (ep87 dub check still open).
+
 - [x] 2026-12-31 eps 86 (vB5-GH572no 18:30), 87 (ztgb_fHUxbM 19:30), 88 (zBtHsm0gDj8 20:30, +07 31/12) uploaded via Claude in Chrome, all items done (13 translations, music, ja/zh dubs), SCHEDULED. Next run: check ep87 dubs show published; measure H16 after 48 h.
 - [x] 2026-12-25 16:30 (+07) eps 74v3 and 78-85 uploaded via Claude in Chrome, all items done (details, playlist, Related except 74v3, EN subs, 11 translations, music 'no attribution' at 15, ja/zh-Hant dubs), SCHEDULED (+07): 25/12: 74v3 0Nal6aubOSk 19:15, 79 m5LgN-8_stM 20:15, 80 ccu0QuYrTpM 21:15, 78 fVmr9LcWqEE 22:15, 82 QP38QHz5Dy4 23:15; 26/12: 84 a1eZUZO45kY 00:15, 81 -_O5BoFBmAI 01:15, 85 pjwHsCuqGGg 02:15, 83 1mmMSvSawik 03:15. No end screen / thumbnail. Music not listened to (Blue Skies, Sunny Travel, Away, Outer Space, How it Began, Rain Fuse, The Thought of You). Next run: measure (predictions H14, H15) from 26-28/12.
 - [ ] 2026-12-25: eps 75-77 are scheduled/published WITHOUT sound effects (encode.sh used narration.wav). Cannot be replaced on the same video; tell Master, do not delete.
